@@ -1,7 +1,7 @@
 """Submit four independent role-CV requests to ChatGPT, then stop.
 
 The script DOES NOT wait for generated CVs, download documents, or merge ZIPs.
-The currently active Chrome tab navigates to each role’s OWN ChatGPT Project; other tabs are never inspected or switched.
+Each role opens a new chat in its OWN ChatGPT Project.
 Each new chat receives ONE attachment: its current role JD.
 The master prompt and resume files are already in each ChatGPT Project's Sources.
 The JD attachment MUST be verified inside the composer before Send.
@@ -9,7 +9,7 @@ The script waits for uploads, then attempts guarded Send fallbacks (Selenium cli
 mouse ActionChains, JavaScript click, Ctrl+Enter, Enter). It verifies the result
 after EACH method; it never retries once submission may have started.
 A failed role is reported and remaining independent roles can still be attempted.
-Existing composer text is backed up and cleared before each new role request; old composer attachments are removed where the UI exposes a Remove control.
+Existing unsent dated drafts can be resumed.
 
 Project landing pages can reopen with an UN-SENT old prompt draft. Before attaching
 new files, this script backs up old draft text locally and clears just the new-chat
@@ -99,10 +99,9 @@ SEND_REQUESTS = True
 PAGE_LOAD_TIMEOUT_SECONDS = 60
 ELEMENT_TIMEOUT_SECONDS = 60
 ATTACHMENT_TIMEOUT_SECONDS = 120
-SEND_TIMEOUT_SECONDS = 90           # Extra wait only if a Send control was found but disabled
-SEND_BUTTON_LOOKUP_SECONDS = 75      # Match the working Job Grouping script's button wait
+SEND_TIMEOUT_SECONDS = 75           # Wait for a disabled Send button to become enabled
+SEND_BUTTON_LOOKUP_SECONDS = 22      # Then try keyboard if no Send button was found
 AFTER_UPLOAD_SECONDS = 4.0           # Upload chip may appear before upload completes
-PRE_SEND_SETTLE_SECONDS = 30         # Match the working Job Grouping script's settle period
 SEND_READY_STABLE_SECONDS = 1.5      # Button should remain enabled briefly
 SEND_CONFIRM_SECONDS = 22           # Observe each fallback before trying another
 SEND_FINAL_CONFIRM_SECONDS = 75     # Once submission begins, NEVER retry Send
@@ -289,16 +288,10 @@ UPLOAD_MENU_SELECTORS: tuple[tuple[str, str], ...] = (
     (By.XPATH, "//*[self::button or @role='menuitem'][contains(translate(normalize-space(.),'ABCDEFGHIJKLMNOPQRSTUVWXYZ','abcdefghijklmnopqrstuvwxyz'),'from computer')]") ,
 )
 
-# Exact selectors copied from the working Job Grouping implementation.
-# The SVG XPath is resolved to its parent button before clicking.
-SEND_BUTTON_XPATHS: tuple[str, ...] = (
-    "//button[@aria-label='Send']",
-    "//button[@aria-label='Send']//*[name()='svg']",
-)
-
-# Explicit Selenium CSS/XPath lookups are tried BEFORE the optional DOM probe.
+# Explicit Selenium CSS/XPath lookups supplement the DOM/geometry probe below.
 SEND_BUTTON_SELECTORS: tuple[tuple[str, str], ...] = (
-    (By.CSS_SELECTOR, 'button[aria-label="Send"]'),
+    (By.XPATH, "//button[@aria-label='Send']"),
+    (By.XPATH, "//button[@aria-label='Send']//*[name()='svg']/ancestor::button[1]"),
     (By.CSS_SELECTOR, 'button[data-testid="send-button"]'),
     (By.CSS_SELECTOR, 'button[data-testid="composer-send-button"]'),
     (By.CSS_SELECTOR, 'button[aria-label="Send prompt"]'),
@@ -458,19 +451,19 @@ def composer_text(composer: WebElement) -> str:
 
 
 def open_fresh_chat_tab(driver: webdriver.Chrome, url: str) -> str:
-    """Navigate the CURRENT active Chrome tab to the requested Project.
+    """Open a fresh Project landing tab; return any PREEXISTING draft text.
 
-    Do not enumerate, switch between, create, or close browser tabs. Existing
-    tabs remain untouched; only the tab that was active when this script started
-    is used for the automation.
+    ChatGPT may restore an unsent draft for the Project even in a brand-new tab.
+    Merely opening a new tab is not the same as clearing that saved draft.
     """
+    driver.switch_to.new_window("tab")
     driver.get(url)
     WebDriverWait(driver, PAGE_LOAD_TIMEOUT_SECONDS).until(
         lambda d: d.execute_script("return document.readyState") in {"interactive", "complete"}
     )
     assert_chatgpt_login_and_new_chat(driver, url)
     wait_for_composer(driver)
-    time.sleep(3)  # Allow the Project landing composer to restore any saved draft.
+    time.sleep(3)  # Allow a slow Project landing page to restore its saved draft.
     return composer_text(wait_for_composer(driver)).strip()
 
 
@@ -505,66 +498,69 @@ def backup_existing_draft(
 
 
 def clear_project_landing_draft(driver: webdriver.Chrome) -> None:
-    """Always Ctrl+A + Backspace the active Project composer, even if it looks blank."""
+    """Always clear the active new-Project composer and remove stale file chips.
+
+    This function is called only after open_fresh_chat_tab() has navigated the
+    active Selenium tab to the configured Project landing URL. It never scans
+    or switches to any pre-existing Chrome tab or conversation.
+    """
     editor = wait_for_composer(driver)
+    # Always perform Ctrl+A + Backspace, even when the editor looks empty.
     safe_click(driver, editor)
-    editor = wait_for_composer(driver)  # Refresh after focus/React updates.
     editor.send_keys(Keys.CONTROL, "a")
     editor.send_keys(Keys.BACKSPACE)
+    editor.send_keys(Keys.DELETE)
+
     end = time.monotonic() + 8
     while time.monotonic() < end:
-        editor = wait_for_composer(driver)
-        if not composer_text(editor).strip():
-            return
+        current = composer_text(wait_for_composer(driver)).strip()
+        if not current:
+            break
         time.sleep(0.2)
-    raise RuntimeError(
-        "Ctrl+A + Backspace did not empty the Project composer. "
-        "No new JD was attached and nothing was sent."
-    )
+    else:
+        raise RuntimeError("Could not clear existing Project prompt; refusing to attach a new JD.")
 
-
-def remove_existing_composer_attachments(driver: webdriver.Chrome) -> None:
-    """Remove old file chips from this unsent composer only, never chat history."""
-    editor = wait_for_composer(driver)
+    # Remove old attachment chips using controls scoped to this composer only.
+    # ChatGPT's accessible labels vary, so re-query after every removal.
     for _ in range(10):
-        button = driver.execute_script(r"""
+        editor = wait_for_composer(driver)
+        removed = driver.execute_script(r"""
             const editor = arguments[0];
             let root = editor.closest('form');
             if (!root) {
-                let node = editor;
-                for (let i = 0; i < 8 && node; i++, node = node.parentElement) {
-                    if (node.querySelector && node.querySelector(
-                        'button[data-testid="composer-plus-btn"], input[type="file"]')) {
-                        root = node; break;
-                    }
+              let node = editor;
+              for (let i=0; i<8 && node; i++, node=node.parentElement) {
+                if (node.querySelector && node.querySelector(
+                    'button[data-testid="composer-plus-btn"], input[type="file"]')) {
+                  root = node; break;
                 }
+              }
             }
-            if (!root) return null;
-            const visible = el => {
-                const r = el.getBoundingClientRect(), s = getComputedStyle(el);
-                return r.width > 0 && r.height > 0 && s.display !== 'none' && s.visibility !== 'hidden';
-            };
-            const candidates = Array.from(root.querySelectorAll(
-                'button[aria-label],button[title],[role="button"][aria-label],[role="button"][title]'));
-            return candidates.find(el => visible(el) &&
-                /remove|delete|clear attachment/i.test(
-                    (el.getAttribute('aria-label') || '') + ' ' + (el.getAttribute('title') || '')
-                )) || null;
+            if (!root) return {removed:false, reason:'composer root not found'};
+            const buttons = Array.from(root.querySelectorAll('button,[role="button"]'));
+            const candidates = buttons.filter(b => {
+              const label = [b.getAttribute('aria-label'), b.getAttribute('title'),
+                             b.getAttribute('data-testid'), b.innerText].join(' ').toLowerCase();
+              const r = b.getBoundingClientRect();
+              const visible = r.width > 0 && r.height > 0 &&
+                getComputedStyle(b).visibility !== 'hidden' && getComputedStyle(b).display !== 'none';
+              return visible && /(remove|delete|discard|close attachment|remove file)/.test(label);
+            });
+            if (!candidates.length) return {removed:false, reason:'no accessible attachment remove control'};
+            candidates[candidates.length-1].click();
+            return {removed:true, reason:'clicked attachment remove control'};
         """, editor)
-        if button is None:
+        if not removed or not removed.get('removed'):
             break
-        try:
-            safe_click(driver, button)
-            time.sleep(0.25)
-        except (StaleElementReferenceException, WebDriverException):
-            time.sleep(0.25)
-    # Fail closed if any known old JD/context chip is still attached.
-    known = ['chatgpt_cv_context.zip', *(f'{role}_jd.txt' for role in ROLE_FOLDERS), 'jd.txt']
-    remaining = [name for name in known if attachment_visible(driver, name)]
+        time.sleep(0.35)
+
+    # Fail closed if known old JD/context chips remain. Never mix employers/JDs.
+    stale_names = ['chatgpt_cv_context.zip', *(f'{role}_jd.txt' for role in ROLE_FOLDERS), 'jd.txt']
+    remaining = [name for name in stale_names if attachment_visible(driver, name)]
     if remaining:
         raise RuntimeError(
             f"Old composer attachment(s) could not be removed: {remaining}. "
-            "Remove those chips manually; the script will not mix files."
+            "Remove the chips manually in this new tab; no new JD was attached."
         )
 
 
@@ -698,97 +694,53 @@ def fill_prompt(driver: webdriver.Chrome, message: str) -> None:
         )
 
 def probe_send_button(driver: webdriver.Chrome) -> tuple[WebElement | None, bool, str]:
-    """Find ChatGPT's Send button, prioritizing the exact working Grouping XPath.
-
-    First try the verified aria-label="Send" button and its SVG child. Then try
-    explicit Selenium selectors near the composer. Only after those fail do we
-    use the broader DOM/geometry probe. This prevents a low-confidence disabled
-    icon candidate from hiding the real Send button.
-    """
     editor = first_visible(driver, COMPOSER_SELECTORS)
     if editor is None:
         return None, False, 'Composer not visible'
-
-    candidates: list[tuple[WebElement, str]] = []
-    seen: set[str] = set()
-
-    def add_button(element: WebElement, source: str, *, require_near: bool) -> None:
-        try:
-            button = element
-            if element.tag_name.lower() != 'button':
-                button = element.find_element(
-                    By.XPATH, "./ancestor::button[@aria-label='Send'][1]"
-                )
-            if button.tag_name.lower() != 'button' or not button.is_displayed():
-                return
-            if require_near:
-                near = driver.execute_script(r"""
-                    const e = arguments[0].getBoundingClientRect();
-                    const b = arguments[1].getBoundingClientRect();
-                    const cx = b.left + b.width / 2;
-                    const cy = b.top + b.height / 2;
-                    return cx >= e.left - 160 && cx <= e.right + 190 &&
-                           cy >= e.top - 120 && cy <= e.bottom + 160;
-                """, editor, button)
-                if not near:
-                    return
-            identity = button.id
-            if identity not in seen:
-                seen.add(identity)
-                candidates.append((button, source))
-        except (StaleElementReferenceException, WebDriverException):
-            return
-
-    # 1) Exact XPath used by chatgpt_job_grouping.py. Do not apply the old
-    # geometry restriction to this explicit Send-labelled control.
-    for xpath in SEND_BUTTON_XPATHS:
-        try:
-            matches = driver.find_elements(By.XPATH, xpath)
-        except WebDriverException:
-            matches = []
-        for element in reversed(matches):
-            add_button(element, f'Grouping XPath: {xpath}', require_near=False)
-
-    # 2) Other explicit selectors. Keep these composer-scoped by geometry.
-    for by, selector in SEND_BUTTON_SELECTORS:
-        try:
-            matches = driver.find_elements(by, selector)
-        except WebDriverException:
-            matches = []
-        for element in reversed(matches):
-            add_button(element, f'Selenium {by}: {selector}', require_near=True)
-
-    # Prefer an enabled candidate. If all located candidates are disabled, return
-    # one as disabled so the caller waits rather than bypassing ChatGPT's state.
-    for button, source in candidates:
-        try:
-            enabled = (
-                button.is_enabled()
-                and button.get_attribute('disabled') is None
-                and (button.get_attribute('aria-disabled') or '').lower() != 'true'
-            )
-            if enabled:
-                return button, True, source
-        except (StaleElementReferenceException, WebDriverException):
-            continue
-    if candidates:
-        button, source = candidates[0]
-        return button, False, f'{source} (found but disabled)'
-
-    # 3) Last-resort DOM/geometry probe for UI variants with no useful labels.
     try:
+        # First use the exact aria-label XPath already used successfully by
+        # chatgpt_job_grouping.py. Resolve SVG matches back to their button.
+        for xpath in ("//button[@aria-label='Send']",
+                      "//button[@aria-label='Send']//*[name()='svg']/ancestor::button[1]"):
+            for candidate in reversed(driver.find_elements(By.XPATH, xpath)):
+                try:
+                    if candidate.is_displayed() and candidate.is_enabled() and candidate.get_attribute('aria-disabled') != 'true':
+                        return candidate, True, f"Direct verified XPath: {xpath}"
+                except (StaleElementReferenceException, WebDriverException):
+                    continue
         state = driver.execute_script(SEND_BUTTON_PROBE_JS, editor)
-        if isinstance(state, dict):
-            element = state.get('element')
-            if element is not None and element.is_displayed():
-                enabled = (
-                    element.is_enabled()
-                    and element.get_attribute('disabled') is None
-                    and (element.get_attribute('aria-disabled') or '').lower() != 'true'
-                )
-                return element, enabled, str(state.get('info', 'DOM send-button probe'))
-            return None, False, str(state.get('info', 'DOM probe found no Send control'))
-        return None, False, 'Send-button DOM probe returned unexpected data'
+        if not isinstance(state, dict):
+            return None, False, 'Send-button probe returned unexpected data'
+        element = state.get('element')
+        ready = bool(state.get('ready'))
+        info = str(state.get('info', ''))
+        if element is None:
+            # Use literal Selenium selectors and XPath if the icon/DOM probe misses.
+            for by, selector in SEND_BUTTON_SELECTORS:
+                for candidate in driver.find_elements(by, selector):
+                    try:
+                        if not candidate.is_displayed():
+                            continue
+                        near = driver.execute_script(r"""
+                            const e = arguments[0].getBoundingClientRect();
+                            const b = arguments[1].getBoundingClientRect();
+                            const cx=b.left+b.width/2, cy=b.top+b.height/2;
+                            return cx >= e.left-160 && cx <= e.right+190 &&
+                                   cy >= e.top-120 && cy <= e.bottom+160;
+                        """, editor, candidate)
+                        if near:
+                            element = candidate
+                            ready = candidate.is_enabled()
+                            ready = ready and candidate.get_attribute('aria-disabled') != 'true'
+                            info = f'Selenium {by}: {selector}'
+                            break
+                    except (StaleElementReferenceException, WebDriverException):
+                        continue
+                if element is not None:
+                    break
+        if element is not None and ready:
+            ready = element.is_displayed() and element.is_enabled()
+        return element, ready, info
     except (StaleElementReferenceException, WebDriverException) as exc:
         return None, False, f'Send locator loading: {type(exc).__name__}'
 
@@ -947,54 +899,52 @@ def observe_send(driver: webdriver.Chrome, project_url: str, prompt: str) -> str
 
 def submit_prompt(driver: webdriver.Chrome, project_url: str,
                   prompt: str, jd_filename: str) -> str:
-    """Try Selenium, mouse, JS, Ctrl+Enter, Enter in order, each with verification.
-
-    Fallback is allowed ONLY while the unchanged prompt/JD are still staged.
-    Never claim success without the new conversation URL.
-    """
-    # The grouping script that works waits 30 seconds after staging its files
-    # and prompt. Use the same settling period before locating/clicking Send.
-    print(
-        f'  Waiting {PRE_SEND_SETTLE_SECONDS}s for ChatGPT composer/uploads to settle...',
-        flush=True,
-    )
+    """Use at most three guarded Send methods, then let the caller continue roles."""
+    PRE_SEND_SETTLE_SECONDS = 30
+    print(f"  Waiting {PRE_SEND_SETTLE_SECONDS}s for composer/upload to settle...", flush=True)
     time.sleep(PRE_SEND_SETTLE_SECONDS)
     assert_safe_to_send(driver, project_url, prompt, jd_filename)
-    try:
-        button = wait_for_send_enabled(
-            driver, project_url, prompt, jd_filename, seconds=SEND_BUTTON_LOOKUP_SECONDS
-        )
-    except TimeoutException:
-        # Disabled button usually indicates upload/stale state; give it more time.
-        button = wait_for_send_enabled(
-            driver, project_url, prompt, jd_filename, seconds=SEND_TIMEOUT_SECONDS
-        )
 
-    methods = (["selenium_click", "actionchains_click", "javascript_click"]
-               if button is not None else []) + ["ctrl_enter", "enter"]
-    for i, method in enumerate(methods, start=1):
+    methods = ("selenium_click", "enter", "ctrl_enter")
+    last_detail = "no attempt made"
+    for attempt, method in enumerate(methods, start=1):
+        # Never retry once the composer has changed or submission may have started.
         assert_safe_to_send(driver, project_url, prompt, jd_filename)
-        found_button, enabled_now, button_info = probe_send_button(driver)
-        if found_button is not None and not enabled_now:
-            raise SubmissionUnconfirmed(
-                f'Send button turned disabled during fallbacks: {button_info}. '
-                'Refusing keyboard bypass; inspect the tab.'
-            )
-        print(f'  Send fallback {i}/{len(methods)}: {method}', flush=True)
+        button, enabled, info = probe_send_button(driver)
+        print(f"  Send attempt {attempt}/3: {method}; button={info}", flush=True)
         try:
-            perform_send_method(driver, method, button)
+            if method == "selenium_click":
+                if button is None or not enabled:
+                    last_detail = f"Send button unavailable: {info}"
+                else:
+                    driver.execute_script("arguments[0].scrollIntoView({block:'center'});", button)
+                    button.click()
+            else:
+                editor = wait_for_composer(driver)
+                editor.click()
+                editor = wait_for_composer(driver)
+                if method == "enter":
+                    editor.send_keys(Keys.ENTER)
+                else:
+                    editor.send_keys(Keys.CONTROL, Keys.ENTER)
         except (StaleElementReferenceException, WebDriverException, RuntimeError) as exc:
-            print(f'  {method} raised {type(exc).__name__}: {str(exc)[:200]}; verifying...', flush=True)
-            # Even a WebDriver exception can occur immediately after the click fired.
+            last_detail = f"{type(exc).__name__}: {str(exc)[:240]}"
+            print(f"  {method} raised {last_detail}; checking submission state...", flush=True)
+
         result = observe_send(driver, project_url, prompt)
-        if result == 'sent':
-            print(f'  CONFIRMED SENT by {method}: {driver.current_url}', flush=True)
-            return result
-        # A previously unsuccessful click may leave the editor visibly unchanged.
-        # Re-validate JD, prompt and upload before trying the next independent method.
+        if result == "sent":
+            print(f"  CONFIRMED SENT using {method}: {driver.current_url}", flush=True)
+            return "sent"
+        if result != "draft":
+            raise SubmissionUnconfirmed(
+                f"Submission may have started after {method} (state={result}); "
+                "not retrying this role to prevent duplicate CV requests."
+            )
+        last_detail = f"{method} did not submit; original prompt remains staged"
+
     raise TimeoutException(
-        'All guarded Send methods were tried but the original prompt/JD remain '
-        'unsent. Keeping the tab for manual review; not claiming success.'
+        f"All 3 Send attempts failed for this role: {last_detail}. "
+        "The role will be marked failed and the main loop will continue to the next role."
     )
 
 
@@ -1041,6 +991,7 @@ def run(daily_folder: Path, *, send: bool, force: bool,
     for request in requests:
         print(f"  {request.role}: {request.project_url}")
     print(f"Mode: {'SEND' if send else 'DRY RUN'}")
+    print("Each role opens a NEW Chrome tab; existing tabs are never scanned or switched.\n")
     print("No files will be downloaded or merged by this script.\n")
 
     pending = []
@@ -1076,27 +1027,19 @@ def run(daily_folder: Path, *, send: bool, force: bool,
                 if send and not force and prior_status in {'sent_unconfirmed', 'needs_review'}:
                     raise SubmissionUnconfirmed(
                         f'Previous status for {req.role} is {prior_status!r}. '
-                        'Check ChatGPT manually before using --force; duplicate submission is blocked.'
+                        'Check its prior tab before using --force; avoiding duplicate submissions.'
                     )
-
-                # Use only the currently active Chrome tab. Navigate to the Project,
-                # back up any restored text, clear it, remove stale composer files,
-                # then attach this role's JD and type the new prompt.
+                # ALWAYS create a dedicated NEW tab for this role. No window_handles
+                # iteration and no switch_to.window() over existing tabs.
                 old_draft = open_fresh_chat_tab(driver, req.project_url)
                 if old_draft:
                     backup_existing_draft(
-                        draft_backup_path,
-                        role=req.role,
-                        project_url=req.project_url,
-                        draft=old_draft,
+                        draft_backup_path, role=req.role,
+                        project_url=req.project_url, draft=old_draft,
                     )
-                    print(f'  Backed up existing composer text: {draft_backup_path.name}')
-
+                    print(f'  Backed up old composer text: {draft_backup_path.name}')
                 clear_project_landing_draft(driver)
-                print('  Composer cleared using Ctrl+A + Backspace')
-                remove_existing_composer_attachments(driver)
-                print('  Old composer attachments cleared/verified')
-
+                print('  Composer text cleared with Ctrl+A + Backspace; stale chips checked.')
                 required_files = (req.jd_path,)
                 print("  Using Project's existing specific.zip / master_prompt.txt")
                 print('  Attaching ONLY the current role JD')
@@ -1160,7 +1103,7 @@ def run(daily_folder: Path, *, send: bool, force: bool,
             if send and status != 'sent':
                 if continue_on_failure:
                     print(
-                        f'  FAILED {req.role}: Send not confirmed; preserving this tab. '
+                        f'  FAILED {req.role}: 3 Send attempts exhausted or submission needs review; preserving this role tab. '
                         'Continuing to the next INDEPENDENT role.', flush=True,
                     )
                 else:
