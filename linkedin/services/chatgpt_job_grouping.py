@@ -49,7 +49,7 @@ LEGACY_JSON_DIR = PROJECT_ROOT / "output" / "scarp"
 LOG_DIR = PROJECT_ROOT / "linkedin" / "output" / "grouping_chatgpt_logs"
 
 ROLE_FOLDERS = (
-    "aiengineer", "awsdataengineer", "dataengineer", "pythondeveloper", "others",
+    "pythondeveloper", "dataengineer", "aiengineer", "fintech_algotrading",
 )
 
 
@@ -120,21 +120,45 @@ def sha256_file(path: Path) -> str:
     return hash_.hexdigest()
 
 
-def make_short_prompt(date: str, filename: str, max_years: int, rows: int) -> str:
+
+def configured_market_mode() -> str:
+    """Read the market filter from scraper_config.json; CLI can override it."""
+    config_path = SERVICES_DIR / "scraper_config.json"
+    try:
+        data = json.loads(config_path.read_text(encoding="utf-8"))
+        mode = str(data.get("job_market_mode", "INTERNATIONAL_ONLY")).strip().upper()
+    except (OSError, json.JSONDecodeError, AttributeError, TypeError):
+        mode = "INTERNATIONAL_ONLY"
+    if mode not in {"INTERNATIONAL_ONLY", "ALL_MARKETS"}:
+        raise ValueError(
+            f"Invalid job_market_mode in {config_path}: {mode!r}. "
+            "Use INTERNATIONAL_ONLY or ALL_MARKETS."
+        )
+    return mode
+
+def make_short_prompt(
+    date: str, filename: str, max_years: int, rows: int,
+    market_mode: str = "INTERNATIONAL_ONLY",
+) -> str:
     folder = date.replace("-", "_")
+    mode = market_mode.strip().upper()
+    if mode not in {"INTERNATIONAL_ONLY", "ALL_MARKETS"}:
+        raise ValueError("market_mode must be INTERNATIONAL_ONLY or ALL_MARKETS")
     return (
         f"DATE={date}; INPUT={filename}; MAX_REQUIRED_YEARS={max_years}; "
-        f"OUTPUT_ZIP={folder}_job_groups.zip. "
+        f"JOB_MARKET_MODE={mode}; OUTPUT_ZIP={folder}_job_groups.zip. "
+        f"Use the latest available ChatGPT model selected in this Project. "
         f"Follow the ATTACHED {MASTER_PROMPT_NAME} exactly and analyze ALL "
         f"{rows} input records in the ATTACHED {filename}. "
-        f"Remove job-seeker/non-hiring posts and vacancies with a mandatory "
-        f"minimum experience above {max_years} years. "
-        f"Classify by FULL job description (not title only) into aiengineer, "
-        f"awsdataengineer, dataengineer, pythondeveloper or others. "
+        f"Apply the market-mode filter BEFORE grouping. Remove job-seeker/non-hiring "
+        f"posts and vacancies with a mandatory minimum experience above {max_years} years. "
+        f"Classify by FULL job description into exactly pythondeveloper, dataengineer, "
+        f"aiengineer, or fintech_algotrading. AWS/Azure/GCP data jobs all belong "
+        f"to dataengineer. Do not create an others group. "
         f"Keep relevant ads without email but never put N/A in email headers. "
         f"Create role JD TXT files ONLY for groups with at least 1 eligible job; "
         f"omit all zero-job role folders and TXT files. Always include "
-        f"grouping_audit.json with counts for all five groups inside "
+        f"grouping_audit.json with counts for all four groups inside "
         f"{folder}/, then deliver ONE real downloadable ZIP. "
         f"Report counts and reconcile every input record."
     )
@@ -506,11 +530,11 @@ def check_project_url(url: str) -> None:
 
 
 def submit(date: str, json_path: Path, master_path: Path, limit: int,
-           *, dry_run: bool, force: bool) -> int:
+           *, dry_run: bool, force: bool, market_mode: str = "INTERNATIONAL_ONLY") -> int:
     check_project_url(CHATGPT_GROUPING_PROJECT_URL)
     rows, fields = summarize_json(json_path)
     folder_date = date.replace("-", "_")
-    prompt = make_short_prompt(date, json_path.name, limit, rows)
+    prompt = make_short_prompt(date, json_path.name, limit, rows, market_mode)
     source_sha = sha256_file(json_path)
     master_sha = sha256_file(master_path)
     status_path = LOG_DIR / f"{date}.json"
@@ -523,6 +547,7 @@ def submit(date: str, json_path: Path, master_path: Path, limit: int,
     print(f"Raw record count:    {rows}")
     print(f"Master prompt:       {master_path}")
     print(f"Max experience:      {limit} required years")
+    print(f"Market mode:         {market_mode}")
     print(f"Output ZIP requested: {folder_date}_job_groups.zip")
     print(f"JSON fields sample:  {', '.join(fields[:30])}")
     print(f"Mode:                {'DRY RUN (offline only)' if dry_run else 'SEND'}")
@@ -555,6 +580,7 @@ def submit(date: str, json_path: Path, master_path: Path, limit: int,
         "master_prompt": str(master_path),
         "master_sha256": master_sha,
         "max_required_years": limit,
+        "job_market_mode": market_mode,
         "input_records": rows,
         "requested_zip": f"{folder_date}_job_groups.zip",
         "project_url": CHATGPT_GROUPING_PROJECT_URL,
@@ -663,6 +689,9 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--date", default=today_in_ist(), help="YYYY-MM-DD; defaults to today's IST date")
     p.add_argument("--max-years", type=int, default=MAX_REQUIRED_YEARS,
                    help="Maximum *minimum required* years in JD (default: 4)")
+    p.add_argument("--market-mode", choices=("INTERNATIONAL_ONLY", "ALL_MARKETS"),
+                   default=configured_market_mode(),
+                   help="Override scraper_config.json: INTERNATIONAL_ONLY excludes India; ALL_MARKETS includes India and overseas")
     p.add_argument("--json-path", type=Path,
                    help="Optional explicit scraper JSON instead of the day's default file")
     p.add_argument("--master-prompt", type=Path,
@@ -679,7 +708,8 @@ def main(argv: list[str] | None = None) -> int:
         if not master_path.is_file() or not master_path.stat().st_size:
             raise FileNotFoundError(f"Missing grouping master prompt: {master_path}")
         return submit(date, json_path, master_path, args.max_years,
-                      dry_run=args.dry_run, force=args.force)
+                      dry_run=args.dry_run, force=args.force,
+                      market_mode=args.market_mode)
     except Exception as exc:
         print(f"ERROR: {type(exc).__name__}: {exc}", file=sys.stderr)
         return 1

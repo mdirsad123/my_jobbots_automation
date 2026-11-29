@@ -157,3 +157,5 @@ data/local
 **/linkedin/output/**
 **/linkedin_job_bot/output/**
 **/noukrigulf_job_bot/output/**
+# Private recruiter send history used for the 30-day cross-role duplicate guard
+job_profile/specific/company/email_send_history.json

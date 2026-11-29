@@ -6,7 +6,7 @@ Save to:
 Run from the JobBots project root:
     python -m linkedin.services.chatgpt_cv_zip_downloader --dry-run
     python -m linkedin.services.chatgpt_cv_zip_downloader
-    python -m linkedin.services.chatgpt_cv_zip_downloader --role awsdataengineer
+    python -m linkedin.services.chatgpt_cv_zip_downloader --role fintech_algotrading
     python -m linkedin.services.chatgpt_cv_zip_downloader --date 2026-10-18
 
 Only roles with a nonempty <role>_jd.txt or jd.txt under today's date folder
@@ -65,17 +65,18 @@ from selenium.webdriver.support.ui import WebDriverWait
 
 # ========================= USER SETTINGS =========================
 ROLE_PROJECT_URLS: dict[str, str] = {
-    "aiengineer": (
-        "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project"
-    ),
-    "awsdataengineer": (
-        "https://chatgpt.com/g/g-p-6ad4d3df646481919b57dc116e98be5b/project"
+    "pythondeveloper": (
+        "https://chatgpt.com/g/g-p-6ad4d3d115b88191a0927cd7080b617d/project"
     ),
     "dataengineer": (
         "https://chatgpt.com/g/g-p-6ad4d3eb4e3881918beb94639237e5fb/project"
     ),
-    "pythondeveloper": (
-        "https://chatgpt.com/g/g-p-6ad4d3d115b88191a0927cd7080b617d/project"
+    "aiengineer": (
+        "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project"
+    ),
+    # Former AWS Data Engineer Project is re-used for FinTech & AlgoTrading.
+    "fintech_algotrading": (
+        "https://chatgpt.com/g/g-p-6ad4d3df646481919b57dc116e98be5b/project"
     ),
 }
 ROLE_FOLDERS = tuple(ROLE_PROJECT_URLS)
@@ -353,19 +354,13 @@ def open_latest_role_chat(
 # These are visible download labels in ChatGPT replies (the link text may NOT
 # include the ZIP filename, even when the file card above it does).
 ROLE_DOWNLOAD_LABELS: dict[str, tuple[str, ...]] = {
-    "aiengineer": (
-        "Download AI Engineer ZIP",
-        "Download AI Engineering ZIP",
-    ),
-    "awsdataengineer": (
-        "Download AWS Data Engineer ZIP",
-        "Download AWS Engineer ZIP",
-    ),
-    "dataengineer": (
-        "Download Data Engineer ZIP",
-    ),
-    "pythondeveloper": (
-        "Download Python Developer ZIP",
+    "pythondeveloper": ("Download Python Developer ZIP",),
+    "dataengineer": ("Download Data Engineer ZIP",),
+    "aiengineer": ("Download AI Engineer ZIP", "Download AI Engineering ZIP"),
+    "fintech_algotrading": (
+        "Download FinTech & AlgoTrading ZIP",
+        "Download FinTech AlgoTrading ZIP",
+        "Download FinTech ZIP",
     ),
 }
 

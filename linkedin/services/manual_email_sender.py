@@ -9,11 +9,11 @@ Expected folder structure
 job_profile/
 └── specific/
     └── company/
-        └── 2026_09_17/
-            ├── aiengineer/
-            ├── awsdataengineer/
+        └── 2026-09-17/
+            ├── pythondeveloper/
             ├── dataengineer/
-            └── pythondeveloper/
+            ├── aiengineer/
+            └── fintech_algotrading/
 
 For every role folder that exists, the script automatically discovers:
 
@@ -39,10 +39,10 @@ For every role folder that exists, the script automatically discovers:
 Usage
 -----
 From Python:
-    main(r"job_profile\specific\company\2026_09_17")
+    main("job_profile/specific/company/2026-09-17")
 
 From command line:
-    python manual_email_sender_automated.py "job_profile\specific\company\2026_09_17"
+    python -m linkedin.services.manual_email_sender "job_profile/specific/company/2026-09-17"
 
 Environment variables
 ---------------------
@@ -55,6 +55,7 @@ hard-coded in this script.
 
 from __future__ import annotations
 
+import json
 import mimetypes
 import os
 import re
@@ -63,6 +64,7 @@ import ssl
 import sys
 import time
 from dataclasses import dataclass
+from datetime import datetime, timedelta, timezone
 from email.message import EmailMessage
 from pathlib import Path
 from typing import Iterable, Sequence
@@ -80,8 +82,10 @@ for _stream in (sys.stdout, sys.stderr):
 # SENDER SETTINGS
 # ============================================================================
 
-EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "mdirsadtech7305@gmail.com")
-EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "ippq cczp hwkn jyrl")  # Use Gmail App Password from environment variable
+# Existing email-send configuration remains environment-driven. Never retain a
+# credential fallback in source code; drafts can still be generated/read locally.
+EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "").strip()
+EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "").strip()
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 587
 SEND_DELAY_SECONDS = 2
@@ -96,11 +100,17 @@ RECIPIENT_NAME = "Recruiter"
 # Process only these known folders, in this exact order.
 # Missing folders are skipped automatically.
 ROLE_FOLDERS = (
-    "aiengineer",
-    "dataengineer",
-    "awsdataengineer",
     "pythondeveloper",
+    "dataengineer",
+    "aiengineer",
+    "fintech_algotrading",
 )
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+EMAIL_HISTORY_PATH = (
+    PROJECT_ROOT / "job_profile" / "specific" / "company" / "email_send_history.json"
+)
+EMAIL_HISTORY_WINDOW_DAYS = 30
 
 # ============================================================================
 # EMAIL REGEX
@@ -564,6 +574,113 @@ def open_smtp_connection() -> smtplib.SMTP:
 
 
 # ============================================================================
+# CROSS-ROLE RECRUITER EMAIL GUARD
+# ============================================================================
+
+def _parse_history_timestamp(value: str) -> datetime | None:
+    try:
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc)
+
+
+def load_email_send_history(path: str | Path = EMAIL_HISTORY_PATH) -> dict:
+    """Load the persistent sent-email history; fail closed if it is malformed."""
+    history_path = Path(path)
+    if not history_path.exists():
+        return {"version": 1, "records": []}
+    try:
+        data = json.loads(history_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise RuntimeError(
+            f"Cannot safely read recruiter email history {history_path}: {exc}. "
+            "Fix or back up the JSON before sending more emails."
+        ) from exc
+    if not isinstance(data, dict) or not isinstance(data.get("records"), list):
+        raise RuntimeError(
+            f"Recruiter email history has an invalid structure: {history_path}. "
+            "Expected an object containing a records array."
+        )
+    return data
+
+
+def find_recent_different_role_send(
+    recipient_email: str,
+    current_role: str,
+    history: dict,
+    *,
+    now: datetime | None = None,
+    window_days: int = EMAIL_HISTORY_WINDOW_DAYS,
+) -> dict | None:
+    """Return a recent sent record to this recruiter for a DIFFERENT role."""
+    current_time = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    email_key = recipient_email.strip().casefold()
+    role_key = current_role.strip().casefold()
+    cutoff = current_time - timedelta(days=window_days)
+    recent_records: list[dict] = []
+    for record in history.get("records", []):
+        if not isinstance(record, dict) or str(record.get("status", "sent")).casefold() != "sent":
+            continue
+        if str(record.get("email", "")).strip().casefold() != email_key:
+            continue
+        sent_at = _parse_history_timestamp(record.get("sent_at"))
+        if sent_at is not None and cutoff <= sent_at <= current_time:
+            recent_records.append(record)
+
+    # A same-role repeat is explicitly allowed, even if older legacy history
+    # also shows a different role sent to this address in the same window.
+    if any(str(record.get("role", "")).strip().casefold() == role_key
+           for record in recent_records):
+        return None
+
+    return next((record for record in recent_records
+                 if str(record.get("role", "")).strip().casefold() != role_key), None)
+
+
+def record_successful_email(
+    recipient_email: str,
+    role_name: str,
+    subject: str,
+    *,
+    path: str | Path = EMAIL_HISTORY_PATH,
+    now: datetime | None = None,
+) -> None:
+    """Atomically record only a confirmed SMTP send, never a draft or failure."""
+    history_path = Path(path)
+    history = load_email_send_history(history_path)
+    current_time = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    history.setdefault("version", 1)
+    history.setdefault("records", [])
+    history["records"].append({
+        "email": recipient_email.strip(),
+        "role": role_name.strip(),
+        "subject": subject.strip(),
+        "sent_at": current_time.isoformat(timespec="seconds"),
+        "status": "sent",
+    })
+    # Keep 90 days for auditability while applying a 30-day cross-role guard.
+    keep_after = current_time - timedelta(days=90)
+    history["records"] = [
+        record for record in history["records"]
+        if isinstance(record, dict)
+        and (_parse_history_timestamp(record.get("sent_at")) or current_time) >= keep_after
+    ]
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = history_path.with_name(history_path.name + ".tmp")
+    try:
+        temporary.write_text(
+            json.dumps(history, indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        temporary.replace(history_path)
+    finally:
+        temporary.unlink(missing_ok=True)
+
+
+# ============================================================================
 # SEND ONE ROLE
 # ============================================================================
 
@@ -572,30 +689,61 @@ def send_all_emails(
     subject: str,
     body: str,
     attachment_paths: Sequence[str | Path],
+    *,
+    role_name: str,
+    history_path: str | Path = EMAIL_HISTORY_PATH,
 ) -> tuple[int, int]:
-    recipient_list = list(recipients)
+    # De-duplicate case-insensitively: recruiter addresses are not case-sensitive,
+    # and the JD may repeat an address with different casing.
+    recipient_list: list[str] = []
+    seen_recipients: set[str] = set()
+    for raw_email in recipients:
+        email = str(raw_email or "").strip()
+        email_key = email.casefold()
+        if email and email_key not in seen_recipients:
+            seen_recipients.add(email_key)
+            recipient_list.append(email)
+
+    if role_name not in ROLE_FOLDERS:
+        raise ValueError(
+            f"Unsupported role_name {role_name!r}; expected one of {ROLE_FOLDERS}"
+        )
 
     if not recipient_list:
+        print("No valid recipients found. Nothing was sent for this role.")
+        return 0, 0
+
+    history = load_email_send_history(history_path)
+    eligible_recipients: list[str] = []
+    skipped_cross_role = 0
+    for email in recipient_list:
+        previous = find_recent_different_role_send(email, role_name, history)
+        if previous:
+            skipped_cross_role += 1
+            print(
+                f"SKIP cross-role duplicate: {email} received role "
+                f"{previous.get('role')} within the last {EMAIL_HISTORY_WINDOW_DAYS} days; "
+                f"current role is {role_name}."
+            )
+            continue
+        eligible_recipients.append(email)
+
+    if not eligible_recipients:
         print(
-            "No valid recipients found. Nothing was sent for this role."
+            f"No emails sent for {role_name}: all {len(recipient_list)} recipient(s) "
+            "were blocked by the 30-day cross-role guard."
         )
         return 0, 0
 
     sent_count = 0
     failed_count = 0
-
     with open_smtp_connection() as server:
-        total = len(recipient_list)
-
-        for index, email in enumerate(
-            recipient_list,
-            start=1,
-        ):
+        total = len(eligible_recipients)
+        for index, email in enumerate(eligible_recipients, start=1):
             print(
                 f"[{index}/{total}] Sending email to: "
-                f"{RECIPIENT_NAME} <{email}>"
+                f"{RECIPIENT_NAME} <{email}> (role={role_name})"
             )
-
             try:
                 msg = build_message(
                     recipient_email=email,
@@ -603,47 +751,40 @@ def send_all_emails(
                     body=body,
                     attachment_paths=attachment_paths,
                 )
-
-                server.send_message(
-                    msg,
-                    from_addr=EMAIL_ADDRESS,
-                    to_addrs=[email],
-                )
-
+                server.send_message(msg, from_addr=EMAIL_ADDRESS, to_addrs=[email])
+                # Persist immediately after SMTP confirms success. If the history
+                # cannot be written, stop rather than continuing unguarded.
+                try:
+                    record_successful_email(
+                        email, role_name, subject, path=history_path
+                    )
+                except Exception as history_error:
+                    raise RuntimeError(
+                        f"Email was sent to {email}, but send history could not be saved. "
+                        f"Stop automation and repair {history_path}: {history_error}"
+                    ) from history_error
                 sent_count += 1
-                print(
-                    f"✅ Email sent successfully to {email}"
-                )
-
+                print(f"Email sent and history recorded: {email}")
             except smtplib.SMTPRecipientsRefused as exc:
                 failed_count += 1
-                print(
-                    f"❌ Recipient refused for {email}: {exc}"
-                )
-
+                print(f"Recipient refused for {email}: {exc}")
             except smtplib.SMTPException as exc:
                 failed_count += 1
-                print(
-                    f"❌ SMTP error while sending to {email}: {exc}"
-                )
-
+                print(f"SMTP error while sending to {email}: {exc}")
             except OSError as exc:
                 failed_count += 1
-                print(
-                    f"❌ File/network error while sending to "
-                    f"{email}: {exc}"
-                )
-
+                print(f"File/network error while sending to {email}: {exc}")
+            except RuntimeError:
+                # A message may already have been sent; do not proceed to the next
+                # recipient when the persistence guard is no longer trustworthy.
+                raise
             except Exception as exc:
                 failed_count += 1
-                print(
-                    f"❌ Unexpected error while sending to "
-                    f"{email}: {exc}"
-                )
-
+                print(f"Unexpected error while sending to {email}: {exc}")
             if index < total:
                 time.sleep(SEND_DELAY_SECONDS)
 
+    print(f"Cross-role blocked recipients: {skipped_cross_role}")
     return sent_count, failed_count
 
 
@@ -697,9 +838,8 @@ def process_role_folder(
         recipients=config.recipients,
         subject=subject,
         body=body,
-        attachment_paths=[
-            config.attachment_path,
-        ],
+        attachment_paths=[config.attachment_path],
+        role_name=role_name,
     )
 
 
@@ -713,7 +853,7 @@ def main(folder_path: str | Path) -> None:
 
     Example:
         main(
-            r"job_profile\specific\company\2026_09_17"
+            r"job_profile\specific\company\2026-09-17"
         )
     """
     validate_sender_settings()

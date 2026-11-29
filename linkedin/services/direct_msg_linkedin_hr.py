@@ -205,10 +205,10 @@ def extract_profile_urls(raw_text: str) -> list[str]:
 # ============================================================================
 
 ROLE_FOLDERS = (
-    "aiengineer",
-    "awsdataengineer",
-    "dataengineer",
     "pythondeveloper",
+    "dataengineer",
+    "aiengineer",
+    "fintech_algotrading",
 )
 
 # Handles:  # postedbyurl: ...

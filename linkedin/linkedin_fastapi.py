@@ -51,7 +51,8 @@ GROUPED_ROOT = LINKEDIN_DIR / "output" / "grouped_jobs"
 SCRAP_ROOT = LINKEDIN_DIR / "output" / "scarp"  # Original scraper spelling
 DOWNLOAD_ROOT = PROJECT_ROOT / "job_profile" / "download_zip_files"
 
-ROLE_NAMES = ("aiengineer", "awsdataengineer", "dataengineer", "pythondeveloper")
+# Four-role ChatGPT-led workflow contract.
+ROLE_NAMES = ("pythondeveloper", "dataengineer", "aiengineer", "fintech_algotrading")
 
 # Registry: service aliases and descriptions, for interactive OpenAPI docs.
 SERVICES: dict[str, dict[str, Any]] = {
@@ -569,7 +570,7 @@ def _artifacts(service: str, day: str) -> tuple[str, list[str], list[str]]:
                 group_counts = audit.get("group_counts", {})
                 if isinstance(group_counts, dict):
                     expected.extend(company_day / role / f"{role}_jd.txt"
-                                    for role in (*ROLE_NAMES, "others")
+                                    for role in ROLE_NAMES
                                     if int(group_counts.get(role, 0)) > 0)
             except (ValueError, TypeError, OSError):
                 pass  # Missing/invalid audit is already a required artifact.

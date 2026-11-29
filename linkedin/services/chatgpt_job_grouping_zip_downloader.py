@@ -61,11 +61,10 @@ GROUPING_PROJECT_URL = (
 )
 CHROME_DEBUGGER_ADDRESS = "127.0.0.1:9222"
 ROLES: dict[str, str] = {
-    "aiengineer": "AI Engineer",
-    "awsdataengineer": "AWS Data Engineer",
-    "dataengineer": "Data Engineer",
     "pythondeveloper": "Python Developer",
-    "others": "Others",
+    "dataengineer": "Data Engineer (AWS / Azure / GCP)",
+    "aiengineer": "AI Engineer",
+    "fintech_algotrading": "FinTech & AlgoTrading",
 }
 PROJECT_TIMEOUT_SECONDS = 75
 LATEST_CHAT_TIMEOUT_SECONDS = 55
@@ -624,6 +623,7 @@ def validate_grouping_zip(archive: Path, day: str) -> tuple[dict[str, bytes], di
             raise ValueError(f"TXT not valid UTF-8: {relative}") from exc
         labels = (
             f"# Role Group: {display_name}",
+            '# Market Mode:',
             '# Emails:',
             '# postedbyurl:',
             '# Jobs included:',
@@ -652,17 +652,37 @@ def validate_grouping_zip(archive: Path, day: str) -> tuple[dict[str, bytes], di
         raise ValueError("grouping_audit.json must be valid UTF-8 JSON") from exc
     if not isinstance(audit, dict):
         raise ValueError("grouping_audit.json must be a JSON object")
-    # Compare with standardized audit counts when present; enforce all five roles.
+    # The LLM prompt requires an explicit four-role audit. Fail closed rather
+    # than importing an incomplete/old five-role archive into the CV pipeline.
+    audit_mode = audit.get('job_market_mode')
+    if audit_mode not in {'INTERNATIONAL_ONLY', 'ALL_MARKETS'}:
+        raise ValueError("Audit must declare job_market_mode as INTERNATIONAL_ONLY or ALL_MARKETS")
+
     audit_counts = audit.get('group_counts')
-    if isinstance(audit_counts, dict):
-        for role, count in group_counts.items():
-            reported = audit_counts.get(role)
-            if not isinstance(reported, int) or isinstance(reported, bool):
-                raise ValueError(f"Audit missing valid group_counts[{role!r}]")
-            if reported != count:
-                raise ValueError(
-                    f"Audit mismatch {role}: audit={reported}, ZIP TXT={count}"
-                )
+    if not isinstance(audit_counts, dict) or set(audit_counts) != set(ROLES):
+        raise ValueError("Audit group_counts must contain exactly the four configured role slugs")
+    for role, count in group_counts.items():
+        reported = audit_counts.get(role)
+        if not isinstance(reported, int) or isinstance(reported, bool):
+            raise ValueError(f"Audit missing valid group_counts[{role!r}]")
+        if reported != count:
+            raise ValueError(
+                f"Audit mismatch {role}: audit={reported}, ZIP TXT={count}"
+            )
+        if count:
+            role_text = files[f"{role}/{role}_jd.txt"].decode('utf-8-sig')
+            if f"# Market Mode: {audit_mode}" not in role_text[:25000]:
+                raise ValueError(f"Market mode in {role} JD file does not match the audit")
+
+    emitted = audit.get('emitted_groups')
+    omitted = audit.get('omitted_zero_groups')
+    expected_emitted = {role for role, count in group_counts.items() if count > 0}
+    expected_omitted = set(ROLES) - expected_emitted
+    if not isinstance(emitted, list) or set(emitted) != expected_emitted:
+        raise ValueError("Audit emitted_groups does not match the non-empty role files")
+    if not isinstance(omitted, list) or set(omitted) != expected_omitted:
+        raise ValueError("Audit omitted_zero_groups does not match the omitted zero-job roles")
+
     return files, {'group_counts': group_counts, 'audit': audit}
 
 

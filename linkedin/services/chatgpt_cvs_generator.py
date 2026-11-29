@@ -65,10 +65,10 @@ from selenium.webdriver.support.ui import WebDriverWait
 # ============================= USER SETTINGS ==============================
 
 ROLE_FOLDERS = (
-    "aiengineer",
-    "awsdataengineer",
-    "dataengineer",
     "pythondeveloper",
+    "dataengineer",
+    "aiengineer",
+    "fintech_algotrading",
 )
 
 # Dedicated ChatGPT PROJECT landing pages, one project per ROLE.
@@ -77,7 +77,10 @@ ROLE_PROJECT_URLS: dict[str, str] = {
     "aiengineer": (
         "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project"
     ),
-    "awsdataengineer": (
+    # The former AWS Data Engineer Project slot is reused for the new
+    # FinTech & AlgoTrading profile. Refresh that Project's Sources/instructions
+    # with the updated chatgpt_cv_context.zip before its first FinTech run.
+    "fintech_algotrading": (
         "https://chatgpt.com/g/g-p-6ad4d3df646481919b57dc116e98be5b/project"
     ),
     "dataengineer": (

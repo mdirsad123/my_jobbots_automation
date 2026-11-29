@@ -123,4 +123,4 @@ Built full-stack business applications with Python APIs, React, MySQL, authentic
 
 ## **TARGET ROLES**
 
-**Target Roles:** Data Engineer | Python Developer | Backend Engineer | AI Engineer | GenAI / AI Automation Engineer | Cloud Data Engineer | FinTech Engineer | Data Platform Engineer
+**Target Roles:** Python Developer | Data Engineer (AWS/Azure/GCP) | AI Engineer / AI Automation | FinTech Backend Engineer | AlgoTrading Software Developer

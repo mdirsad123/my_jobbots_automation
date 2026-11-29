@@ -3,7 +3,7 @@ python -m linkedin.services.copy_group_role_specific_data
 
 Copy grouped LinkedIn role files into:
 
-job_profile/specific/company/<YYYY_MM_DD>/<role>/<role>_jd.txt
+job_profile/specific/company/<YYYY-MM-DD>/<role>/<role>_jd.txt
 
 Important:
 - No cleaning, filtering, parsing, or modification of the JD content.
@@ -29,21 +29,16 @@ DEFAULT_OUTPUT_ROOT = PROJECT_ROOT / "job_profile" / "specific" / "company"
 
 
 ROLE_PREFIXES: Dict[str, List[str]] = {
-    "aiengineer": ["aiengineer", "ai-engineer", "ai_engineer"],
+    "pythondeveloper": ["pythondeveloper", "python-developer", "python_developer"],
     "dataengineer": [
-        "dataengineer",
-        "data-engineer",
-        "data_engineer"
+        "dataengineer", "data-engineer", "data_engineer",
+        "awsdataengineer", "aws-dataengineer", "aws_dataengineer",
+        "azuredataengineer", "azure-dataengineer", "gcpdataengineer",
     ],
-    "awsdataengineer": [
-        "awsdataengineer",
-        "aws-dataengineer",
-        "aws_engineer"
-    ],
-    "pythondeveloper": [
-        "pythondeveloper",
-        "python-developer",
-        "python_developer",
+    "aiengineer": ["aiengineer", "ai-engineer", "ai_engineer"],
+    "fintech_algotrading": [
+        "fintech_algotrading", "fintech-algotrading", "fintechalgotrading",
+        "algotrading", "algo-trading", "algo_trading",
     ],
 }
 
@@ -65,13 +60,13 @@ def detect_role(filename: str) -> Optional[str]:
 
 def normalise_output_date(folder_name: str) -> str:
     """
-    Normalize common date folder formats to YYYY_MM_DD.
+    Normalize common date folder formats to YYYY-MM-DD.
 
     Examples:
-        2026-09-21 -> 2026_09_21
-        2026_09_21 -> 2026_09_21
-        21-09-2026 -> 2026_09_21
-        21_09_2026 -> 2026_09_21
+        2026-09-21 -> 2026-09-21
+        2026_09_21 -> 2026-09-21
+        21-09-2026 -> 2026-09-21
+        21_09_2026 -> 2026-09-21
     """
     value = folder_name.strip()
 
