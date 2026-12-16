@@ -1,0 +1,1185 @@
+{
+  "input_file": "2026-12-01(3).json",
+  "date": "2026-12-01",
+  "job_market_mode": "ALL_MARKETS",
+  "max_required_years": 4,
+  "total_raw_records": 120,
+  "invalid_records": 0,
+  "duplicate_records": 2,
+  "job_seeker_and_non_hiring_excluded": 1,
+  "experience_excluded": 42,
+  "market_excluded_india": 0,
+  "market_excluded_location_unknown": 0,
+  "unrelated_or_out_of_scope": 0,
+  "eligible_classified": 75,
+  "group_counts": {
+    "pythondeveloper": 1,
+    "dataengineer": 0,
+    "aiengineer": 74,
+    "fintech_algotrading": 0
+  },
+  "emitted_groups": [
+    "pythondeveloper",
+    "aiengineer"
+  ],
+  "omitted_zero_groups": [
+    "dataengineer",
+    "fintech_algotrading"
+  ],
+  "record_decisions": [
+    {
+      "reference": "1dfe8acfa294841c601f731ba6722108",
+      "input_index": 1,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "992eba977174c56a4c28644d2b424841",
+      "input_index": 2,
+      "decision": "excluded",
+      "reason": "job_seeker_or_candidate_self_promotion",
+      "title": "AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "970513659c3cd3e1a54c87238f834b27",
+      "input_index": 3,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "1d81d27c4d8c6ee36709cb1ad7110764",
+      "input_index": 4,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "d313b8cc1e97817098732b3a30766b1e",
+      "input_index": 5,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "Junior AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "bc9e461d22dc751e9e1f4d1a0ebc1c15",
+      "input_index": 6,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 1.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "5566ffb941f8d0f6902efc6b4806daa1",
+      "input_index": 7,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "Senior AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "d2fab97b1b58f738ccf86f5a77fa25b5",
+      "input_index": 8,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 0.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "549437e3ef54925c217da1c4109e80a6",
+      "input_index": 9,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "a9186e31ce5d2725039b5e628abfe697",
+      "input_index": 10,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "Generative AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "e983780a85d446db59f6c7d67cf09c7d",
+      "input_index": 11,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "1ac45bdc46f4e47046059f692d5d4b3d",
+      "input_index": 12,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "8125ee89c34afab8e9ea09e5d81fca05",
+      "input_index": 13,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "cdf647b20829a78bb42d641f13f0aaf8",
+      "input_index": 14,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "06aadd520c76e5e7fae6316dfeb96e8a",
+      "input_index": 15,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "b703b18670813aa16433433e16d48dbb",
+      "input_index": 16,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 10.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "517ef71d61c213164f233b8c76985241",
+      "input_index": 17,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "Senior Generative AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "3972126f263f31800fc0140ff093340e",
+      "input_index": 18,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "56b82e37f6ef42f0b84ae9d6d1b53f98",
+      "input_index": 19,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "5f2c640f092561744399f898e5c177dd",
+      "input_index": 20,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "c9186c7d08ade3e1ea8268987dd98454",
+      "input_index": 21,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "Junior AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "9532583a78a120984d8357c74364ee48",
+      "input_index": 22,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "512477de8d14d48bd4371e64b175ff65",
+      "input_index": 23,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "6a053ce6efdfa6c29eca4a34c3e2de91",
+      "input_index": 24,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "b7af6fff4d82d1e50f42aea6f29d9dcd",
+      "input_index": 25,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "11800ea24854ec022611c056f19fda5f",
+      "input_index": 26,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "1dbe12712ed4edeaba82c144a5391ff3",
+      "input_index": 27,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "GenAI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "259498107be157c40e5419f597dfe6b1",
+      "input_index": 28,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 10.0,
+      "title": "Senior AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "4b881c42e23f50c194d38082af85f0cf",
+      "input_index": 29,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 10.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "6bff06a4d5dec4ad449115b10858727f",
+      "input_index": 30,
+      "decision": "excluded",
+      "reason": "duplicate_of_5f2c640f092561744399f898e5c177dd",
+      "duplicate_of": "5f2c640f092561744399f898e5c177dd",
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "92466cfd99bcc7148a7aa297815f8b07",
+      "input_index": 31,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "b4fef907ad341b22b97f2bfa0056790a",
+      "input_index": 32,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "65d3d27117cb8153ff575a20a1166dc8",
+      "input_index": 33,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "66e9e415ff3a2e11f0073dfbd450efae",
+      "input_index": 34,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "f0e3f11b415c1e4ec2077a8797bf0d8d",
+      "input_index": 35,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "4b891b82ef393faffb79e0ae01629159",
+      "input_index": 36,
+      "decision": "included",
+      "group": "pythondeveloper",
+      "reason": "explicit Python Developer vacancy; post lists a distinct Python Developer opening",
+      "mandatory_experience_years": 0.0,
+      "title": "PYTHON DEVELOPER",
+      "company": "unknown"
+    },
+    {
+      "reference": "ee2e1986a5e1d963bd5921c988dd65c6",
+      "input_index": 37,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 4.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "1734d0e4c168dd0a636bb6021e1b5b15",
+      "input_index": 38,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI Engineer",
+      "company": "International Client"
+    },
+    {
+      "reference": "b1d3325f428a0e51134f62f881f03257",
+      "input_index": 39,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "570a098a71a10a3b9c3417e5609c0c14",
+      "input_index": 40,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "1a845410c4528bd22e25cc81e5772ce8",
+      "input_index": 41,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "b7023969c2f8cceade19624760d4f9c1",
+      "input_index": 42,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 0.0,
+      "title": "Machine Learning Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "b3dc5a3e6d9d38df40b6a1e144981fc3",
+      "input_index": 43,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "49ef45aff1fa3231c8fb9a219bd40c5e",
+      "input_index": 44,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "df58cc49a84797ff3c14efcbe542be6d",
+      "input_index": 45,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "2edcbbca7d7190cf59cdac68de08de82",
+      "input_index": 46,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "ea6aa9b248b15c42b82b95ea9a4b13e9",
+      "input_index": 47,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "be3e8fdf833feb879aef305470b15e89",
+      "input_index": 48,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "46717eade9862c81f769461773e08484",
+      "input_index": 49,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "Junior AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "d462c0ea3005acd965ce8400e85b6409",
+      "input_index": 50,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI Engineer",
+      "company": "TalentHop"
+    },
+    {
+      "reference": "27075a82b1759546ce16e85820fcdc13",
+      "input_index": 51,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "801795a1f463f09b58645088d0434f90",
+      "input_index": 52,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "835ede553195fb65bb03365a62b2834f",
+      "input_index": 53,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 4.0,
+      "title": "AI Engineer",
+      "company": "Amanzi Consulting Private Limited"
+    },
+    {
+      "reference": "c247d8634c93becef31236347af677d2",
+      "input_index": 54,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "GENAI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "6c1d4ae0e4fd5c1046485b4d41e911cb",
+      "input_index": 55,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "8911eea8a10a69b2ef7a7c09a0715ddb",
+      "input_index": 56,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "d92b79bf14f4f803b75065fcbf9ed216",
+      "input_index": 57,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "62c36deafc075adc29e88d4488245731",
+      "input_index": 58,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "14efaaf7c1530b5051a4d32249540992",
+      "input_index": 59,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "b9a1e7424e0a51a9f1058fae324d38e7",
+      "input_index": 60,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "b3491a11f8c4909d42c13f336a3e9ca1",
+      "input_index": 61,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 7.0,
+      "title": "AI Backend Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "ca1d7c5aca6303c6ddc7f5db5e85e962",
+      "input_index": 62,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "Senior AI Engineer",
+      "company": "Senior AI Engineer"
+    },
+    {
+      "reference": "dbfd2cc3e934d97874ac4da87638f30f",
+      "input_index": 63,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "8066335dcc8672e3a3096287c335bbab",
+      "input_index": 64,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI engineer",
+      "company": "Lead Agentic AI engineer"
+    },
+    {
+      "reference": "69f1020a323de0b22931f60b2ab1ca4c",
+      "input_index": 65,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "Persistent Systems"
+    },
+    {
+      "reference": "eca21789523068e4390c013836d0aafe",
+      "input_index": 66,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "9f92fbd87559620d13437d65c5b4151b",
+      "input_index": 67,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "55c0d981995a31697947a0c238feab88",
+      "input_index": 68,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI / ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "02b2e12b4c22615d813f8fd46297f3c7",
+      "input_index": 69,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "3214dbed10be155e36a20971a99c8487",
+      "input_index": 70,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "268f78f1a53193b3571dd4f15db5b7bb",
+      "input_index": 71,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Automation Engineer",
+      "company": "CCI"
+    },
+    {
+      "reference": "de46139894fedf39a659386450f13453",
+      "input_index": 72,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "e85c3898895e04fe444dfa7172e502fc",
+      "input_index": 73,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 7.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "ddea6a8eb62838251171f3e995c8fcac",
+      "input_index": 74,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "19021b1b37eac9df06f38822cc47d5b2",
+      "input_index": 75,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "ba276eb546ea3689e48290ff59262d24",
+      "input_index": 76,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "0060d615aaf550b6d7b2627bad7da276",
+      "input_index": 77,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "Generative AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "4e21b5f078e51aa3fbb0990bfd0512af",
+      "input_index": 78,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "GenAI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "da7420448684afb59becd47fd2cc9299",
+      "input_index": 79,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "883218f3503d1f4b4d939aeeecda49a7",
+      "input_index": 80,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 1.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "434d5e88c25920ca99d58083c4a855d4",
+      "input_index": 81,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "88f64d95fd6ce3e67ad721e3174daac4",
+      "input_index": 82,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "Anshika"
+    },
+    {
+      "reference": "417c067c03837651302f717f4e9c88fd",
+      "input_index": 83,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "41fe294eb9e6ca89ddce16e7a34d6f28",
+      "input_index": 84,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "4e64b0d472352cf56e8a12803f02ea92",
+      "input_index": 85,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "ab386b10f1c0d1ac86609c9fe5d44133",
+      "input_index": 86,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "75fb4223107dbf3511317701084cba7b",
+      "input_index": 87,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "04be6de6e9139e5429a5058989f6a7b5",
+      "input_index": 88,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "41fd12217bd7e1da00131734a301d9d0",
+      "input_index": 89,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "6f9252f6b50fb8587d2729eb2e259b07",
+      "input_index": 90,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "0e1e5e27a3d67373eaf1dbf3d3207b2c",
+      "input_index": 91,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "f493de078d799f7cae7b9fb4fe2c9a01",
+      "input_index": 92,
+      "decision": "excluded",
+      "reason": "duplicate_of_0e1e5e27a3d67373eaf1dbf3d3207b2c",
+      "duplicate_of": "0e1e5e27a3d67373eaf1dbf3d3207b2c",
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "45952ede7216f48febe114c6c36e4616",
+      "input_index": 93,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI/ML Engineer",
+      "company": "J7 Technology Solutions Private Limited"
+    },
+    {
+      "reference": "180fec1175eba804998465ef625e1ae0",
+      "input_index": 94,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 3.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "801764ef9de6de89c7d23151f36232d9",
+      "input_index": 95,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "52ad54fe318a7065c433d2e29de9c1df",
+      "input_index": 96,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI/ML ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "1a79c492522ad25c4039e560eb574d06",
+      "input_index": 97,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 7.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "2bd73e8e6e5ac4a5d09e275f7b0e09d6",
+      "input_index": 98,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "7616e2b57d6117252f66074c2d01e44a",
+      "input_index": 99,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "Data Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "7365bb12e3d5272af43be7c1aa66e10a",
+      "input_index": 100,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "f0d9951fd693eef1af7db5dc786d5a9f",
+      "input_index": 101,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "b07eb14cd90b86f61f54e1909d15b225",
+      "input_index": 102,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "b934e87a751eded2fe1c4d5db83854ff",
+      "input_index": 103,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "bf4c5067df3410ee5cbe3220fa07d708",
+      "input_index": 104,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "ba6a1d37d4e914eace86cc4afd34c70f",
+      "input_index": 105,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 8.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "4be9ed8641eca6893380f12056a8e91f",
+      "input_index": 106,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "7590368d0a3a858594ae54c53f78fff8",
+      "input_index": 107,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "2c68baa6383853ebc59107787fa2ccc7",
+      "input_index": 108,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "e29917fdc89053cb9606c9a20387e711",
+      "input_index": 109,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 2.0,
+      "title": "AI/ML ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "166795909dd3771ebee212012460a353",
+      "input_index": 110,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI/ML Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "f2d5134249a679c9b112dd5d51fda206",
+      "input_index": 111,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": 0.0,
+      "title": "AI/ML ENGINEER",
+      "company": "unknown"
+    },
+    {
+      "reference": "a35247dd52fdc6e15b92ecc6bd36421b",
+      "input_index": 112,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 5.0,
+      "title": "AI Engineer",
+      "company": "AI Engineer (Verified job)"
+    },
+    {
+      "reference": "689e17826fb8111d4aeeba87729793e4",
+      "input_index": 113,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 10.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "f2e2d574109d3ba9e6f54adfb060455f",
+      "input_index": 114,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "Senior AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "a5d69e009fc3dc83e6df7b919234c2f2",
+      "input_index": 115,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 14.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "235ea92b43e348e85b997a5d756ac8c5",
+      "input_index": 116,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "Senior AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "bad1b3a9a28873216b07fe5bb6637cb7",
+      "input_index": 117,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "562e9dd659f123e51f37e9154b1213bd",
+      "input_index": 118,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "Data Engineer",
+      "company": "unknown"
+    },
+    {
+      "reference": "e0ee1ae486592882fa79ab551473b96f",
+      "input_index": 119,
+      "decision": "included",
+      "group": "aiengineer",
+      "reason": "AI/ML or GenAI application/system is the central engineering deliverable",
+      "mandatory_experience_years": null,
+      "title": "AI Engineer",
+      "company": "Jopana Healthcare Technology Pvt Ltd"
+    },
+    {
+      "reference": "5296d0f791ea19cdc1c1b24a27a464df",
+      "input_index": 120,
+      "decision": "excluded",
+      "reason": "mandatory_minimum_experience_exceeds_4_years",
+      "mandatory_experience_years": 6.0,
+      "title": "AI Engineer",
+      "company": "unknown"
+    }
+  ]
+}

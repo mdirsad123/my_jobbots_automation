@@ -1,0 +1,19 @@
+Subject: Application for Python Developer – FinTech & Financial Systems
+
+Dear Hiring Team,
+
+I am interested in Python Developer opportunities focused on FinTech, financial-market technology and finance-data systems. I bring 3+ years of experience building Python backend services, SQL-driven business applications, AWS ETL pipelines and finance-workflow automation.
+
+My relevant experience includes:
+- Developing Python/PySpark data pipelines for invoice, remittance and credit-memo processing using AWS Glue, Lambda, Step Functions, S3, DynamoDB and Redshift.
+- Building REST APIs and event-driven workflows with Python, Flask/FastAPI, SQL, MySQL, SQS and AWS services, with Git/GitHub and Pytest-based development workflows.
+- Developing an independent algorithmic-trading platform with historical backtesting/replay, market/candle processing, demo-broker integration, position/order reconciliation and risk-control logic.
+
+I would welcome the opportunity to discuss how my Python, backend and finance-data engineering experience could support your team's requirements. My direct experience is strongest in Python, APIs, data pipelines and independent trading-platform engineering; I do not claim institutional FIX/ITCH/OUCH/SWIFT or exchange-member connectivity experience.
+
+Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

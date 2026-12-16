@@ -17,6 +17,7 @@
     "\"ETL Engineer\" AND hiring",
     "#dataengineer",
     "#pythondeveloper",
+    "#python",
     "(\"Python Developer\" OR \"Python Backend Engineer\" OR \"Python Software Engineer\" OR \"Backend Developer Python\" OR \"Backend Engineer Python\")",
     "(\"FastAPI Developer\" OR \"Flask Developer\" OR \"Django Developer Python\" OR \"Python API Developer\")",
     "(\"Python Automation Engineer\" OR \"Software Engineer Python\" OR \"Software Developer Python\")",
@@ -32,7 +33,9 @@
     "(\"Algorithmic Trading Developer\" OR \"Algo Trading Developer\" OR \"Algotrading Developer\" OR \"Python Trading Developer\")",
     "(\"Trading Systems Engineer\" OR \"Trading Platform Developer\" OR \"Trading Software Engineer\" OR \"Trading Automation Engineer\")",
     "(\"Broker API Developer\" OR \"Brokerage API Developer\" OR \"Broker Integration Developer\" OR \"Execution Systems Developer\")",
-    "(\"FinTech Python Developer\" OR \"Financial Software Engineer\" OR \"Trade Automation Developer\")"
+    "(\"FinTech Python Developer\" OR \"Financial Software Engineer\" OR \"Trade Automation Developer\")",
+    "#python",
+    "#algotrading"
   ],
   "target_roles": {
     "pythondeveloper": [
@@ -211,6 +214,6 @@
   "max_required_years": 4,
   "enforce_max_required_years": false,
   "max_stagnant_scrolls": 3,
-  "search_content_type": "job_posts",
-  "job_market_mode": "INTERNATIONAL_ONLY"
+  "search_content_type": "all_posts",
+  "job_market_mode": "ALL_MARKETS"
 }

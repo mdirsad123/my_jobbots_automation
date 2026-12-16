@@ -1,0 +1,17 @@
+Subject: Application for Python Developer
+
+Dear Hiring Team,
+
+I am interested in Python Developer opportunities and bring 3+ years of experience building Python backend services, REST APIs, business applications, and cloud-integrated data workflows.
+
+My relevant experience includes:
+- Developing Python REST APIs and business workflows using Flask, FastAPI, and MySQL.
+- Building Python/AWS data and document automation workflows with Glue, PySpark, Lambda, S3, SQS, and Step Functions.
+- Supporting API integrations, database optimization, debugging, and test-oriented development with Pytest and Unittest.
+
+I would welcome the opportunity to discuss how my backend development and automation experience could contribute to your team. Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

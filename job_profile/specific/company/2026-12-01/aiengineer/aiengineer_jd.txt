@@ -1,0 +1,3989 @@
+# Role Group: AI Engineer
+# Market Mode: ALL_MARKETS
+# Emails: ST00735484@TechMahindra.com, rana.muzaffar@azairo.com, riyarajeev53@gmail.com, charan.kumar@acldigital.com, harshithad693@gmail.com, learnai@learnergalaxy.com, hr@techgencia.com, careers@cyrino.com, bhaveshsindhi5@gmail.com, recruitment@arkavanta.com, adlin.asha@softobiz.com, simisamal35@gmail.com, venkata.r@whiztekcorp.com, careers@vextarainfo.com, resume.Ashutosh.s@valzosoft.com, Ashutosh.s@valzosoft.com, adlenapinheiro@yahoo.com, ramya@meraki-tw.com, quantrecruitershivani@gmail.com, singhdeosuchi@gmail.com, jobs@intensifytech.com, chennai@brraysoft.com, usurisetti@primusglobal.com, suprajaperam25@gmail.com, yakshika.basnal@amanzigroup.co.in, Meghana@covetitinc.com, raitarun772@gmail.com, mailtochander1996@gmail.com, gvaishnavi@theaimatters.com, tatla@primusglobal.com, hr@rkconsulting.co.in, asaad@ccipk.com, Madhuri@Trackmind.com, bansalitadvisory+mon@gmail.com, velionitpvtltd@gmail.com, pragati@absoluting.com, pratik@zodiachrc.com, mkumpatla@techtrovesoft.com, renuka.m@spiceorb.com, Anshika.Gangwar@mamsys.com, dsavanam@primusglobal.com, career@techopusin.com, contact@artowebix.in, alyssa.maranan@quesscorp.ph, mjavvaji@primusglobal.com, bhardwajvineet51@gmail.com, mannan@spsolinc.com, Tanyakharb47@gmail.com, achirala@primusglobal.com, stammisetty@primusglobal.com, HR@softwarealliance.io
+# postedbyurl: https://www.linkedin.com/in/saurabhjha/, https://www.linkedin.com/in/rana-muzaffar-safdar-628969253/, https://www.linkedin.com/company/heydata/, https://www.linkedin.com/in/riya-rajeev-0bbaa4241/, https://www.linkedin.com/company/bytenetwork/, https://www.linkedin.com/in/gaurav-paliwal-b2b18890/, https://www.linkedin.com/in/harshitha-d-26387a44a/, https://www.linkedin.com/company/learnergalaxy/, https://www.linkedin.com/company/cyrino/, https://www.linkedin.com/in/bhavesh-sindhi-06b5b426b/, https://www.linkedin.com/in/manoj-kumar-kulhari-6aba6b9/, https://www.linkedin.com/company/missing-link-hire/, https://www.linkedin.com/company/techgencia-private-limited/, https://www.linkedin.com/in/parameswarreddy/, https://www.linkedin.com/in/simi-samal-5809b22b8/, https://www.linkedin.com/in/venkat-ramana-987b0649/, https://www.linkedin.com/in/sai-kumar-shivarathri-4a432b258/, https://www.linkedin.com/in/ashutosh-singh-37270b256/, https://www.linkedin.com/company/techtalentresourcing/, https://www.linkedin.com/in/mary-adlena-a-pinheiro-625b5974/, https://www.linkedin.com/in/serhii-tretiak-a184b9440/, https://www.linkedin.com/in/ramya-r14/, https://www.linkedin.com/in/mylesvines/, https://www.linkedin.com/company/quant-recruiters/, https://www.linkedin.com/in/sobhangini-singhdeo-622110302/, https://www.linkedin.com/in/olena-kolotylo-444423438/, https://www.linkedin.com/in/nataliia-punda-062328443/, https://www.linkedin.com/in/sneha-n-87b5b7207/, https://www.linkedin.com/in/tara-uma-devi-66a9652b5/, https://www.linkedin.com/in/supraja-peram-5a839134a/, https://www.linkedin.com/in/muhammad-fahad-158805445/, https://www.linkedin.com/in/yakshika-basnal-95b92126b/, https://www.linkedin.com/in/bilal-izhar-bba885311/, https://www.linkedin.com/in/meghna-k-614a44169/, https://www.linkedin.com/company/talentxo/, https://www.linkedin.com/in/tarun-rai-180351142/, https://www.linkedin.com/in/prathamesh-jadhav-9069061b3/, https://www.linkedin.com/in/purna-chander-racha/, https://www.linkedin.com/in/g-vaishnavi-1a8b55214/, https://www.linkedin.com/in/atla-teja-durga-reddy-33762b294/, https://www.linkedin.com/in/geervani-harish-%E3%82%AE%E3%83%BC%E3%83%AB%E3%83%AF%E3%83%8B%E3%83%BB%E3%83%8F%E3%83%AA%E3%82%B7%E3%83%A5-1aa2b825a/, https://www.linkedin.com/in/umang-dhall-a156611b3/, https://www.linkedin.com/in/asaad-zaheer/, https://www.linkedin.com/in/rattesh/, https://www.linkedin.com/in/jyothi-inakollu-82b221b2/, https://www.linkedin.com/in/zodiachrc/, https://www.linkedin.com/in/manikanta-kumpatla-99827b234/, https://www.linkedin.com/in/renuka-molleti-a5a34731a/, https://www.linkedin.com/in/anshika-gangwar-6484ba344/, https://www.linkedin.com/in/reddy-dharmendra/, https://www.linkedin.com/company/techopus-innovations/, https://www.linkedin.com/company/vinay_iq/, https://www.linkedin.com/in/arto-webix-7452b2436/, https://www.linkedin.com/in/shakuntala-hipparge-b471163bb/, https://www.linkedin.com/in/alyssa-maranan-589936167/, https://www.linkedin.com/in/javvajimounika280504/, https://www.linkedin.com/in/vineet-bhardwaj-ab6457382/, https://www.linkedin.com/company/swiftpacesolutions/, https://www.linkedin.com/in/tanu-kharb-b22547326/, https://www.linkedin.com/company/pragetx/, https://www.linkedin.com/in/madhura-dhore-33689b232/, https://www.linkedin.com/in/amrutha-varshini-chirala/, https://www.linkedin.com/in/sunil-tammisetty2/, https://www.linkedin.com/in/software-alliance-hr-0b196720b/, https://www.linkedin.com/in/dipak-prajapati-643032372/, https://www.linkedin.com/company/codento-oy/, https://www.linkedin.com/in/viswa-chaitanya-chilakalapoodi-60454521/, https://www.linkedin.com/in/kavipriyanhr/
+# Jobs included: 74
+======================================================================
+
+## Job 1: AI Engineer | Company not specified
+Job reference: 1dfe8acfa294841c601f731ba6722108
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: Saurabh Jha
+
+🚀
+#TechMahindra
+Hiring: AI Engineer – Networking & Generative AI
+Looking for professionals who bring together the power of
+AI/GenAI and Enterprise Networking
+.
+Core skills we’re looking for:
+🔹 Python
+🔹 Generative AI & LLMs
+🔹 RAG & Vector Databases
+🔹 Agentic AI – LangGraph / LangChain / AutoGen / CrewAI
+🔹 TCP/IP, Routing & Switching,
+🔹 SD-WAN / Enterprise Networking
+🔹 REST APIs / Microservices
+🔹 AWS / Azure / GCP
+Experience applying AI to
+network troubleshooting, analytics, observability, anomaly detection or automation
+would be highly relevant.
+📩 If you have a strong combination of
+Networking + GenAI + Python
+, please apply or reach out to
+ST00735484@TechMahindra.com
+.
+#Hiring
+#AIEngineer
+#GenerativeAI
+#AgenticAI
+#GenAI
+#LLM
+#RAG
+#Python
+#Networking
+#SDWAN
+#NetworkAutomation
+Saurabh Jha
+Chetan Shah
+Shailesh Katti
+Ravi Pandikunta
+Natarajan Venkatesan
+Madhu Chelimela
+Naveen Vitala
+Chetan Yalambalse
+Shree Shaila Murthy M
+Smita Tiwari
+----------------------------------------------------------------------
+
+## Job 2: AI Engineer | Company not specified
+Job reference: 970513659c3cd3e1a54c87238f834b27
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+We're Hiring: AI Engineer with Embassy & Documentation Expertise
+We are looking for a rare dual-profile professional who combines
+AI engineering skills
+with
+hands-on embassy and consular experience
+.
+About the Role
+Start
+remotely
+, with the opportunity to
+relocate abroad as a promotion
+based on performance.
+What You'll Do
+Build AI tools to automate document scrutiny and verification
+Review and validate embassy and visa documentation
+Ensure compliance with embassy rules, regulations and procedures
+Develop workflows that reduce errors and speed up processing
+Collaborate with teams across borders
+What We're Looking For
+Strong background in AI/ML, Python, and automation
+Experience with embassy, consulate, or visa documentation processes
+Knowledge of document scrutiny, attestation, and legal requirements
+Attention to detail, integrity and confidentiality
+Good communication skills in English (additional languages are a plus)
+Why Join Us?
+Remote start with a clear path to an international posting
+Unique role at the intersection of technology and diplomacy
+Long-term growth and career advancement
+Interested?
+Send your CV and a short note about your AI and embassy experience to:
+rana.muzaffar@azairo.com
+Please share this post with anyone who might be a great fit!
+#Hiring
+#AIEngineer
+#EmbassyJobs
+#RemoteJobs
+#Diplomacy
+#DocumentVerification
+#Python
+#Automation
+#InternationalCareers
+#JobOpening
+----------------------------------------------------------------------
+
+## Job 3: AI Engineer | Company not specified
+Job reference: 1d81d27c4d8c6ee36709cb1ad7110764
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fdi6g6PsK&urlhash=rskn&mt=gaoqYg0m2cBV-yykLRyYJ6qbiBDHwsU-AvZoZ2Lfakw8aX49HnEi1RXwxV08Fwk32-0pPtz-gE02o6A250grvcex1njPDZ0LfyjnLgZfnHG04wLYNDufjk3NhmVA4o5Ltj-5HHk673Z9YjiTKp9j-M4A0wUT4TmzkSMEPJwVIb3vBuKvQovNXBJwCcew364&isSdui=true
+Posted By: heyData
+
+🚀
+Beyond prompting. Beyond prototypes. Build AI that runs in production.
+We're growing our AI team at
+heyData
+and are looking for an
+AI Engineer (all genders)
+to shape the future of AI-powered compliance.
+Here's what you'll be working on:
+⚡
+LLMs & Generative AI:
+Build production-grade features with OpenAI, Anthropic and Mistral.
+⚡
+RAG & Retrieval:
+Engineer pipelines, optimize embeddings, vector databases and retrieval strategies.
+⚡
+AI Agents:
+Develop intelligent multi-step workflows using LangChain or LlamaIndex.
+⚡
+AI Infrastructure:
+Build Python services, REST APIs and data pipelines within our AWS environment.
+⚡
+MLOps & Evaluation:
+Own model deployment, CI/CD, performance monitoring, experimentation and fine-tuning.
+You'll have the technical freedom and end-to-end ownership to turn complex problems into scalable AI solutions that real customers use.
+We're looking for an engineer who doesn't just use AI – but knows how to engineer it.
+📍 Berlin / Munich | Hybrid
+👉 Join us:
+https://lnkd.in/di6g6PsK
+#Hiring
+#AIEngineer
+#LLM
+#RAG
+#AIAgents
+#MLOps
+#GenerativeAI
+#JoinheyData
+----------------------------------------------------------------------
+
+## Job 4: Junior AI/ML Engineer | Company not specified
+Job reference: d313b8cc1e97817098732b3a30766b1e
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 *Were Hiring | Junior AI/ML Engineer | USA 🇺🇸
+*📢 *Available for candidates based in the USA
+*We’re currently looking for a *Junior AI/ML Engineer* to support innovative Artificial Intelligence and Machine Learning projects with our U.S. clients.
+🔹 *Required Skills:*
+✅ Python
+✅ Machine Learning Fundamentals
+✅ TensorFlow or PyTorch
+✅ Data Preprocessing amp; Model Training
+✅ SQL Basics
+✅ Git / GitHub
+✅ Strong Problem-Solving Skills
+⭐ *Preferred Skills:*
+✔️ Exposure to NLP, Computer Vision, or Generative AI projects
+✔️ Internship or academic project experience
+📍 *Location:* USA
+💼 *Employment Type:* C2C / W2
+📩 *Interested candidates:
+*If you’re looking for *C2C or W2 opportunities* and would like your profile to be presented for relevant client opportunities, please share your updated resume via email
+[
+riyarajeev53@gmail.com
+](mailto:
+riyarajeev53@gmail.com
+)*.
+⚡ *Client Opportunities | Profile Submission | Career Growth
+*
+#Hiring
+#JuniorAIEngineer
+#AIEngineer
+#MachineLearning
+#ArtificialIntelligence
+#Python
+#TensorFlow
+#PyTorch
+#C2C
+#W2
+#USJobs
+#TechCareers
+#OpenToWork
+----------------------------------------------------------------------
+
+## Job 5: AI Engineer | Company not specified
+Job reference: bc9e461d22dc751e9e1f4d1a0ebc1c15
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdDDNz8Sn&urlhash=qLTV&mt=JiamQvchR_qnyImiyDKx8crmPXumaSita_WhB7yec5AJRqhmHGqT5C9fvFsnlr_wWC6oqDw8XL7l5C2yCWItvMsXkO9y_rbaKkZUt3prWyjwGMWcbUG6HKLyXguJPceLyh8GR4eBBgci5stNwIkZPnJczlPND2-92DNnNjkQPpmTRzLZSW6KF-ZrVwVxljQ&isSdui=true
+Posted By: N/A
+
+🚀 WE'RE HIRING | Associate Software Engineer – AI Engineer
+athGADLANG is looking for a talented Associate Software Engineer (AI Engineer) to join our team in Lahore!
+If you're passionate about building full-stack applications, developing AI-powered solutions, and working with modern agentic AI technologies, this opportunity is for you.
+📍 Location: Onsite – Lahore
+💼 Employment Type: Full-time
+🎯 Experience: 1–3 Years
+What We're Looking For:
+Strong experience with React.js and/or Vue.js, preferably Next.js.
+Backend development experience with Node.js, preferably NestJS.
+Practical experience with LLMs, LangChain, RAG pipelines, AI agents and tool calling.
+Working knowledge of PostgreSQL and Redis.
+Familiarity with Azure, Docker and cloud deployments.
+Exposure to OpenTelemetry and application observability.
+Hands-on experience with AI coding tools such as Claude Code, Cursor or GitHub Copilot.
+Strong problem-solving, communication and ownership skills.
+What You'll Do:
+Develop and maintain full-stack applications.
+Build and integrate AI-powered agents and automated workflows.
+Develop scalable backend services and frontend interfaces.
+Deploy and maintain client-facing applications.
+Collaborate with stakeholders and take ownership of projects from development to production.
+Why Join athGADLANG?
+Work on cutting-edge AI and agentic systems.
+Gain hands-on experience with real-world client projects.
+Take ownership and make a meaningful impact.
+Learn and grow under the mentorship of experienced engineers.
+📩 Interested candidates can share their CVs at
+https://lnkd.in/dDDNz8Sn
+#Hiring
+#WeAreHiring
+#AIEngineer
+#SoftwareEngineer
+#AssociateSoftwareEngineer
+#ArtificialIntelligence
+#FullStackDeveloper
+#LahoreJobs
+#athGADLANG
+Abdullah Taimoor Hira Sikandar Sikander Abdul Rehman Gadit Reena Anjum✨️ Muhammad Ibrahim
+----------------------------------------------------------------------
+
+## Job 6: Senior AI Engineer | Company not specified
+Job reference: 5566ffb941f8d0f6902efc6b4806daa1
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: Gaurav Paliwal
+
+🚀
+We’re Hiring: Senior AI Engineer (Ontology, Knowledge Graphs & RAG)
+🚀
+📍
+Location:
+Bengaluru (Hybrid)
+💼
+Experience:
+3+ Years (Strong hands-on experience)
+⚡
+Availability:
+Immediate Joiners Preferre
+Are you passionate about turning messy business knowledge into structured, queryable models that power accurate, explainable LLM applications? We are looking for a
+Senior AI Engineer
+to design domain ontologies and knowledge graphs and connect them to production Retrieval-Augmented Generation (RAG) systems.
+What You’ll Do:
+🔹 Design, build, and maintain domain ontologies, taxonomies, and knowledge graphs (OWL/RDF, property graphs, SHACL).
+🔹 Build and ship end-to-end RAG and GraphRAG pipelines—combining vector search with knowledge-graph retrieval for high accuracy and traceability.
+🔹 Drive metadata enrichment, query expansion, and guardrails to minimize hallucinations.
+🔹 Set up offline/online RAG evaluations (recall@k, faithfulness, relevance) and optimize production services for latency and reliability.
+What We’re Looking For:
+✅ 3–4 years of experience in AI/ML, NLP, or Data Engineering with at least one production LLM/RAG system shipped.
+✅ Hands-on experience with ontology modeling (OWL, RDF/RDFS, SKOS, SPARQL, Protégé) and graph stores (Neo4j, GraphDB, Stardog, Amazon Neptune, etc.).
+✅ Strong background in RAG architectures, embeddings, vector databases (pgvector, Pinecone, Weaviate, Milvus, FAISS), and hybrid search.
+✅ Proficiency in Python, FastAPI/REST APIs, SQL, LLM frameworks (LangChain, LlamaIndex), and Docker/CI/CD.
+📩
+Interested or know someone who’d be a great fit?
+Share your updated resume/profile directly at
+charan.kumar@acldigital.com
+(or feel free to tag strong connections in the comments below!).
+Gaurav Paliwal
+Naveen Raj K
+ACL Digital
+#Hiring
+#AIEngineer
+#KnowledgeGraphs
+#RAG
+#GraphRAG
+#LLM
+#MachineLearning
+#NLP
+#Ontology
+#TechJobs
+#ACLdigital
+----------------------------------------------------------------------
+
+## Job 7: AI Engineer | Company not specified
+Job reference: d2fab97b1b58f738ccf86f5a77fa25b5
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+📢 We’re Hiring: Junior Agentic AI Engineer – USA 🇺🇸
+We are actively looking for Junior Agentic AI Engineers for exciting opportunities across the United States.
+🔹 Client: Meta
+🔹 Job Title: Junior Agentic AI Engineer
+🔹 Location: Open to locations across the USA
+🔹 Experience: 0–6+ Years
+🔹 Visa Requirements: OPT / STEM OPT candidates only
+Required Skills:
+- Python Programming
+- Artificial Intelligence (AI) & Machine Learning (ML)
+- Generative AI (GenAI)
+- Large Language Models (LLMs)
+- Agentic AI Concepts
+- AI Agents Development
+- LangChain / LangGraph
+- RAG (Retrieval-Augmented Generation)
+- Prompt Engineering
+- OpenAI APIs / LLM APIs
+- Vector Databases (Pinecone / ChromaDB)
+- RESTful APIs
+- SQL / NoSQL
+- Basic knowledge of AWS / Azure / GCP is a plus
+🎯 Fresh graduates and candidates with relevant AI/ML or Agentic AI experience are encouraged to apply!
+📩 Interested candidates: Please share your updated resume via DM.
+harshithad693@gmail.com
+If you or someone in your network is looking for a Junior Agentic AI Engineer opportunity, please feel free to share this post.
+#Hiring
+#AgenticAI
+#AIEngineer
+#JuniorAIEngineer
+#GenAI
+#ArtificialIntelligence
+#MachineLearning
+#LLM
+#LangChain
+#LangGraph
+#RAG
+#OPT
+#STEMOPT
+#USAJobs
+#EntryLevelJobs
+#AmaraSystemsInc
+----------------------------------------------------------------------
+
+## Job 8: AI ENGINEER | Company not specified
+Job reference: 549437e3ef54925c217da1c4109e80a6
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fwww%2Elearnergalaxy%2Ecom&urlhash=gcEx&mt=veiuRIJQam8y69cn6nbCmtgKt2rsr5R7U_2otOvE_q49TmE5IwGnbVkIZ0se469aPCjl-tVS0fYbcP_tkZ7o_WFJhu6OrlSVpAFjPvtXIha706dmVPJhhpzvUDOvyq4hiIHLjZlawE_YOgDHj30iRDSURHF1i1ZJ9WD_heiJdBTstq1Fl88oxWjX0etoUb4&isSdui=true
+Posted By: N/A
+
+🚀 WE'RE HIRING | JR AI TRAINER CUM AI ENGINEER
+📌 Open Positions: 2
+💼 Experience: 6 Months – 2 Years
+Build AI. Share Knowledge. Shape Future AI Professionals!
+Learner Galaxy, powered by Techgencia and Nextgencia , is expanding its AI team!
+Are you passionate about Artificial Intelligence, developing real-world AI solutions, and mentoring aspiring AI professionals?
+We're looking for enthusiastic and talented individuals to join us as Jr AI Trainer Cum AI Engineer.
+What We're Looking For:
+🔹 Python, Machine Learning & Deep Learning
+🔹 Generative AI, LLMs & RAG Applications
+🔹 Agentic AI – LangChain & LangGraph
+🔹 Vector Databases – Qdrant & ChromaDB
+🔹 Semantic & Hybrid Search
+🔹 FastAPI, Flask & REST APIs
+🔹 Azure AI & Docker
+🔹 AI Training, Workshops & Mentoring
+📌 Open Positions: 2
+💼 Experience: 6 Months – 2 Years
+Why Join Learner Galaxy?
+Be part of an exciting AI ecosystem where you can:
+Work with emerging AI technologies.
+Build practical AI applications.
+Conduct AI training and workshops.
+Mentor aspiring AI professionals.
+Grow your expertise in AI engineering.
+📩 Apply Now: Send your updated CV to
+learnai@learnergalaxy.com
+/
+hr@techgencia.com
+🌐
+www.learnergalaxy.com
+Learn. Build. Innovate. Inspire.
+#LearnerGalaxy
+#Techgencia
+#Hiring
+#AIJobs
+#AIEngineer
+#AITrainer
+#GenerativeAI
+#MachineLearning
+#LangChain
+#LangGraph
+#AzureAI
+----------------------------------------------------------------------
+
+## Job 9: Generative AI Engineer | Company not specified
+Job reference: a9186e31ce5d2725039b5e628abfe697
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: Cyrino
+
+🚀 We’re Hiring | Generative AI Engineer
+Cyrino
+is looking for a Generative AI Engineer passionate about building production-grade AI solutions using RAG, Agentic AI, LLMs, Multimodal AI, and Cloud AI platforms across Azure and AWS.
+🔹 What You’ll Work On
+• Build end-to-end RAG pipelines with chunking, embeddings, hybrid retrieval, and re-ranking.
+• Develop Multi-Agent AI systems using LangChain, LlamaIndex, and Semantic Kernel.
+• Build LLM-based document extraction solutions for PDFs, forms, and contracts.
+• Implement AI guardrails, content filtering, and output validation.
+• Develop conversational AI and chatbot backends using Python, FastAPI, and REST APIs.
+• Explore Multimodal AI for document understanding and content generation.
+• Implement AI evaluation and observability using LangSmith, Ragas, and custom tracing.
+• Build MLOps/CI-CD pipelines and deploy AI workloads using Docker and Kubernetes.
+• Collaborate with clients and stakeholders, present solution designs, and mentor junior engineers.
+🛠️ Key Skills
+• AI/GenAI: RAG, Agentic AI, Multi-Agent Systems, LLM Fine-tuning, Prompt Engineering
+• Frameworks: LangChain, LlamaIndex, Semantic Kernel, PyTorch, TensorFlow, Scikit-learn
+• Vector Databases: OpenSearch, Pinecone
+• Development: Python, FastAPI, REST APIs
+• Cloud: Azure OpenAI, Azure AI Search, Databricks, AWS Bedrock, SageMaker, OpenSearch
+• MLOps: CI/CD, Docker, Kubernetes
+• Evaluation: LangSmith, Ragas, AI tracing and observability
+🎯 What We’re Looking For
+• 3–5 years of hands-on software engineering experience
+• At least 2 years of AI/ML or GenAI development experience
+• Experience delivering at least one production RAG or Agentic AI system
+• Strong Python engineering skills
+• Understanding of transformers, embedding models, and LLM inference
+• Production experience with Azure or AWS AI services
+• Strong communication skills with technical and non-technical stakeholders
+• Bachelor’s/Master’s degree in Computer Science, Engineering, or equivalent practical experience
+⭐ Nice to Have: Knowledge Graphs, Neo4j, AWS Neptune, graph-augmented RAG, multimodal models, Delta Lake, Spark, event-driven ingestion, or open-source AI/ML contributions.
+📩 Interested candidates? Share your CV at
+careers@cyrino.com
+👉 Know someone who could be a great fit? Tag them or share this opportunity!
+Libin David S.
+Dhanya Anup
+Charles Selvaraj L
+Asmita Landge
+Sandhya M
+Caroline J
+Ahmed Sayyed
+#Hiring
+#GenerativeAI
+#GenAI
+#AIEngineer
+#ArtificialIntelligence
+#MachineLearning
+#AgenticAI
+#MultiAgentAI
+#RAG
+#LLM
+#PromptEngineering
+#LangChain
+#LlamaIndex
+#SemanticKernel
+#Python
+#FastAPI
+#AzureAI
+#AzureOpenAI
+#AWSBedrock
+#SageMaker
+#MLOps
+#Docker
+#Kubernetes
+#MultimodalAI
+----------------------------------------------------------------------
+
+## Job 10: AI ENGINEER | Company not specified
+Job reference: e983780a85d446db59f6c7d67cf09c7d
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 WE ARE HIRING | AI ENGINEER | USA 🇺🇸
+We are currently looking for talented and passionate AI Engineers for exciting opportunities with leading companies in the United States.
+🔹 Position: AI Engineer
+🔹 Location: USA 🇺🇸
+🔹 Work Authorization: OPT / STEM OPT candidates welcome to apply (subject to role requirements)
+Required Skills (Preferred):
+• Python Programming
+• Machine Learning & Deep Learning
+• Generative AI & LLMs
+• AI Agents & Prompt Engineering
+• LangChain / RAG
+• API Integration
+If you're looking to take your career to the next level in the AI industry and are interested in opportunities in the USA, we'd love to hear from you!
+📩 Interested candidates can:
+• Comment “Interested” below.
+• Share this post with your network.
+• Send your updated resume to:
+bhaveshsindhi5@gmail.com
+Let's connect and explore exciting career opportunities in AI! 🚀
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#USAJobs
+#OPT
+#STEMOPT
+#F1OPT
+#GenerativeAI
+#MachineLearning
+#TechJobs
+#JobOpportunity
+#Recruitment
+----------------------------------------------------------------------
+
+## Job 11: AI Engineer | Company not specified
+Job reference: 1ac45bdc46f4e47046059f692d5d4b3d
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+HIRING | AI Engineer – Generative AI & LLMs
+ArkaVanta Systems is looking for hands-on AI Engineers to build innovative AI agents and MVP products for the financial services domain.
+Experience:
+3–5 years of Python Development
+Location:
+Gurgaon – Onsite
+Contract:
+3 Months
+Mandatory Skills:
+▪ Strong Python Programming
+▪ FastAPI / Flask and REST APIs
+▪ Generative AI, LLMs and Prompt Engineering
+▪ RAG Pipeline Development
+▪ OpenAI, Llama or similar Foundation Models
+▪ AI Agents and Model Orchestration
+▪ Vector Databases and Embeddings
+▪ MongoDB / MySQL
+▪ API and Enterprise System Integrations
+▪ Git, Testing and Code Reviews
+Candidates should have a strong product mindset and experience building AI solutions from concept to production.
+Good to Have:
+▪ Production LLM Hosting
+▪ MLOps, Docker and Kubernetes
+▪ AWS, Azure or GCP
+▪ FinTech / Financial Services AI Products
+Share your CV with:
+Total Experience
+Python Experience
+GenAI / LLM Experience
+Current & Expected CTC
+Notice Period
+Current Location
+Gurgaon Onsite Availability
+LinkedIn Profile
+📧
+recruitment@arkavanta.com
+#Hiring
+#AIEngineer
+#GenerativeAI
+#Python
+#FastAPI
+#LLM
+#AgenticAI
+#RAG
+#FinTech
+#GurgaonJobs
+#ArkaVanta
+----------------------------------------------------------------------
+
+## Job 12: AI/ML Engineer | Company not specified
+Job reference: 8125ee89c34afab8e9ea09e5d81fca05
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdGCnrYfW&urlhash=np0B&mt=LXd6fybr4ph1UqHor5ZtEwY1ZPt8hu--c4LVUrx5JR5TJkDRjFI7kjmOHpy5c1g1dV4isjvDb28mB_QuH69nvcRWaj4alql5Q1q_Zg-KyATu35R-X8d8MoYSD2g57wak5qKki2TBm_r8ncSdL4Dc2lAMslV-60W5cryO7CeqU6zmDuI4u1fQthzPC_SHcqY&isSdui=true
+Posted By: N/A
+
+Apply here:
+https://lnkd.in/dGCnrYfW
+🚀 AI/ML Engineer, Internal Platforms
+💰 Pay: $130,000-$160,000 base + equity (full-time)
+📍 Location: Remote
+🏢 Company: micro1
+💼 Employment Type: Full-time
+📌 About the Opportunity
+Join micro1's team to build and improve a next-generation AI recruiting agent, experimenting with the latest LLMs and agent frameworks and shipping production-ready AI features.
+Referral link: we may earn a reward.
+🔑 Key Responsibilities
+• Build and improve AI agent capabilities using modern LLMs
+• Develop backend services and APIs in Python
+• Design and iterate on prompts, workflows, RAG and agent orchestration
+• Deploy and maintain scalable AI systems in production
+🎯 Required Skills & Qualifications
+• Strong Python software engineering skills
+• Experience building applications with LLMs and AI APIs
+• Familiarity with agent frameworks such as LangChain, LangGraph or LlamaIndex
+• Experience with FastAPI or similar frameworks and cloud platforms (AWS, GCP or Azure)
+🌐 Follow MISSING-LINK for more verified remote roles.
+#Hiring
+#RemoteJobs
+#AIEngineer
+#LLM
+#PythonJobs
+#JobOpportunity
+----------------------------------------------------------------------
+
+## Job 13: AI ENGINEER | Company not specified
+Job reference: cdf647b20829a78bb42d641f13f0aaf8
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fwww%2Etechgencia%2Ecom&urlhash=KIoA&mt=WKVNOmwKdf4ZkZjMIJxVjPFiiRRg0ZCB-6UYmUjIzqwktBONzdIQxOU4GvaXoTji5vKBNqpqUd612i4KLwmHNkgsiuC2TBKT4vapBK0rCEuoPkqrL8QKLALXZ9jr9UGteZP8JH6cRST_cVLtb63xW9mhUQP5hiMHxAwZW_VgrN0DKmJ1CaWW5ohiW1ftoNE&isSdui=true
+Posted By: N/A
+
+🚀 WE'RE HIRING | JR AI TRAINER CUM AI ENGINEER
+📌 Open Positions: 2
+💼 Experience: 6 Months – 2 Years(AI Training, Workshops & Mentoring is a plus)
+Techgencia is expanding its AI team for Executing our AI projects and Our Corporate training wing Learner Galaxy!
+Are you passionate about Artificial Intelligence, building real-world AI solutions, and sharing your knowledge with aspiring AI professionals and Internship fellows?
+We're looking for enthusiastic and skilled individuals to join our team as Jr AI Trainer Cum AI Engineer.
+🔹 What We're Looking For:
+Python, Machine Learning & Deep Learning
+Generative AI, LLMs & RAG Applications
+Agentic AI – LangChain & LangGraph
+Vector Databases – Qdrant, ChromaDB
+Semantic & Hybrid Search
+FastAPI, Flask & REST APIs
+Azure AI & Docker
+AI Training, Workshops & Mentoring
+This is an opportunity to work on emerging AI technologies, develop practical AI solutions, and contribute to training the next generation of AI professionals.
+📩 Apply Now: Send your updated CV to
+hr@techgencia.com
+🌐
+www.techgencia.com
+Build. Innovate. Inspire. Grow with Techgencia!
+#Techgencia
+#Hiring
+#AIJobs
+#ArtificialIntelligence
+#GenerativeAI
+#AIEngineer
+#AITrainer
+#LangChain
+#LangGraph
+#PythonJobs
+#AzureAI
+#KeralaJobs
+----------------------------------------------------------------------
+
+## Job 14: AI Engineer | Company not specified
+Job reference: 3972126f263f31800fc0140ff093340e
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: Parameswar Reddy
+
+🚀 Hiring: AI Engineer (Full Stack + AI)
+📍
+Location:
+Hyderabad
+🏢
+Work Mode:
+Work from Office (5 Days a Week)
+⏰
+Work Hours:
+Partial overlap in US hours
+💼 Experience: 1.8 to 6 Years
+Are you excited about building real-world products with AI? We're looking for an
+AI-First Full Stack Engineer
+who combines strong engineering fundamentals with hands-on AI experience and a passion for solving problems with modern technology.
+What We're Looking For
+✅ Strong
+communication skills, positive attitude, and learning mindset
+✅ Comfortable working with
+AI tools and current AI trends
+✅ Strong
+Backend development
+experience using
+Node.js & TypeScript
+✅ Good understanding of
+System Design and scalable architectures
+✅ Experience with
+React/Next.js
+(good to have)
+✅ Hands-on experience with
+OpenAI, Claude, Gemini, LangChain, RAG, AI Agents
+, or similar technologies
+🧠 What AI-First Means Here
+Think AI
+– Evaluate whether AI can solve problems better, faster, or cheaper.
+Use AI
+– Leverage AI throughout planning, coding, testing, debugging, and documentation.
+Build AI
+– Turn ideas into real AI-powered product features.
+Build Great Software
+– Deliver secure, scalable, and production-ready applications.
+Why Join Us?
+✨ Work in a truly
+AI-first engineering culture
+✨ Build impactful products from the ground up
+✨ High ownership, fast feedback, and visible impact
+✨ Collaborate with global teams and cutting-edge AI technologies
+✨ Opportunity to shape the future of AI-powered healthcare and business applications
+✨ Be part of a fast-growing engineering team where innovation and learning are encouraged every day
+📩
+Interested?
+Share your resume to
+adlin.asha@softobiz.com
+along with details of AI projects, GitHub profiles, portfolio links, or product features you've built.
+Parameswar Reddy
+Radha Amarthi
+#Hiring
+#AIEngineer
+#GenerativeAI
+#LLM
+#OpenAI
+#Claude
+#Gemini
+#LangChain
+#RAG
+#AIAgents
+#NodeJS
+#TypeScript
+#ReactJS
+#NextJS
+#SystemDesign
+#AWS
+#FullStackDeveloper
+#HyderabadJobs
+#WorkFromOffice
+#TechHiring
+#AIJobs
+#EngineeringJobs
+…
+more
+----------------------------------------------------------------------
+
+## Job 15: Junior AI Engineer | Company not specified
+Job reference: c9186c7d08ade3e1ea8268987dd98454
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚨 URGENT HIRING | Junior AI Engineer | Austin, TX 🇺🇸
+📍 Location: Austin, TX
+💼 Employment Type: Full-Time | W2 | C2C | Contract
+📅 Experience: 2+Years
+⚡ Start Date: ASAP
+📢 Open to candidates currently based in the USA 🇺🇸
+We're looking for enthusiastic Junior AI Engineers to join our team! If you're passionate about Artificial Intelligence, Machine Learning, and building innovative AI-powered applications, this is a great opportunity to kick-start your career.
+✅ Required Skills
+✔ Basic Python Programming
+✔ Fundamentals of Artificial Intelligence & Machine Learning
+✔ Basic Knowledge of Deep Learning
+✔ Data Structures & Algorithms
+✔ NumPy, Pandas & Scikit-learn
+✔ Basic Knowledge of TensorFlow / PyTorch
+✔ REST APIs & Git / GitHub
+✔ Strong Problem-Solving Skills
+⭐ Preferred Skills
+✔ Generative AI & Large Language Models (LLMs)
+✔ Prompt Engineering
+✔ RAG (Retrieval-Augmented Generation)
+✔ LangChain / LlamaIndex
+✔ OpenAI APIs / Hugging Face
+✔ NLP Fundamentals
+✔ Basic Cloud Knowledge — AWS / Azure / GCP
+✔ Academic, Internship, or Personal AI Projects
+✔ Strong Analytical & Communication Skills
+🎓 Fresh Graduates, Recent Graduates, and Early-Career Professionals are encouraged to apply!
+📩 To Apply, Send Your Resume To:
+📧
+simisamal35@gmail.com
+⚡ Immediate Interviews | Apply Now!
+#Hiring
+#JuniorAIEngineer
+#AIEngineer
+#FreshersHiring
+#UrgentHiring
+#ArtificialIntelligence
+#MachineLearning
+#GenerativeAI
+#Python
+#LLM
+#RAG
+#LangChain
+#DeepLearning
+#FullTimeJobs
+#USAJobs
+#AustinJobs
+#TechJobs
+#ITJobs
+#HiringNow
+----------------------------------------------------------------------
+
+## Job 16: AI Engineer | Company not specified
+Job reference: 9532583a78a120984d8357c74364ee48
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+#hiring
+-Direct Client- Hybrid
+🚀
+IMMEDIATE HIRING – MULTIPLE IT POSITIONS
+📍
+Location:
+Schaumburg, IL
+🏢
+Work Mode:
+Hybrid – 3 Days Onsite
+Please Send Resumes to
+venkata.r@whiztekcorp.com
+🔥 Open Positions:
+AI Engineer
+DevOps Engineer
+AI Lead/Architect/AI Technical Project Manager/AI Delivery Manager
+Python Lead
+📌 Eligibility & Requirements:
+Green Card (GC) and US Citizens preferred for W2.
+Candidates on any visa status can apply.
+Must be comfortable working onsite 3 days a week.
+📩 Interested candidates, please share:
+Updated Resume
+LinkedIn Profile URL
+Education Details
+Year of Graduation
+Current Visa Status
+Current Location
+#ImmediateHiring
+#HiringNow
+#OpenPositions
+#AIEngineer
+#ArtificialIntelligence
+#DevOpsEngineer
+#AIArchitect
+#AILeader
+#TechnicalProjectManager
+#DeliveryManager
+#PythonLead
+#PythonDeveloper
+#ITJobs
+#TechJobs
+#W2Jobs
+#GreenCardJobs
+#USCitizenJobs
+#VisaSponsorship
+#HybridJobs
+#SchaumburgIL
+#IllinoisJobs
+#ChicagoJobs
+#Recruitment
+#USITRecruitment
+#JobOpportunity
+#NowHiring
+----------------------------------------------------------------------
+
+## Job 17: AI Engineer | Company not specified
+Job reference: 512477de8d14d48bd4371e64b175ff65
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+Hiring: AI Engineer (Generative AI) | Gurgaon
+We are hiring for a client
+We are looking for a hands-on AI Engineer to join a product team building AI-powered solutions, intelligent agents and MVP products for the financial services domain.
+📌
+Job Details
+Experience: 3–5 years
+Location: Gurgaon, Haryana
+Work Mode: On-site
+Project Duration: 3 months
+Domain: Financial Services
+Mandatory Skills:
+3–5 years of Python development with strong coding and problem-solving skills.
+3–5 years of Generative AI experience as specified in the role overview.
+Hands-on Generative AI, LLMs, RAG, prompt engineering and model orchestration.
+OpenAI, Llama or similar foundation models.
+AI agent frameworks and modern GenAI technologies.
+REST API development using FastAPI or Flask.
+Vector databases, embeddings and model deployment.
+Working knowledge of MongoDB / MySQL and Git.
+Strong product mindset with concept-to-production development experience.
+Key Responsibilities:
+Develop AI-powered applications and intelligent agents.
+Build and optimize RAG solutions and AI automation pipelines.
+Develop scalable Python backend services and APIs.
+Rapidly build and iterate on MVP products.
+Integrate AI applications with databases, external APIs and enterprise systems.
+Debug, optimize and deploy production applications.
+Follow version control, testing and code review best practices.
+Good-to-Have Skills:
+Production LLM deployment and hosting.
+MLOps, Docker and Kubernetes.
+AWS, Azure or GCP.
+Previous AI product development experience in FinTech or financial services.
+📩 Share your updated CV with
+careers@vextarainfo.com
+Subject: AI Engineer – Generative AI – Gurgaon
+#Hiring
+#AIEngineer
+#GenerativeAI
+#Python
+#LLM
+#RAG
+#FastAPI
+#Flask
+#FinTech
+#FinancialServices
+#GurgaonJobs
+#ITHiring
+#VextaraInfoSystems
+----------------------------------------------------------------------
+
+## Job 18: AI/ML Engineer | Company not specified
+Job reference: 11800ea24854ec022611c056f19fda5f
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 **We’re Hiring | AI/ML Engineer | USA 🇺🇸**
+📢 **Open to candidates based in the USA, including eligible STEM OPT candidates**
+We’re looking for a skilled **AI/ML Engineer** to develop, train, and deploy machine learning models and AI-powered solutions to solve real-world business problems.
+🔹 **Required Skills:**
+✅ Python Programming
+✅ Machine Learning & Deep Learning
+✅ TensorFlow / PyTorch
+✅ Scikit-learn
+✅ Data Preprocessing & Feature Engineering
+✅ Model Training & Evaluation
+✅ Natural Language Processing (NLP)
+✅ SQL & Database Fundamentals
+✅ Statistics & Probability
+✅ Strong Analytical & Problem-Solving Skills
+⭐ **Preferred Skills:**
+✔ Generative AI & Large Language Models (LLMs)
+✔ Natural Language Processing (NLP)
+✔ Computer Vision
+✔ LangChain / LlamaIndex
+✔ RAG (Retrieval-Augmented Generation)
+✔ Hugging Face
+✔ AWS / Azure / GCP
+✔ Docker & Kubernetes
+✔ MLflow & MLOps
+✔ Model Deployment & API Development
+📍 **Location:** USA
+💼 **Employment Type:** C2C / W2
+🎓 **Candidates:** US-based professionals and eligible F-1 STEM OPT candidates, subject to employer requirements and work authorization.
+📩 **Interested candidates:** Please share your updated resume at **
+riyarajeev53@gmail.com
+**.
+⚡ Client Opportunities | Profile Submission | Career Growth
+#Hiring
+#AIMLEngineer
+#AIEngineer
+#MachineLearning
+#ArtificialIntelligence
+#DeepLearning
+#Python
+#GenerativeAI
+#LLM
+#NLP
+#MLOps
+#STEMOPT
+#OPT
+#F1Visa
+#C2C
+#W2
+#USJobs
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 19: GenAI Engineer | Company not specified
+Job reference: 1dbe12712ed4edeaba82c144a5391ff3
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+WE ARE HIRING – Python Backend & AI / GenAI Engineer
+📍
+Location:
+Fremont, CA
+Valzo Soft Solution is looking for a skilled
+Python Backend & AI / GenAI Engineer
+with strong hands-on experience in Python development, backend engineering, and Generative AI technologies.
+Key Skills Required:
+🔹
+Python Backend Development
+Strong Python programming
+FastAPI / Flask
+REST API development
+Async / Concurrent Processing
+Authentication & Authorization
+Database Integration
+Production Deployment
+🔹
+AI / GenAI Engineering
+LLM Integration
+Retrieval-Augmented Generation (RAG)
+Agentic AI / Multi-Agent Workflows
+Tool / Function Calling
+LangGraph
+LLM Evaluation
+Guardrails & AI Safety
+🔹
+Good to Have – React.js
+React.js
+Reusable Component Design
+React Hooks (useState, useEffect, useContext)
+State Management
+REST API Integration
+Frontend Performance Optimization
+Interested candidates:
+Please share your updated
+resume.Ashutosh.s@valzosoft.com
+📩
+Email:
+Ashutosh.s@valzosoft.com
+📞
+Phone:
+2292342046
+Recruiter:
+Ashutosh Singh
+Company:
+Valzo Soft Solution
+#Hiring
+#PythonDeveloper
+#PythonBackendDeveloper
+#GenAI
+#AIEngineer
+#LLM
+#RAG
+#LangGraph
+#AgenticAI
+#FastAPI
+#Flask
+#ReactJS
+#FremontJobs
+#CaliforniaJobs
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 20: AI ENGINEER | Company not specified
+Job reference: 92466cfd99bcc7148a7aa297815f8b07
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 WE'RE HIRING: AI ENGINEER | MID–LEVEL
+Full-time | Technology | AI / Machine Learning | Remote
+We're looking for an experienced AI Engineer to build and scale autonomous AI agents powering an innovative creator performance marketing platform.
+You'll develop production AI systems transforming how brands manage campaigns, from creator matching and execution to budget optimisation and conversion intelligence.
+This isn't a research or prompt-writing role. You'll build, deploy and own AI systems that deliver real commercial results.
+🛠️ Responsibilities
+Build LLM-powered agents and multi-agent workflows to automate campaign lifecycles.
+Improve models for creator matching, audience authenticity, forecasting and budget allocation.
+Own AI features from prototype through architecture, deployment and monitoring.
+Develop evaluation frameworks to measure model and prompt performance.
+Design retrieval, memory and tool-use layers using proprietary campaign data.
+Optimise accuracy, latency, cost and reliability, with appropriate guardrails.
+Collaborate with Product, Data, Engineering and Customer Success across Arabic, English and GCC markets.
+Evaluate and implement new AI models and tools.
+🎯 Requirements
+3+ years' software engineering experience, including 1–2 years shipping production LLM or ML systems.
+Strong Python and backend skills: APIs, data pipelines, testing and cloud deployment.
+Hands-on experience with tool calling, RAG, structured outputs and multi-step orchestration.
+Knowledge of embeddings, vector databases and ML fundamentals (ranking, recommendation or forecasting).
+Experience evaluating and debugging production AI systems, managing cost and latency.
+Strong product mindset, ownership and communication skills.
+⭐ Nice to have
+Martech, Adtech, e-commerce or marketplace experience.
+Agent frameworks, MCP, fine-tuning or open-source models.
+📈 The opportunity
+Join an AI-first company pioneering Conversion Intelligence for the creator economy. Its autonomous agents automate the entire creator campaign lifecycle, helping brands scale campaigns with guaranteed conversions and measurable ROI.
+Success means building reliable, cost-efficient agents that run campaigns with minimal manual intervention and continuously improve performance.
+📩 Interested? Get in touch or send your CV to discuss the opportunity.
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#LLM
+#Python
+#MachineLearning
+#AIAgents
+#GenerativeAI
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 21: AI Engineer | Company not specified
+Job reference: b4fef907ad341b22b97f2bfa0056790a
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 I'm currently looking for a skilled Mid-Level AI Engineer to join an exciting AI engineering opportunity!
+If you have hands-on experience building and deploying production-ready AI agents, this could be your next opportunity.
+Position: Mid-Level AI Engineer – Agent Systems & Orchestration
+📍 Location: Remote – India
+💼 Engagement: Full-time Independent Contractor
+🎯 Experience: 3+ years, including at least 1 year in production LLM/AI agent applications
+💵 Best in the industry
+Key skills we're looking for:
+- Python, LangGraph / LangChain
+- Azure AI Foundry & Azure OpenAI
+- LLM agents, orchestration and evaluation
+- Claude Code and GitHub Copilot
+What makes this opportunity interesting?
+- Work on real-world AI systems
+- Build and scale intelligent AI agents
+- Collaborate with an experienced technical team
+- Paid AI development tool subscriptions
+📩 Interested candidates: Please share your updated CV and GitHub/project portfolio at:
+adlenapinheiro@yahoo.com
+Know someone who would be a good fit? Please tag them or share this post with your network.
+#Hiring
+#AIEngineer
+#LangGraph
+#GenerativeAI
+#Python
+----------------------------------------------------------------------
+
+## Job 22: AI Engineer | Company not specified
+Job reference: 66e9e415ff3a2e11f0073dfbd450efae
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/groups/12546251/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533393792083685376
+Posted By: N/A
+
+🚀 I'm currently looking for a skilled Mid-Level AI Engineer to join an exciting AI engineering opportunity!
+If you have hands-on experience building and deploying production-ready AI agents, this could be your next opportunity.
+Position: Mid-Level AI Engineer – Agent Systems & Orchestration
+📍 Location: Remote – India
+💼 Engagement: Full-time Independent Contractor
+🎯 Experience: 3+ years, including at least 1 year in production LLM/AI agent applications
+💵 Best in the industry
+Key skills we're looking for:
+- Python, LangGraph / LangChain
+- Azure AI Foundry & Azure OpenAI
+- LLM agents, orchestration and evaluation
+- Claude Code and GitHub Copilot
+What makes this opportunity interesting?
+- Work on real-world AI systems
+- Build and scale intelligent AI agents
+- Collaborate with an experienced technical team
+- Paid AI development tool subscriptions
+📩 Interested candidates: Please share your updated CV and GitHub/project portfolio at:
+adlenapinheiro@yahoo.com
+Know someone who would be a good fit? Please tag them or share this post with your network.
+#Hiring
+#AIEngineer
+#LangGraph
+#GenerativeAI
+#Python
+…
+more
+----------------------------------------------------------------------
+
+## Job 23: AI Engineer | Company not specified
+Job reference: f0e3f11b415c1e4ec2077a8797bf0d8d
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Hiring: AI Engineer
+Build AI data pipelines and backend services that connect real-world data to backend systems. Need 2+ years in AI/ML or backend, strong Python/Node/Go, and experience with APIs and data feeds. Full-time, remote.
+DM your GitHub/portfolio.
+#AIEngineer
+#RemoteJobs
+#Hiring
+#Python
+#DataPipelines
+…
+more
+----------------------------------------------------------------------
+
+## Job 24: AI Engineer | Company not specified
+Job reference: ee2e1986a5e1d963bd5921c988dd65c6
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=http%3A%2F%2FSTAAD%2EPro&urlhash=MoXU&mt=I3P937hl06lTTzIDj2COMbjvZixtn870m7ov9WHk5nBOOyjPg4fgpeSX3PDu7gIkXq1prH84zVKj5aHJpeZizFkSx3_WtmOxczZULtKrI29zgPBCjcGUWOZRfMBxaCAOItEcJ9czZHSDM38JgvCPaLolu9cMmhHMwguwZ2gEss4HQXUGcw-2jbq3rz-WNPU&isSdui=true
+Posted By: N/A
+
+🚀
+WE ARE HIRING | AI Engineer / Full-Stack Developer – Engineering Software Integration
+📍
+Location:
+Bengaluru
+💼
+Experience:
+4–10 Years
+⏳
+Notice Period:
+Immediate to 30 Days
+🏢
+Work Mode:
+Onsite / Hybrid
+We are looking for skilled AI Engineers / Full-Stack Developers with expertise in Python, Agentic AI, LLM, RAG, MCP Development and Tool Calling to build AI-powered applications integrated with engineering software.
+🔹 Mandatory Skills:
+Python Programming
+Tool Calling / Function Calling
+MCP Development (Model Context Protocol)
+Agentic AI / AI Agents
+LLM (Large Language Models)
+RAG (Retrieval-Augmented Generation)
+🔹 Key Responsibilities:
+Design, develop and deploy AI agents and multi-agent workflows.
+Build scalable full-stack applications using Python.
+Develop and integrate REST APIs.
+Implement LLM-powered applications using RAG and prompt engineering.
+Develop MCP servers and integrate external tools with AI agents.
+Automate 3D modeling and engineering workflows.
+Integrate AI applications with CAD and engineering software.
+Build automated testing and simulation workflows.
+🔹 Good to Have:
+LangChain / LangGraph / CrewAI / AutoGen / LlamaIndex
+FastAPI / Flask / Django
+CATIA V5 / AVEVA E3D / Tekla Structures /
+STAAD.Pro
+CAD Automation and Engineering Software Integration
+STEP / IGES / IFC file formats
+🔹 Preferred Educational Background:
+B.E. /
+B.Tech
+/
+M.Tech
+in Mechanical, Electrical, Electronics, Civil, Chemical, Metallurgy or Materials Science.
+Non-CS engineering graduates are preferred.
+📩
+Interested candidates:
+Please share your updated resume at
+[
+ramya@meraki-tw.com
+]
+or DM me.
+🤝 Referrals are welcome!
+#Hiring
+#AIEngineer
+#PythonDeveloper
+#AgenticAI
+#GenerativeAI
+#LLM
+#RAG
+#MCP
+#ToolCalling
+#FullStackDeveloper
+#BangaloreJobs
+#Cyient
+#AIJobs
+----------------------------------------------------------------------
+
+## Job 25: AI ENGINEER | Company not specified
+Job reference: b1d3325f428a0e51134f62f881f03257
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fcalendly%2Ecom%2Fmyles-techtalentresourcing%2Fnew-meeting&urlhash=CKzX&mt=a3kosAZEVaH5RHCA8-ks1ykXpgwI5HnxNKXjxPcLLV5ehLkg9T2KZ-b1biryuZilHvtOO7Dwt71FNetW3keZSnQ_uCCDrQ8xdlET2SMhv_VbFlw9z7VjvallajW5dH7jh2fJuCceNBV2zTcEeYh0HZ_AFjpJfxscrTWTd1DpRDkxPw&isSdui=true
+Posted By: N/A
+
+🚀
+WE'RE HIRING: AI ENGINEER | MID–LEVEL
+Full-time | Technology | AI / Machine Learning
+We're looking for an experienced
+AI Engineer
+to build and scale autonomous AI agents powering an innovative creator performance marketing platform.
+You'll develop production AI systems transforming how brands manage campaigns, from creator matching and execution to budget optimisation and conversion intelligence.
+This isn't a research or prompt-writing role.
+You'll build, deploy and own AI systems that deliver real commercial results.
+🛠️ Responsibilities
+Build LLM-powered agents and multi-agent workflows to automate campaign lifecycles.
+Improve models for creator matching, audience authenticity, forecasting and budget allocation.
+Own AI features from prototype through architecture, deployment and monitoring.
+Develop evaluation frameworks to measure model and prompt performance.
+Design retrieval, memory and tool-use layers using proprietary campaign data.
+Optimise accuracy, latency, cost and reliability, with appropriate guardrails.
+Collaborate with Product, Data, Engineering and Customer Success across Arabic, English and GCC markets.
+Evaluate and implement new AI models and tools.
+🎯 Requirements
+3+ years' software engineering experience, including 1–2 years shipping production LLM or ML systems.
+Strong Python and backend skills: APIs, data pipelines, testing and cloud deployment.
+Hands-on experience with tool calling, RAG, structured outputs and multi-step orchestration.
+Knowledge of embeddings, vector databases and ML fundamentals (ranking, recommendation or forecasting).
+Experience evaluating and debugging production AI systems, managing cost and latency.
+Strong product mindset, ownership and communication skills.
+⭐ Nice to have
+Martech, Adtech, e-commerce or marketplace experience.
+Agent frameworks, MCP, fine-tuning or open-source models.
+📈 The opportunity
+Join an AI-first company pioneering
+Conversion Intelligence for the creator economy
+. Its autonomous agents automate the entire creator campaign lifecycle, helping brands scale campaigns with guaranteed conversions and measurable ROI.
+Success means building reliable, cost-efficient agents that run campaigns with minimal manual intervention and continuously improve performance.
+📩
+Interested?
+Get in touch or send your CV to discuss the opportunity.
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#LLM
+#Python
+#MachineLearning
+#AIAgents
+#GenerativeAI
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 26: AI Engineer | Company not specified
+Job reference: 570a098a71a10a3b9c3417e5609c0c14
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/search/results/all/?keywords=%23applynow&origin=HASH_TAG_FROM_FEED
+Posted By: Quant Recruiters
+
+🚀 We’re Hiring
+Quant Recruiters
+AI Engineer (Agentic AI, LLM, Python)
+📌 Role Overview
+• Position: AI Engineer (Agentic AI, LLM, Python)
+• Location: Pune (Baner), Maharashtra (Hybrid – 2 days in-office/week; Shift: 2:30 PM – 11:30 PM IST, Mon–Fri)
+• Experience: 2 – 6 years (2+ years software engineering, 1+ year hands-on with LLMs/AI agents)
+• Budget / CTC: Up to ₹12 LPA
+• Open Positions: 4
+💼 Job Description & Key Responsibilities
+• Agentic Workflows: Build multi-step agentic workflows using LangGraph or similar frameworks (planning, tool selection, task decomposition, memory, human-in-the-loop).
+• MCP & Integrations: Design agent tools and MCP servers for SQL databases and integrate third-party apps via SDKs, function calling, and REST/GraphQL APIs.
+• Context, RAG & Prompt Optimization: Implement RAG, session state, and personalization while optimizing prompts and tool schemas for latency and token efficiency.
+• Evaluation & Security: Set up production evaluations/monitoring and manage OAuth 2.0, API keys, and scoped permissions.
+🛠️ Required Tech Stack & Skills
+• Core & Frameworks: Python, asyncio, FastAPI / Flask, LangGraph, LangChain, Claude Agent SDK, OpenAI Agents SDK, LlamaIndex, CrewAI, AutoGen
+• AI & RAG: Frontier LLM APIs (Anthropic, OpenAI, Google), MCP Servers, Docling, Unstructured, Pinecone, Weaviate, pgvector, Chroma, Qdrant, Ragas, DeepEval
+• Infra & Security: OAuth 2.0, Git, CI/CD, Docker, AWS / GCP / Azure
+• Eligibility: Bachelor’s in CS/Engineering or equivalent; must share GitHub/portfolio/live agent projects
+📩 How to Apply
+Interested candidates can share their updated profile directly to:
+👉
+quantrecruitershivani@gmail.com
+#Hiring
+#NowHiring
+#TechHiring
+#WeAreHiring
+#HiringAlert
+#JobOpening
+#AIEngineer
+#AgenticAI
+#LLM
+#Python
+#LangGraph
+#LangChain
+#RAG
+#MCP
+#FastAPI
+#GenerativeAI
+#GenAI
+#PuneJobs
+#PuneTech
+#IndiaTechJobs
+#TechCareers
+#ApplyNow
+#LinkedInJobs
+----------------------------------------------------------------------
+
+## Job 27: Machine Learning Engineer | Company not specified
+Job reference: b7023969c2f8cceade19624760d4f9c1
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚨 IMMEDIATE HIRING | Machine Learning Engineer | USA 🇺🇸
+📍 Location: USA – Remote / Hybrid
+📅 Experience: 0–5 Years
+💼 Employment Type: Full-Time | Contract
+⚡ Start Date: ASAP
+📢 Available for candidates based in the USA.
+We are looking for passionate Machine Learning Engineers to develop and deploy intelligent AI-driven solutions.
+✅ Required Skills:
+✔ Python Programming
+✔ Machine Learning Algorithms
+✔ Scikit-learn
+✔ Pandas & NumPy
+✔ SQL
+✔ Data Preprocessing
+✔ Model Training & Evaluation
+⭐ Preferred Skills:
+✔ TensorFlow / PyTorch
+✔ Deep Learning
+✔ Natural Language Processing
+✔ Generative AI
+✔ Cloud Platforms
+✔ Model Deployment
+🎓 Recent Graduates with relevant projects are encouraged to apply!
+📩 Send your resume to:
+singhdeosuchi@gmail.com
+#Hiring
+#ImmediateHiring
+#MachineLearning
+#MachineLearningEngineer
+#MLJobs
+#AIJobs
+#ArtificialIntelligence
+#GenerativeAI
+#DeepLearning
+#Python
+#TensorFlow
+#PyTorch
+#NLP
+#ScikitLearn
+#DataScience
+#AIEngineer
+#NeuralNetworks
+#ComputerVision
+#MLOps
+#LLM
+#USAJobs
+#RemoteJobs
+#TechCareers
+#ITJobs
+#HiringNow
+----------------------------------------------------------------------
+
+## Job 28: AI Engineer | Company not specified
+Job reference: b3dc5a3e6d9d38df40b6a1e144981fc3
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Hiring: AI Engineer — Remote, Full-time, Competitive pay
+Build production AI systems for on-chain credit, real-world data, and DeFi infrastructure.
+Stack: Python, TypeScript, LLMs, LangChain/LangGraph, RAG, AI agents, vector DBs, ML.
+Need strong Python, production LLM apps, RAG/embeddings/vector search, AI agents, APIs/backend, DeFi/Web3 interest.
+DM
+with Resume
+#AIEngineer
+#Python
+#LLM
+#RAG
+#AIAgents
+#DeFi
+#Web3
+#Hiring
+----------------------------------------------------------------------
+
+## Job 29: AI Engineer | Company not specified
+Job reference: df58cc49a84797ff3c14efcbe542be6d
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533206392334299136
+Posted By: N/A
+
+🚀 URGENT HIRING – AI Software Engineer (Devin AI / Claude Code / Agentic AI)
+📍 Preferred Locations: Charlotte, NC or Dallas, TX
+💰 Rate: $55/hr
+🧑‍💻 Role: Agentic Application Modernization Engineer
+We are looking for a strong Agentic AI Engineer to accelerate enterprise application modernization through AI-driven automation.
+Key Requirements:
+• Strong, recent hands-on Python experience
+• Experience with Agentic AI / AI-enabled software development
+• Practical experience with Devin AI, Claude Code, Cursor, or similar AI coding platforms
+• Experience building multi-step automation and engineering workflows
+• Strong understanding of agent orchestration and workflow automation
+• Ability to integrate AI agents into enterprise application modernization processes
+• Strong problem-solving and communication skills
+• Comfortable working closely with architects, engineers, and delivery teams
+Key Responsibilities:
+• Build and enhance agentic automation for application modernization workflows
+• Develop Python-based AI automation solutions
+• Integrate intake agents and orchestration across modernization processes
+• Automate application context gathering, package preparation, validation, and IDP submissions
+• Validate AI-generated outputs against technical requirements and modernization guardrails
+• Collaborate with technical teams to deliver production-ready AI automation
+⚠️ Candidates must have genuine hands-on experience and be prepared for a thorough technical evaluation.
+📩 Send resumes to:
+jobs@intensifytech.com
+📢 Follow our WhatsApp Channel for the latest job postings:
+https://lnkd.in/gvkyjbAV
+#Hiring
+#AIEngineer
+#AgenticAI
+#DevinAI
+#ClaudeCode
+#CursorAI
+#Python
+#GenerativeAI
+#AIAgents
+#ApplicationModernization
+#SoftwareEngineer
+#CharlotteJobs
+#DallasJobs
+#AIJobs
+#TechJobs
+#HiringNow
+----------------------------------------------------------------------
+
+## Job 30: AI Engineer | Company not specified
+Job reference: 2edcbbca7d7190cf59cdac68de08de82
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Hiring: AI Engineer — Remote-friendly
+Need hands-on AI/ML: LLMs, AI agents, prompt engineering, or GenAI. Strong Python, SQL, and REST/SOAP APIs. Experience building AI-powered automation or smart applications. Bonus: Docker, n8n, or AI certifications.
+Send your resume with real AI projects.
+#Hiring
+#AIEngineer
+#LLM
+#AIAgents
+#RemoteJobs
+----------------------------------------------------------------------
+
+## Job 31: AI ENGINEER | Company not specified
+Job reference: ea6aa9b248b15c42b82b95ea9a4b13e9
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+WE'RE HIRING – AI ENGINEER (GENERATIVE AI)
+🔥
+IMMEDIATE REQUIREMENT
+📍
+Location:
+Gurgaon
+🏢
+Work Mode:
+Onsite
+💼
+Experience:
+3–5 Years
+⏳
+Employment Type:
+C2H (Contract to Hire)
+💰
+Budget:
+Up to ₹13 LPA
+🔹 ROLE OVERVIEW:
+We are looking for a hands-on AI Engineer with 3–5 years of Generative AI experience to join a fast-growing product team building AI-powered solutions for the Financial Services domain.
+The role focuses on developing niche AI agents and MVP products using modern LLM technologies, with an emphasis on product thinking, scalable engineering, and high-quality code.
+🔹 KEY RESPONSIBILITIES:
+Design, develop, and deploy AI-powered applications and intelligent agents using LLMs.
+Build and optimize RAG-based solutions, prompt engineering workflows, and AI automation pipelines.
+Develop scalable backend services and APIs using Python (FastAPI / Flask).
+Collaborate with product and business teams to build and iterate on MVPs.
+Integrate AI solutions with databases, external APIs, and enterprise systems.
+Debug, optimize, and deploy AI applications into production.
+Follow engineering best practices, including version control, testing, and code reviews.
+🔹 MANDATORY SKILLS:
+3–5 years of Python development with strong coding and problem-solving skills.
+Hands-on experience with Generative AI, LLMs, RAG, and Prompt Engineering.
+Experience with OpenAI, Llama, or similar foundation models.
+Knowledge of AI Agent Frameworks and the modern GenAI ecosystem.
+REST API development using FastAPI or Flask.
+Vector Databases, Embeddings, and Model Deployment.
+Working knowledge of MongoDB / MySQL and Git.
+Strong product mindset with experience building AI solutions from concept to production.
+🔹 GOOD TO HAVE:
+Deploying and hosting LLMs in production.
+MLOps, Docker, Kubernetes, and Cloud Platforms (AWS / Azure / GCP).
+Previous experience in FinTech or Financial Services.
+📩
+Interested candidates, share your updated resume along with your LinkedIn profile at:
+chennai@brraysoft.com
+#Hiring
+#AIEngineer
+#GenerativeAI
+#PythonDeveloper
+#LLM
+#RAG
+#PromptEngineering
+#FastAPI
+#FinTechJobs
+#GurgaonJobs
+#C2H
+#ITJobs
+----------------------------------------------------------------------
+
+## Job 32: AI Engineer | Company not specified
+Job reference: be3e8fdf833feb879aef305470b15e89
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We Are Hiring – AI Engineer | Dublin, Ireland
+We are looking for an experienced
+AI Engineer
+to join our team in Dublin!
+📍
+Location:
+Dublin, Ireland (3 days onsite)
+💼
+Employment Type:
+Permanent / FTE
+Mandatory Skills:
+AI / Generative AI
+Python AI & Python API development
+FastAPI
+RAG & LLM Integration
+LangChain & LangGraph
+MongoDB / NoSQL
+MCP (Model Context Protocol)
+ReadyAPI
+Good to Have:
+Apache Airflow, Blueverse, GenAI Architecture & Platform.
+Looking for professionals with hands-on experience building, deploying and maintaining production-ready AI applications, RAG pipelines and agentic workflows.
+📩
+Apply here:
+usurisetti@primusglobal.com
+#Hiring
+#AIEngineer
+#GenerativeAI
+#Python
+#FastAPI
+#RAG
+#LLM
+#LangChain
+#LangGraph
+#MongoDB
+#MCP
+#ApacheAirflow
+#DublinJobs
+#IrelandJobs
+#PermanentJobs
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 33: Junior AI Engineer | Company not specified
+Job reference: 46717eade9862c81f769461773e08484
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚨 IMMEDIATE HIRING | Junior AI Engineer
+🇺🇸 AVAILABLE FOR CANDIDATES BASED IN USA
+📍 Location: USA
+💼 Employment Type: Full-Time | W2 | C2C | Contract
+⚡ Start: Immediate
+🚀 Interview Process: Quick
+🔹 Role Overview:
+We are looking for a motivated Junior AI Engineer to join our team and help develop, test, and implement AI-powered solutions. The ideal candidate should have a good understanding of Python, machine learning fundamentals, and data processing, along with a willingness to learn and work on real-world AI projects.
+💻 Responsibilities:
+- Assist in developing and implementing AI/ML models.
+- Collect, clean, and preprocess datasets.
+- Support model training, testing, and evaluation.
+- Work with senior engineers to build AI-powered applications.
+- Integrate AI models with applications using APIs.
+- Analyze model performance and help improve accuracy.
+- Document code, experiments, and project results.
+🛠️ Required Skills:
+- Basic to intermediate Python programming
+- Fundamentals of Machine Learning
+- NumPy and Pandas
+- Basic statistics and probability
+- Data preprocessing and analysis
+- Basic knowledge of SQL
+- Problem-solving and analytical skills
+⭐ Preferred Skills:
+- Scikit-learn
+- TensorFlow or PyTorch
+- Generative AI and LLM fundamentals
+- Flask or FastAPI
+- Git and GitHub
+- Basic knowledge of cloud platforms
+🎓 Qualifications:
+- Bachelor's degree in Computer Science, Artificial Intelligence, Information Technology, or a related field.
+- Freshers and candidates with relevant project experience may apply, subject to the employer's requirements.
+- AI/ML projects, internships, or relevant certifications are an advantage.
+📩 Share your resume at:
+suprajaperam25@gmail.com
+#Hiring
+#JuniorAIEngineer
+#AIEngineer
+#ArtificialIntelligence
+#MachineLearning
+#Python
+#FreshersJobs
+#EntryLevelJobs
+#USJobs
+#ITJobs
+----------------------------------------------------------------------
+
+## Job 34: AI Engineer | TalentHop
+Job reference: d462c0ea3005acd965ce8400e85b6409
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/jobs/view/4494535413/
+Posted By: N/A
+
+🚀
+Hiring Alert: Mid-Level AI Engineer Fully Remote – USA
+Ready to build production-grade AI agents and intelligent systems that solve real-world business challenges?
+TalentHop
+is recruiting for a Mid-Level AI Engineer on behalf of a client in the SaaS industry. The role focuses on building advanced LLM-powered applications, agentic workflows, and scalable AI solutions across regulated industries.
+📌
+Position:
+Mid-Level AI Engineer
+🏢
+Recruitment Partner:
+TalentHop
+📍
+Location:
+United States
+🌍
+Work Mode:
+Fully Remote
+💼
+Employment Type:
+Full-time
+💰
+Salary:
+$150,000–$180,000/year
+Key Responsibilities:
+Build agentic AI systems for complex, multi-step workflows.
+Develop and maintain production RAG pipelines and retrieval infrastructure.
+Implement multi-agent orchestration, tool integration, memory, and reasoning.
+Build automated AI evaluations, testing, and monitoring systems.
+Develop full-stack AI products, APIs, and backend/frontend features.
+Improve system reliability, safety, and performance.
+Collaborate with product and design teams to deliver AI-powered solutions.
+Requirements:
+2–8 years of software engineering experience.
+Experience deploying LLM-based applications in production.
+Strong proficiency in Python and TypeScript.
+Experience with React or similar frontend frameworks.
+Knowledge of RAG, vector databases, embeddings, and retrieval pipelines.
+Experience building agentic AI systems and multi-agent workflows.
+Familiarity with LangGraph, CrewAI, Temporal, or Trigger.
+Experience with AWS or GCP and relational/NoSQL databases.
+Understanding of automated AI evaluations and monitoring.
+Nice to Have:
+Experience in regulated industries such as healthcare, fintech, or legal.
+Knowledge of fine-tuning and multimodal AI models.
+Experience with enterprise-grade and multi-tenant systems.
+🌟
+Why Consider This Opportunity?
+Fully remote working arrangement.
+Competitive salary up to $180K annually.
+Work on advanced Agentic AI and LLM applications.
+Build production AI solutions for enterprise environments.
+🔗
+Apply Here:
+https://lnkd.in/daxbQC3b
+Know an AI Engineer who would be a great fit? Tag them or share this opportunity!
+#Hiring
+#RemoteJobs
+#AIEngineer
+#ArtificialIntelligence
+#AgenticAI
+#LLM
+#RAG
+#LangGraph
+#PythonJobs
+#TypeScript
+#MachineLearning
+#USAJobs
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 35: AI Engineer | Amanzi Consulting Private Limited
+Job reference: 835ede553195fb65bb03365a62b2834f
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fwww%2Eamanzigroup%2Eco%2Ein&urlhash=ww0T&mt=REsVge8jOCjZDL-dDwzHe9cLaphFDIIgz-qwg0zmplicbj6QDRFraqqfNSOQujn3BgzT2VxPEkBG7XQM0E0eBpLzFpNIF4J5ncjgMo6d6nj7yRc0pzpwyYfkHcgS5LQC_EC2rRSj3tgblekjwMhk5u0Lht_lDkwCac8tP9C97hsFwlkuuwsJElJ7gyFZ1so&isSdui=true
+Posted By: N/A
+
+#Hiring
+: AI Engineer | Computer Vision | AWS | Generative AI
+We are at
+Amanzi Consulting Private Limited
+and
+Amanzi Technologies Private Limited
+, hiring for one of our
+#MNC
+clients.
+🔹
+Position:
+AI Engineer
+🔹
+Location:
+Delhi/NCR
+🔹
+Experience:
+4–7 Years
+Job Summary:
+We are looking for an experienced AI Engineer with strong expertise in Computer Vision, Image Processing, Deep Learning, AWS Cloud Services and SQL. The candidate will be responsible for developing and deploying scalable AI/ML solutions for image and video analytics, leveraging cloud-based technologies.
+Mandatory Skills:
+4–7 years of experience in AI/ML Engineering.
+Strong hands-on experience in Computer Vision and Deep Learning.
+Experience in image processing using OpenCV, Pillow or similar frameworks.
+Experience with Object Detection, Image Classification, Segmentation and OCR.
+Strong knowledge of AWS services such as SageMaker, Lambda, EC2, ECS/EKS, S3 and Rekognition.
+Hands-on experience with SQL and data processing.
+Experience in developing and deploying scalable AI/ML models.
+Knowledge of CI/CD practices and ML model lifecycle management.
+📩
+Interested candidates can share their updated CV at:
+Email:
+yakshika.basnal@amanzigroup.co.in
+or connect with us through our websites.
+🌐
+www.amanzigroup.co.in
+|
+www.amanzitechnologies.com
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#ComputerVision
+#MachineLearning
+#DeepLearning
+#AWS
+#OpenCV
+#GenerativeAI
+#MultimodalAI
+#ImageProcessing
+#VideoAnalytics
+#Python
+#SQL
+#Databricks
+…
+more
+----------------------------------------------------------------------
+
+## Job 36: GENAI ENGINEER | Company not specified
+Job reference: c247d8634c93becef31236347af677d2
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/groups/6731624/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533160802279641088
+Posted By: N/A
+
+🚀 WE ARE HIRING | AI / GENAI ENGINEER
+Kirubin Technologies Private Limited is hiring for 15 openings with Bajaj Finserv.
+📌 JOB DETAILS
+🔹 Company: Bajaj Finserv
+🔹 Openings: 15
+🔹 Experience: 3–6 Years
+🔹 Location: Pune, Maharashtra
+🔹 Work Mode: WFO
+🛠️ MANDATORY SKILLS
+✅ Strong Python programming experience with backend development, REST API development and production-grade application support.
+✅ Hands-on experience with deep learning frameworks such as PyTorch, TensorFlow or Keras for NLP and classification models.
+✅ Experience working with LLMs such as GPT, LLaMA, Mistral, Phi, Claude or similar models.
+✅ Hands-on experience building RAG applications, semantic search solutions and vector-based retrieval systems.
+✅ Practical experience with prompt engineering, LLM fine-tuning, embeddings and AI-powered business applications.
+✅ Hands-on experience with LangChain, LangGraph, AI Agents or similar GenAI orchestration frameworks.
+✅ Experience developing and managing high-volume APIs using FastAPI, Flask or similar Python frameworks.
+✅ Exposure to vector databases and semantic search technologies such as Pinecone, FAISS, Weaviate, Elasticsearch or similar platforms.
+✅ Experience with Docker, Git, CI/CD pipelines and deploying applications in production environments.
+✅ Exposure to LLMOps / MLOps practices, including model monitoring, evaluation, versioning and production support.
+✅ Strong problem-solving skills, Root Cause Analysis (RCA) capabilities and the ability to independently troubleshoot complex technical issues.
+⭐ PREFERRED SKILLS
+🔹 Traditional Machine Learning algorithms and predictive modeling; Azure OpenAI Services, Azure Kubernetes Service (AKS) or other cloud AI platforms.
+🔹 PostgreSQL, MongoDB, Redis, Kafka and scalable distributed systems; experience in AI-first startups, GenAI companies, SaaS product companies, Fintech, Banking Technology or data-driven product companies.
+📩 INTERESTED CANDIDATES – APPLY NOW!
+🔗
+https://lnkd.in/gSjhtrZi
+📢 Know someone with relevant AI, NLP, Machine Learning or GenAI experience? Share this opportunity with your professional network!
+#Hiring
+#AIJobs
+#GenAI
+#GenerativeAI
+#AIEngineer
+#MachineLearning
+#DeepLearning
+#NLP
+#LLM
+#RAG
+#LangChain
+#LangGraph
+#Python
+#FastAPI
+#PromptEngineering
+#VectorDatabase
+#LLMOps
+#MLOps
+#BajajFinserv
+#PuneJobs
+#WFO
+#KirubinTechnologies
+…
+more
+----------------------------------------------------------------------
+
+## Job 37: AI ENGINEER | Company not specified
+Job reference: 6c1d4ae0e4fd5c1046485b4d41e911cb
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+WE'RE HIRING: AI SOFTWARE DEVELOPER / AI ENGINEER
+📍
+Location:
+Remote
+🕒
+Job Type:
+Full-Time
+🇵🇰
+Eligibility:
+Pakistani Candidates Only
+🎓
+Education:
+Graduates from Top 10 Universities Preferred
+💼
+Experience:
+3+ Years
+We are looking for a talented and passionate
+AI Software Developer / AI Engineer
+to join our team!
+If you have strong expertise in Software Engineering, Artificial Intelligence, Machine Learning, Generative AI, and AI Agents, this is an exciting opportunity to work on innovative, real-world AI-powered solutions.
+🔹 Key Responsibilities
+Design and develop scalable software applications and AI-powered solutions.
+Build, train, fine-tune, and deploy AI/ML models.
+Develop intelligent AI agents, chatbots, and multi-agent workflows.
+Work with Generative AI, LLMs, NLP, and RAG systems.
+Develop frontend and backend applications.
+Integrate AI models, APIs, databases, and third-party services.
+🔹 Required Technical Skills
+Programming:
+Python, PHP, JavaScript/TypeScript, Go, or C#.
+Frameworks:
+React, Node.js, Django, Flask, FastAPI, or Laravel.
+AI/ML:
+Machine Learning, Deep Learning, Generative AI, and NLP.
+AI Tools:
+LangChain, LangGraph, CrewAI, TensorFlow, PyTorch, and Hugging Face.
+LLM Technologies:
+AI Agents, RAG, Fine-Tuning, and LLM Integration.
+Databases:
+PostgreSQL, MySQL, and MongoDB.
+Strong understanding of Data Structures, Algorithms, Software Architecture, Git, and API Development.
+🔹 Nice to Have
+AWS, Azure, or Google Cloud.
+Docker, Kubernetes, CI/CD, and Microservices.
+Vector Databases, MLOps, and LLMOps.
+Experience building AI-powered SaaS applications.
+🔹 Candidate Requirements
+Bachelor's or Master's degree in Computer Science, Software Engineering, AI, ML, Data Science, or a related field.
+Minimum 3+ years of professional software development experience.
+Strong practical experience in AI/ML development.
+Ability to independently design, develop, test, and deploy complete software solutions.
+📩
+Interested candidates are encouraged to apply!
+If you have the skills and passion to build the next generation of AI-powered applications, we'd love to hear from you.
+🔁
+Know someone who would be a great fit? Share this post with your network!
+#Hiring
+#AIEngineer
+#AISoftwareDeveloper
+#ArtificialIntelligence
+#MachineLearning
+#GenerativeAI
+#LLM
+#AIJobs
+#RemoteJobs
+#PakistanJobs
+#TechJobs
+#PythonDeveloper
+#SoftwareEngineer
+#LangChain
+#LangGraph
+#CrewAI
+#DeepLearning
+#NLP
+#RAG
+#ChatGPT
+#OpenAI
+#FullStackDeveloper
+#TechHiring
+#NowHiring
+…
+more
+----------------------------------------------------------------------
+
+## Job 38: AI Engineer | Company not specified
+Job reference: d92b79bf14f4f803b75065fcbf9ed216
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+Hiring: AI Engineer – RAG & AI Agents
+📍
+Location:
+Phoenix, AZ
+We are looking for an experienced
+AI Engineer
+with hands-on expertise in building and deploying RAG applications and intelligent AI agents.
+Key Skills:
+🔹 Python & SQL
+🔹 LLMs & Generative AI
+🔹 RAG Pipelines & Vector Databases
+🔹 LangChain, LangGraph, LlamaIndex
+🔹 AI Agents & Tool Calling
+🔹 Embeddings, Semantic Search & Reranking
+🔹 REST APIs & Cloud Platforms (AWS/Azure/GCP)
+🔹 Docker, CI/CD & AI Evaluation
+📩 Please share your updated resume to
+Meghana@covetitinc.com
+#Hiring
+#AIEngineer
+#GenerativeAI
+#RAG
+#AIAgents
+#Python
+#LLM
+#LangChain
+#LangGraph
+#PhoenixAZ
+#TechJobs
+…
+more
+----------------------------------------------------------------------
+
+## Job 39: AI Engineer | Company not specified
+Job reference: 62c36deafc075adc29e88d4488245731
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgBUZ-3cU&urlhash=wTS1&mt=l5A6Kl0nSMJsF1t3K7v5YcL1LgwI1HgdZMnHsi3GHkiXtxlwEV_43X8kuBtJfjxbAPl4P_R2FKT9eMujOupVOA8Jvu4e4Q1FFDoG8ZM4xFn-HkEMwtHa_ys-30kYurS98EUKJyw2SWZwB4b8lZ-riOYwHdh3S2CQx4FIbVPmXK_wAefQxPn81XF3bG12AxU&isSdui=true
+Posted By: TalentXO
+
+🚀 We're Hiring: AI Engineer (Agentic AI, LLM, Python) | Pune
+Are you passionate about building intelligent AI applications and developing autonomous AI agents? Do you have hands-on experience with LLMs, agentic workflows, and Python? Here's an exciting opportunity to work on cutting-edge AI solutions!
+Position: AI Engineer (Agentic AI, LLM, Python)
+Location: Pune, Maharashtra
+Experience: 2–6 Years
+Work Mode: Hybrid (2 Days)
+Company Type: B2B | Service-Based | Seed Stage
+Key Requirements:
+- 2+ years of experience in software engineering, including at least 1 year of hands-on experience building LLM-based or AI agent applications.
+- Experience designing and developing multi-step agent workflows using LangGraph or similar state-graph frameworks.
+- Hands-on experience building MCP servers and designing structured tool schemas to connect AI agents with SQL databases and external APIs.
+- Bachelor's degree in Computer Science or Engineering.
+- A strong GitHub profile or portfolio showcasing end-to-end AI agent projects.
+📩 Interested candidates can apply here:
+https://lnkd.in/gBUZ-3cU
+You can also DM me your updated resume to explore this opportunity.
+⏳ Shortlisting is currently in progress. Interested candidates are encouraged to apply soon!
+#Hiring
+#AIEngineer
+#AgenticAI
+#ArtificialIntelligence
+#LLM
+#Python
+#LangGraph
+#MCP
+#SoftwareEngineering
+#AIJobs
+#PuneJobs
+#SoftwareTechnologyJobs
+#TalentXO
+TalentXO
+----------------------------------------------------------------------
+
+## Job 40: AI Engineer | Company not specified
+Job reference: b9a1e7424e0a51a9f1058fae324d38e7
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+Hiring: AI Engineer – Generative AI / Agentic AI
+📍
+Location:
+San Francisco, CA OR New York (Hybrid – 3 Days Onsite: Tuesday–Thursday). Local candidates only
+📅
+Duration:
+6+ Months
+💼
+Employment Type:
+Full-Time
+📍 Visa: H1B, OPT, GC, H4 EAD and USC only.
+We are looking for an experienced AI Engineer to develop production-grade Generative AI and Agentic AI solutions in the healthcare domain.
+Must-Have Skills:
+3–5 Years of GenAI Engineering Experience
+Python Development
+Generative AI & LLMs
+Retrieval-Augmented Generation (RAG)
+Agentic AI & Prompt Engineering
+LangChain / LangGraph / LlamaIndex
+Google Cloud Platform (GCP)
+Vertex AI / Gemini
+FastAPI & REST APIs
+Vector Databases & Semantic Search
+LLM Evaluation Frameworks
+Docker, Kubernetes & CI/CD
+Key Responsibilities:
+Develop enterprise-grade GenAI and Agent Assist solutions.
+Build scalable RAG pipelines and document intelligence solutions.
+Implement AI agents and intelligent workflows.
+Develop and deploy AI applications using GCP and Vertex AI.
+Implement AI evaluation, guardrails, and hallucination mitigation.
+Ensure security, observability, and compliance.
+Preferred Experience:
+Healthcare
+Pharma
+Life Sciences
+Highly regulated industries
+Important Requirements:
+Local candidates from San Francisco, CA, or NewYork, or nearby areas.
+Must be available onsite Tuesday through Thursday (3 days per week).
+📩 Interested candidates, please share your updated resume to
+raitarun772@gmail.com
+#Hiring
+#AIEngineer
+#GenerativeAI
+#AgenticAI
+#Python
+#RAG
+#LangChain
+#LangGraph
+#VertexAI
+#GoogleCloud
+#LLM
+#HealthcareAI
+#SanFranciscoJobs
+#HybridJobs
+#H1B
+#USC
+----------------------------------------------------------------------
+
+## Job 41: AI ENGINEER | Company not specified
+Job reference: dbfd2cc3e934d97874ac4da87638f30f
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdEYAeeDw&urlhash=WEzE&mt=_jIlen7wP6eBDiOyQ9JronJAGraHznEA_aP-Qfkzi3dfLFBMt84g8B3WqPB0weZgb3c5gwCoiAXWUNICSUdA9WZyRXYxWgcviQEbHFEc_xJdN4_s591QElN82hK1ouNvqjgRRpe_kk3FulV_uE8TueRgFHl-0mhbPKje5YucOg-UhxDST_Z-uZ_GzjDBZAY&isSdui=true
+Posted By: N/A
+
+🚨 HIRING – DATA SCIENTIST / AI ENGINEER 🚨
+🆔 ApexGrid Job ID: 7680
+📌 Role: Data Scientist / AI Engineer (Python, ML, RAG) – GB04
+📍 Location: Pune, Maharashtra
+💼 Experience: 3–6 Years
+👥 Openings: 15
+🏢 Work Mode: In-Office
+📅 Working Days: 5 Days
+🌍 Candidates from: Anywhere in India
+Key Skills:
+• Python
+• Data Science & Machine Learning
+• Generative AI (GenAI)
+• NLP & LLM
+• RAG (Retrieval-Augmented Generation)
+• SQL
+• FastAPI / Flask
+• Vector Databases & Semantic Search
+Roles & Responsibilities:
+• Design and develop AI-powered applications using NLP and LLM technologies.
+• Build and optimize RAG pipelines using structured and unstructured data.
+• Integrate LLMs/SLMs for chatbots, summarization, semantic search and document understanding.
+• Develop REST APIs using FastAPI, Flask or similar frameworks.
+• Implement advanced prompting, hybrid search and vector database solutions.
+• Develop and fine-tune machine learning and deep learning models.
+• Monitor and improve AI model performance, accuracy and response time.
+• Work with cross-functional teams to identify issues and implement solutions.
+• Independently contribute to new and existing AI projects.
+📩 Apply Now:
+📱 WhatsApp CV: +91 73851 22872
+🚫 No Calls – DM / WhatsApp Only
+.
+📢 Join Our Job Update Channels:
+WhatsApp:
+https://lnkd.in/dEYAeeDw
+Telegram:
+https://lnkd.in/e4AtXzPu
+#ApexGridTechnologies
+#BajajFinserv
+#DataScientist
+#AIEngineer
+#PythonJobs
+#MachineLearning
+#GenerativeAI
+#NLP
+#RAG
+#PuneJobs
+#Hiring
+----------------------------------------------------------------------
+
+## Job 42: AI engineer | Lead Agentic AI engineer
+Job reference: 8066335dcc8672e3a3096287c335bbab
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/jobs/view/4495691268/
+Posted By: N/A
+
+🚨 HIRING | Lead Agentic AI engineer
+🔥 Agentic AI & LLMs | Node.js & Python | AWS (Lambda, EKS & ECS) | Docker & Kubernetes | Microservices & RAG
+📍 Bengaluru, Karnataka, India | 💼 Senior / Tech Lead Level | 🏢 On-site
+🚀 Opportunity Summary
+Talentgigs is hiring a hands-on Lead Agentic AI engineer in Bengaluru to define technical vision, architect scalable distributed backends, and integrate production-ready Generative AI, RAG, and AI agent workflows into core software products. You will balance system architecture and active coding with engineering team mentorship, CI/CD, and cloud-native optimization on AWS.
+✅ Key Skills & Requirements
+• Significant experience in software engineering, distributed system architecture, and technical team leadership
+• Strong hands-on programming proficiency in Node.js and/or Python
+• Extensive AWS cloud-native experience, particularly AWS Lambda, Docker, and Kubernetes (Amazon EKS or ECS highly desirable)
+• Proven ability to design scalable, secure, resilient APIs, microservices, event-driven architectures, and database integrations
+• Demonstrable track record integrating Generative AI, LLMs, AI agents, RAG, and AI-powered automation into production software
+• Practical command of CI/CD pipelines, Infrastructure as Code, automated testing, observability, security, and production incident management
+• Strong ownership mindset to mentor engineers, guide hiring, and communicate technical trade-offs to executive stakeholders
+⭐ Preferred Skills
+• Background in a fast-moving startup, scale-up, or product-led environment
+• Hands-on experience with LLM APIs, RAG pipelines, vector databases, model orchestration, AI evaluation, and prompt management
+• Serverless/event-driven AWS services (API Gateway, SQS, SNS, EventBridge) and IaC tools (Terraform, AWS CDK, or CloudFormation)
+If your experience aligns with most of the areas above, you may share your profile for referral consideration.
+📩 Referral Opportunity
+Professionals with relevant experience in the core skills listed above may share:
+✅ Updated Resume + LinkedIn Profile URL
+📧 Email:
+mailtochander1996@gmail.com
+📌 Subject: Lead Agentic AI engineer – Bengaluru, Karnataka, India
+Relevant profiles may be considered for referral. Only shortlisted candidates will be contacted.
+🔄 Shares and referrals are appreciated.
+https://lnkd.in/dp9yEibC
+#Hiring
+#AgenticAI
+#AIEngineer
+#TechLead
+#GenAI
+#LLMs
+#RAG
+#NodeJS
+#Python
+#AWS
+#Kubernetes
+#Microservices
+#BengaluruJobs
+#StartupJobs
+#TechJobsIndia
+----------------------------------------------------------------------
+
+## Job 43: AI Engineer | Persistent Systems
+Job reference: 69f1020a323de0b22931f60b2ab1ca4c
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 WE ARE HIRING | JAVA + AI ENGINEER
+Client: Persistent Systems
+We are looking for experienced Java + AI Engineers to join an exciting opportunity with Persistent.
+Position: Java + AI Engineer
+Experience: Relevant hands-on experience required
+Budget: Up to ₹14 LPA
+Technology: Java, Spring Boot, Microservices & AI/LLM
+Key Skills Required:
+- Strong experience in Java 8/17/21 and Spring Boot.
+- Hands-on experience in Microservices and REST APIs.
+- Knowledge of Python and AI/LLM integrations (ChatGPT, Claude, OpenAI).
+- Exposure to AI Agents, Agentic AI, Prompt Engineering and AI Automation.
+- Experience with PostgreSQL, Oracle, MySQL, MongoDB or DynamoDB.
+- Knowledge of Kafka/Pulsar and distributed systems.
+- Experience with Docker, Kubernetes, Jenkins and CI/CD.
+- Understanding of API Security and Application Performance.
+Good to Have:
+- AWS, GraphQL, Netflix DGS, OPA/Rego and ArgoCD.
+- AI/LLM certifications or practical AI application development experience.
+📩 Interested candidates can share their updated resumes at:
+gvaishnavi@theaimatters.com
+Email Subject: Java + AI Engineer | Persistent
+#Hiring
+#JavaDeveloper
+#AIEngineer
+#SpringBoot
+#Microservices
+#GenerativeAI
+#AgenticAI
+#OpenAI
+#Python
+#PersistentSystems
+#ITJobs
+#TheAIMATTERS
+----------------------------------------------------------------------
+
+## Job 44: AI Engineer | Company not specified
+Job reference: eca21789523068e4390c013836d0aafe
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We Are Hiring – AI Engineer | Dublin, Ireland
+We are looking for an experienced
+AI Engineer
+to join our team in Dublin!
+📍
+Location:
+Dublin, Ireland (3 days onsite)
+💼
+Employment Type:
+Permanent / FTE
+Mandatory Skills:
+AI / Generative AI
+Python AI & Python API development
+FastAPI
+RAG & LLM Integration
+LangChain & LangGraph
+MongoDB / NoSQL
+MCP (Model Context Protocol)
+ReadyAPI
+Good to Have:
+Apache Airflow, Blueverse, GenAI Architecture & Platform.
+Looking for professionals with hands-on experience building, deploying and maintaining production-ready AI applications, RAG pipelines and agentic workflows.
+📩
+Apply here:
+tatla@primusglobal.com
+/+44 01344944342
+#Hiring
+#AIEngineer
+#GenerativeAI
+#Python
+#FastAPI
+#RAG
+#LLM
+#LangChain
+#LangGraph
+#MongoDB
+#MCP
+#ApacheAirflow
+#DublinJobs
+#IrelandJobs
+#PermanentJobs
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 45: AI Engineer | Company not specified
+Job reference: 02b2e12b4c22615d813f8fd46297f3c7
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Hiring: Bilingual Forward Deployed Engineer (AI Consultant / AI Engineer) | Japan
+Looking for professionals passionate about AI, customer problem-solving and AI agent development!
+Key Skills:
+• AI Agents, LLMs, RAG & Prompt Engineering
+• Python or TypeScript
+• API Integration & AI Agent Platforms
+• Customer Consulting & Solution Design
+• Project Management & Implementation
+Japan
+Japanese: JLPT N2 or above (Fluent)
+English: Advanced (TOEIC 800 or equivalent)
+Visa Sponsorship Available
+Interested candidates, please share your CV at
+hr@rkconsulting.co.in
+#AI
+#ArtificialIntelligence
+#AIEngineer
+#AIConsultant
+#ForwardDeployedEngineer
+#AgenticAI
+#LLM
+#RAG
+#Python
+#TypeScript
+#JapanJobs
+#TokyoJobs
+#JapaneseLanguage
+#JLPTN2
+#VisaSponsorship
+#Hiring
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 46: AI Engineer | Company not specified
+Job reference: 3214dbed10be155e36a20971a99c8487
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+📢
+Hiring Alert | QE AI Engineer @ EY
+Hi everyone! 👋
+We are looking for
+QE AI Engineers
+with
+3–8 years of experience
+for upcoming
+in-person interview drives in Chennai and Bangalore
+.
+📍
+Chennai:
+5th December
+📍
+Bangalore:
+12th December
+If you have experience in:
+✅ Python Programming
+✅ Agentic AI / LLM Testing
+✅ Cloud Platforms
+✅ Playwright Automation
+Good to have:
+🔹 LangChain
+🔹 LangGraph
+🔹 Langfuse
+🔹 LangSmith
+🔹 DeepEval
+🔹 RAGAS
+🔹 AI-Assisted Engineering
+💼
+Experience:
+3–8 years
+🤝
+Interview Mode:
+In-person only
+Important:
+Virtual interviews will not be permitted. Only candidates within the specified experience range and with the required skill set will be considered for evaluation.
+Interested?
+Connect with me on LinkedIn and share your resume with me.
+If you know someone who would be a good fit, please tag them or share this post with your network.
+#EYHiring
+#Hiring
+#QEAIEngineer
+#QualityEngineering
+#AIEngineer
+#AgenticAI
+#LLMTesting
+#Python
+#Playwright
+#LangChain
+#LangGraph
+#RAGAS
+#DeepEval
+#ChennaiJobs
+#BangaloreJobs
+#AIJobs
+----------------------------------------------------------------------
+
+## Job 47: AI Automation Engineer | CCI
+Job reference: 268f78f1a53193b3571dd4f15db5b7bb
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+We're Hiring: AI Automation Engineer | US Company Experience Required (Compulsory)
+CCI is looking for an experienced
+AI Automation Engineer
+who has previously worked with a US-based company and successfully implemented AI-powered automation across multiple departments or business operations.
+This is not a general AI development role. It is a specific requirement that will shortlist you.
+We are specifically looking for someone who has hands-on experience in:
+Implementing AI automation across companies of a Group.
+Building AI agents and automated workflows to streamline business processes.
+Integrating different business applications, CRMs, databases and management systems.
+Using tools such as n8n, Make, Zapier, OpenAI, Claude, Python and APIs.
+Developing centralized automation solutions across multiple companies or business units.
+Our Key Requirement:
+You must have previously worked with a US-based company and have demonstrable experience implementing AI automation across its departments or multiple group companies.
+We are looking for someone who can independently identify automation opportunities, develop solutions, deploy them and take ownership of the entire automation process.
+📍
+Location:
+On-site at CCI, Karachi
+🕔
+Working Hours:
+5:00 PM – 2:00 AM (US Business Hours)
+💼
+Opportunity:
+Long-term US client assignment.
+If you have done this kind of work before, we want to hear from you!
+Send your CV to
+asaad@ccipk.com
+, highlighting the AI automation projects you have implemented for US-based companies.
+#Hiring
+#AIAutomation
+#AIEngineer
+#AIAgents
+#AutomationJobs
+#KarachiJobs
+----------------------------------------------------------------------
+
+## Job 48: AI Engineer | Company not specified
+Job reference: ddea6a8eb62838251171f3e995c8fcac
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=http%3A%2F%2Fwww%2Ejobadvisory%2Eco%2Ein&urlhash=f1MN&mt=a0HSAEg3PG-3ANSiK9gEL-xhWaSNRah3Kj8DM6yu38w_tQqla9Seaw5LEoGdB6-hXBzOPGdtrssyl55RssxTpRV7HR7OxeZT9RLoZWBA4tjcm64V2TLvinkvLN-4FhzxE5e8rOULyLnEkNhc-s0VGGIyGTySPwzkIgKn2RrV-WccNdyLY64YaGCVaaf1Tuk&isSdui=true
+Posted By: N/A
+
+🚀
+We're Hiring | AI Engineer (2–5 Years Experience)
+📍
+Location:
+Hyderabad
+🏢
+Work Mode:
+Work from Office – 5 Days a Week
+💼
+Employment Type:
+Full-Time
+Are you passionate about Artificial Intelligence, Machine Learning, and Generative AI? Looking for an opportunity to work on real-world AI applications and enterprise-level projects?
+We are looking for an enthusiastic
+AI Engineer
+with strong Python development skills and hands-on experience in AI/ML and Generative AI technologies.
+🔹 Key Responsibilities
+Design, develop, and implement AI/ML solutions using Python.
+Build and optimize machine learning models.
+Develop Generative AI and LLM-based applications using RAG and Prompt Engineering.
+Work with LangChain, embeddings, vector databases, and semantic search.
+Develop REST APIs and backend services using FastAPI/Flask.
+Integrate AI solutions with web applications and frontend technologies.
+Collaborate with cross-functional teams to build scalable AI-powered solutions.
+🔹 Required Skills
+2–5 years of experience in
+#Python
+/ AI/ML development.
+Strong programming skills in Python.
+Hands-on experience with NumPy, Pandas, and Scikit-learn.
+Good understanding of Machine Learning algorithms and data structures.
+Exposure to
+#Generative
+AI, LLMs, Prompt Engineering,
+#RAG
+, and
+#LangChain
+.
+Knowledge of
+#FastAPI
+/Flask, REST APIs,
+#SQL
+, and databases.
+Understanding of HTML, CSS, and JavaScript.
+React or Angular experience is an added advantage.
+Good communication and problem-solving skills.
+🔹 What We Offer
+Opportunity to work on real-world
+#AI
+/ML projects.
+Hands-on exposure to cutting-edge Generative AI and
+#LLM
+technologies.
+Collaborative engineering environment.
+Continuous learning and career growth opportunities.
+📩 Interested candidates, please share your updated resume at:
+Madhuri@Trackmind.com
+Please include the following details in your email:
+Current CTC:
+Expected CTC:
+Notice Period:
+Are you willing to work from the Hyderabad office 5 days a week? (Yes/No)
+Are you willing to attend a face-to-face interview in Hyderabad? (Yes/No)
+Candidates who are comfortable with the above work location and interview requirements are encouraged to apply.
+Know someone who would be a great fit? Please share this opportunity with your network!
+🔥 Note: We are not the hiring company neither I am the recruiter.
+Dont forget to follow us for more such jobs.
+Send us an email to
+bansalitadvisory+mon@gmail.com
+with subject "Mailing Job Subscription" and we will add you to the relevant jobs group.
+You can visit
+www.jobadvisory.co.in
+for further details.
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#MachineLearning
+#GenerativeAI
+#PythonDeveloper
+#LLM
+#RAG
+#LangChain
+#HyderabadJobs
+#ITJobs
+#TechHiring #immediate
+…
+more
+----------------------------------------------------------------------
+
+## Job 49: AI ENGINEER | Company not specified
+Job reference: ba276eb546ea3689e48290ff59262d24
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 **WE ARE HIRING | AGENTIC AI ENGINEER**
+Velion IT Consulting is hiring experienced Agentic AI Engineers for an exciting opportunity with a leading organization.
+📍 **Location:** Gurgaon (Onsite) – NCR local candidates only
+💼 **Experience:** 10 Years (Minimum 2 Years in Agentic AI)
+💰 **Salary:** 30–40% hike on current CTC (depending on experience)
+⏳ **Notice Period:** Immediate joiners or candidates serving notice (maximum 15 days)
+👥 **Open Positions:** 2
+🏢 **Employment Type:** Full-time
+### 🔑 Mandatory Skills & Requirements
+- Strong hands-on experience in **Software Engineering and AI Engineering**.
+- Minimum **2 years of practical experience developing Agentic AI solutions**.
+- Experience designing and developing **workflow-oriented AI agents**.
+- Hands-on experience integrating AI services with tools, applications and APIs.
+- Knowledge of agent orchestration and reusable runtime components.
+- Understanding of production controls, observability and exception handling.
+- Good communication and stakeholder collaboration skills.
+- Previous MNC experience preferred.
+### ⭐ Preferred Qualifications
+- Knowledge of **Insurance Domain / Insurance Processes**.
+- Experience or certification in **AWS Cloud**.
+- Experience delivering solutions on at least one major **Chinese Cloud Platform**.
+### 📌 Key Responsibilities
+- Design and develop agent orchestration and reusable runtime components.
+- Integrate AI agents with approved tools, services and APIs.
+- Implement grounding, state and memory-management mechanisms.
+- Establish permissions, human approval points and controlled execution boundaries.
+- Develop exception handling, recovery and fallback mechanisms.
+- Implement execution tracing and monitoring for agent behaviour.
+- Collaborate with solution designers, evaluation engineers and business teams to deliver production-ready Agentic AI solutions.
+### 📩 Interested Candidates – Apply Now!
+Share your updated resume at:
+📧 **
+velionitpvtltd@gmail.com
+**
+Please mention the following details:
+- Current CTC:
+- Expected CTC:
+- Notice Period:
+- Current Location:
+- Total Experience:
+- Relevant Agentic AI Experience:
+- AWS / Chinese Cloud Experience:
+**Important:** Only NCR-local candidates willing to work onsite in Gurgaon and immediate joiners / candidates serving notice (maximum 15 days) will be considered.
+Know someone who matches this requirement? Please share this opportunity!
+#Hiring
+#AgenticAI
+#AgenticAIEngineer
+#AIEngineer
+#GenerativeAI
+#AIAgents
+#Python
+#AIEngineering
+#AWS
+#CloudComputing
+#InsuranceTechnology
+#GurgaonJobs
+#NCRJobs
+#ImmediateJoiners
+#VelionITConsulting
+…
+more
+----------------------------------------------------------------------
+
+## Job 50: Generative AI Engineer | Company not specified
+Job reference: 0060d615aaf550b6d7b2627bad7da276
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533182317734006785
+Posted By: N/A
+
+🚀 WE ARE HIRING – AI FORWARD DEPLOYED ENGINEER
+📍 Location: Richmond, VA (Hybrid – 3 Days Onsite/Week)
+🏢 Client: Virginia Information Technologies Agency (VITA)
+💼 Role: AI Forward Deployed Engineer
+We are looking for a hands-on AI / Generative AI Engineer with strong Python development experience and proven expertise in building production-ready LLM, RAG, and Agentic AI applications.
+🔹 Must-Have Skills:
+3+ years of hands-on AI / Generative AI application development.
+Strong Python development experience.
+Large Language Models (LLMs) and Generative AI.
+Retrieval-Augmented Generation (RAG) implementation.
+AWS / Azure cloud AI platforms.
+REST API development and integrations.
+AI application monitoring, troubleshooting, and performance optimization.
+AWS / Azure FinOps – resource tagging, cost allocation, budgets, and cost optimization.
+LLM Token Economics – token usage, inference costs, and cost-per-interaction analysis.
+AI observability and consumption monitoring.
+Business problem discovery, technical feasibility assessments, and POC development.
+🔹 Good to Have:
+Azure OpenAI and Azure AI Services.
+AWS AI/ML Services.
+Agentic AI, AI Agents, and Tool Orchestration.
+Vector Databases, Semantic Search, and Embedding Models.
+Databricks, Delta Lake, and Medallion Architecture.
+AI Security, Scalability, and Enterprise AI Architecture.
+🔹 Key Responsibilities:
+Build and deploy enterprise-grade AI applications, chatbots, and RAG solutions.
+Develop agentic AI workflows and intelligent automation.
+Integrate LLM applications with enterprise systems and REST APIs.
+Optimize AI performance, token consumption, and cloud operating costs.
+Conduct technical POCs, workshops, and AI demonstrations.
+Collaborate with architects and business stakeholders to deliver scalable AI solutions.
+📌 Work Arrangement: Hybrid – 3 Days Onsite in Richmond, VA
+📌 Experience: 3+ Years in AI/GenAI Development (additional domain experience as specified above).
+📩 Interested candidates, please share your updated resume on
+pragati@absoluting.com
+#Hiring
+#AIEngineer
+#ForwardDeployedEngineer
+#GenerativeAI
+#PythonDeveloper
+#LLM
+#RAG
+#AgenticAI
+#AzureOpenAI
+#AWS
+#Azure
+#FinOps
+#AIJobs
+#RichmondVA
+#VirginiaJobs
+…
+more
+----------------------------------------------------------------------
+
+## Job 51: AI Engineer | Company not specified
+Job reference: da7420448684afb59becd47fd2cc9299
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/services/page/1958443144087271a4/
+Posted By: N/A
+
+🚀 AI Engineer – Onsite (Cincinnati, OH)
+📊 One-Line Pitch
+We’re looking for a senior AI engineer to build cutting‑edge LangChain/RAG solutions, lead AI strategy, and drive responsible AI deployments.
+💼 Key Responsibilities
+- Build and deploy LLM‑based applications, agents, and RAG solutions using LangChain and LangGraph.
+- Develop prompt workflows, orchestration pipelines, and vector search solutions.
+- Integrate LLMs with APIs, databases, and enterprise platforms.
+- Implement AI governance, safety, compliance, and risk controls.
+- Deploy and scale AI solutions on cloud platforms.
+- (Senior) Lead AI architecture, mentor teams, define best practices, and drive AI innovation.
+🎯 Key Requirements
+- Strong Python development experience.
+- Hands‑on expertise in LangChain, LangGraph, OpenAI/Azure OpenAI.
+- Experience with RAG, vector databases (Pinecone, FAISS, Chroma, Weaviate), and agentic AI.
+- Understanding of AI governance, responsible AI, safety, and compliance.
+- Experience deploying enterprise AI solutions in AWS, Azure, or GCP.
+- US residency and authorization to work in the US.
+⚠️ ELIGIBILITY: MUST BE BASED IN THE UNITED STATES AND FULLY AUTHORIZED TO WORK IN THE US.
+📍 Location & How to Apply
+- Cincinnati, OH – Onsite
+- To join our team, send your résumé to
+pratik@zodiachrc.com
+#Hiring
+#AIEngineer
+#LangChain
+#MachineLearning
+#TechJobs
+#Career
+#DataScience
+#AIInnovation
+----------------------------------------------------------------------
+
+## Job 52: AI Engineer | Company not specified
+Job reference: 883218f3503d1f4b4d939aeeecda49a7
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+WE'RE HIRING | Junior Python with AI Engineer (Junior FDE)
+📍
+Location:
+Bhandup, Mumbai, Maharashtra
+💼
+Employment Type:
+Full-time
+👨‍💻
+Experience:
+1–3 Years
+🔹 Key Responsibilities
+Develop and deploy AI-powered applications using Python and Google Cloud Platform (GCP).
+Build GenAI/LLM solutions using Gemini and other LLM frameworks.
+Work on RAG pipelines, embeddings, vector databases, prompt engineering, and AI agents.
+Develop REST APIs and integrate AI solutions with external systems.
+Build voice-based applications using Speech-to-Text and Text-to-Speech.
+Work on document extraction, classification, OCR, and intelligent search.
+Write clean, scalable, maintainable, and well-tested Python code.
+Debug applications, troubleshoot issues, and optimize performance.
+Collaborate with senior engineers and participate in client discussions and technical demos.
+🔹 Required Technical Skills
+Python & Software Development
+Strong proficiency in Python programming.
+Object-Oriented Programming (OOP), Design Patterns, Exception Handling.
+REST APIs, unit testing, integration testing, and dependency management.
+Strong understanding of Data Structures and Algorithms (DSA).
+Knowledge of time and space complexity.
+Generative AI & LLM
+Hands-on experience with GenAI and Large Language Models (LLMs).
+Prompt Engineering, RAG, Embeddings, and Vector Search.
+Experience with LangChain and LangGraph.
+Familiarity with Google ADK and Langfuse.
+Google Cloud Platform (GCP)
+Knowledge of Vertex AI and Gemini.
+Cloud Run / Cloud Functions.
+BigQuery, Cloud Storage, and Pub/Sub.
+AI Applications
+Exposure to Speech-to-Text and Text-to-Speech.
+Document AI, OCR, and document processing workflows.
+Understanding of AI agents and tool calling.
+🔹 Good to Have
+Google Cloud certifications.
+Experience with Dialogflow CX.
+Docker and CI/CD pipelines.
+GitHub Actions or Google Cloud Build.
+Experience working on client-facing projects.
+🔹 Educational Qualification
+Bachelor's degree in Computer Science, Engineering, IT, or a related field.
+📩
+Interested candidates can share their updated resumes to
+mkumpatla@techtrovesoft.com
+#Hiring
+#PythonDeveloper
+#AIEngineer
+#JuniorPythonDeveloper
+#GenerativeAI
+#GenAI
+#LLM
+#PythonJobs
+#GCP
+#GoogleCloud
+#LangChain
+#LangGraph
+#MachineLearning
+#ArtificialIntelligence
+#MumbaiJobs
+#TechJobs
+#RAG
+#FreshOpportunities
+----------------------------------------------------------------------
+
+## Job 53: AI Engineer | Company not specified
+Job reference: 434d5e88c25920ca99d58083c4a855d4
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Please share your updated resumes to
+renuka.m@spiceorb.com
+🚀
+We're Hiring: Agentic AI Engineer
+📍
+Location:
+Austin, TX / Charlotte, NC (Onsite)
+We are looking for a highly skilled
+Agentic AI Engineer
+with strong hands-on experience in building AI agents, MCP integrations, and AI-powered developer productivity solutions.
+🔹 Must-Have Skills:
+Strong Python development experience
+Claude Agent SDK, Claude CLI, and Claude Code
+Claude Skills and Plugin Development
+MCP (Model Context Protocol) Server Development
+OpenAI Agents SDK / LangGraph
+Cursor and GitHub Copilot
+AWS (EKS, S3, IAM)
+Terraform, Helm, Docker, and CI/CD
+Claude Certified Engineer – Mandatory
+Excellent communication and public speaking skills
+🔹 Good to Have:
+.NET / C# and Angular
+LLM Evaluation, Observability & Guardrails
+Prompt Engineering and RAG
+🎯
+Ideal Candidate:
+Someone with practical experience developing Agentic AI solutions, building custom Claude skills/plugins, integrating MCP servers, and deploying AI applications on AWS.
+#Hiring
+#AgenticAI
+#AIEngineer
+#GenAI
+#Python
+#ClaudeAI
+#ClaudeCode
+#Anthropic
+#MCP
+#ModelContextProtocol
+#AWS
+#AmazonEKS
+#LangGraph
+#Terraform
+#Helm
+#Docker
+#LLM
+#AICareers
+#ContractJobs
+#AustinTX
+#CharlotteNC
+----------------------------------------------------------------------
+
+## Job 54: AI Engineer | Anshika
+Job reference: 88f64d95fd6ce3e67ad721e3174daac4
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+Hiring: AI Engineer (Agentic AI / PDLC) | Contract
+📍
+Location:
+Austin, TX (Hybrid)
+💼
+Experience
+: 10+
+Key Skills:
+Python, Agent SDKs (OpenAI / Claude / LangGraph)
+MCP Servers & Tool Integrations
+Claude Code, Cursor IDE, GitHub Copilot
+AWS, EKS, S3, IAM
+Terraform, Helm, Docker, CI/CD
+Agentic AI, LLM, RAG
+Looking for hands-on experience building and deploying AI agents in production.
+📩 Interested candidates can share their updated resumes via DM at
+Anshika.Gangwar@mamsys.com
+#Hiring
+#AIEngineer
+#AgenticAI
+#Python
+#AWS
+#MCP
+#LangGraph
+#OpenAI
+#Claude
+#Terraform
+#AustinTX
+#C2C
+----------------------------------------------------------------------
+
+## Job 55: AI Engineer | Company not specified
+Job reference: 4e64b0d472352cf56e8a12803f02ea92
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We're Hiring: AI Engineer | Dublin, Ireland
+📌 Role & Contract Details:
+📍 Location: Dublin, Ireland
+🏢 Work Mode: Hybrid – 3 days onsite
+💼 Employment: Permanent / Full-Time (FTE)
+⏳ Experience: Strong hands-on AI engineering and production deployment experience
+Mandatory Skills:
+Python, FastAPI & REST APIs
+AI / Generative AI & LLMs
+RAG, LangChain & LangGraph
+MongoDB / NoSQL
+MCP (Model Context Protocol)
+ReadyAPI
+Good to Have:
+Apache Airflow, Blueverse, GenAI Architecture / Platform.
+📩 Interested candidates can share their updated CV at
+dsavanam@primusglobal.com
+.
+Feel free to share this opportunity with your network!
+#Hiring
+#AIEngineer
+#GenerativeAI
+#Python
+#FastAPI
+#LangChain
+#LangGraph
+#RAG
+#MongoDB
+#DublinJobs
+#IrelandJobs
+----------------------------------------------------------------------
+
+## Job 56: AI Engineer | Company not specified
+Job reference: ab386b10f1c0d1ac86609c9fe5d44133
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+WE’RE HIRING | AI ENGINEER – GENERATIVE AI
+TechOpus Innovations is looking for a skilled AI Engineer with hands-on experience in Generative AI, LLMs, RAG and AI Agent development to build innovative AI-powered products for the financial services domain.
+📌 POSITION DETAILS
+Role: AI Engineer – Generative AI
+Experience: 3–5 Years
+Location: Gurgaon
+Work Mode: Onsite
+Duration: 3 Months
+💻 MANDATORY TECHNICAL SKILLS
+Strong Python development and problem-solving skills.
+Generative AI, LLMs and RAG.
+Prompt Engineering and Model Orchestration.
+OpenAI, Llama or similar Foundation Models.
+AI Agent Frameworks and modern GenAI technologies.
+FastAPI / Flask and REST API development.
+Vector Databases, Embeddings and Model Deployment.
+MongoDB / MySQL and Git.
+🛠️ KEY RESPONSIBILITIES
+Design, develop and deploy AI-powered applications and intelligent agents using LLMs.
+Build and optimize RAG-based solutions and prompt engineering workflows.
+Develop AI automation pipelines.
+Build scalable backend services and APIs using Python, FastAPI or Flask.
+Collaborate with product and business teams to develop and improve MVPs.
+Integrate AI solutions with databases, external APIs and enterprise systems.
+Debug, optimize and deploy AI applications for production.
+Follow engineering best practices, including version control, testing and code reviews.
+⭐ GOOD TO HAVE SKILLS
+Production deployment and hosting of LLMs.
+MLOps, Docker and Kubernetes.
+AWS / Azure / GCP cloud platforms.
+Experience building AI products in FinTech or financial services.
+🎯 IDEAL CANDIDATE PROFILE
+3–5 years of Python development experience.
+Hands-on Generative AI and LLM application development.
+Ability to build AI solutions from concept to production.
+Strong product mindset and scalable engineering approach.
+📩 INTERESTED CANDIDATES CAN SHARE THEIR UPDATED RESUMES
+📧
+career@techopusin.com
+Email Subject: AI Engineer – Generative AI – Gurgaon
+📢 Please share this opportunity with relevant AI/ML and Generative AI professionals.
+#Hiring
+#TechOpusInnovations
+#AIEngineer
+#GenerativeAI
+#GenAI
+#LLM
+#RAG
+#Python
+#OpenAI
+#Llama
+#AIAgents
+#PromptEngineering
+#FastAPI
+#Flask
+#VectorDatabase
+#MLOps
+#FinTechJobs
+#GurgaonJobs
+#OnsiteJobs
+----------------------------------------------------------------------
+
+## Job 57: AI Engineer | Company not specified
+Job reference: 04be6de6e9139e5429a5058989f6a7b5
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdYvtJFkG&urlhash=3u03&mt=Acn13rtk1dQDFr3w9SLd1BIQ5HQR5oKqchp4aByesoB94auFOfT4s1jPUDcPu5rn0YXvUuN0xqhHy_bl2cP2lESxDpKnh09NgRXT4qIEl2ENi93JjeHAz95FvrgXhii40asghjplslnNae9-t_LTvhzPdrC6KFUgsEtUIPqjP0TN3ffDqtkI_fCEhJ8o64U&isSdui=true
+Posted By: N/A
+
+🚀 Hiring: AI Engineer | Generative AI | Agentic AI | LLM | Python | RAG | Full Stack | UK Remote 🇬🇧
+Exciting opportunity for AI Engineers and Full-Stack Developers to build production-grade AI agents, LLM applications and intelligent automation systems for a global public transport technology platform. 12-month fixed-term contract, fully remote across the United Kingdom, with competitive benefits and potential extension. Open to experienced AI/ML Engineers with Python, TypeScript, Vue.js, AWS, RAG, MCP and production AI experience.
+📍 Location: United Kingdom (Remote)
+🌍 Explore the full job description and apply:
+https://lnkd.in/dYvtJFkG
+Not the right fit? Explore thousands of opportunities across AI, Software Engineering, Data Science, Finance, Marketing, HR and other domains, with remote, hybrid and onsite jobs worldwide:
+https://lnkd.in/dqgVGfYE
+#Hiring
+#AIJobs
+#AIEngineer
+#GenerativeAI
+#AgenticAI
+#LLM
+#PythonJobs
+#RemoteJobs
+#UKJobs
+#UnitedKingdomJobs
+#MachineLearning
+#FullStackDeveloper
+#RAG
+#MCP
+#TechJobs
+----------------------------------------------------------------------
+
+## Job 58: AI ENGINEER | Company not specified
+Job reference: 41fd12217bd7e1da00131734a301d9d0
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Artowebix HIRING | AI ENGINEER – AGENTIC AI, LLM & PYTHON | PUNE
+Artowebix is hiring **AI Engineers** to build next-generation AI solutions for the Financial Services and BFSI ecosystem!
+📌 **Job Details:**
+- 🏢 **Company:** Artowebix
+- 💼 **Role:** AI Engineer
+- 📍 **Location:** Baner, Pune, Maharashtra
+- 👥 **Open Positions:** 4
+- ⏳ **Experience:** 2–6 Years
+- 🏠 **Work Mode:** Hybrid (2 days in office per week)
+- 📅 **Working Days:** Monday–Friday
+- 🕒 **Shift:** 2:30 PM – 11:30 PM IST
+- 💼 **Employment:** Full-time
+### 🔥 Key Responsibilities
+- Build multi-step Agentic AI workflows using LangGraph and similar frameworks.
+- Develop intelligent AI agents with planning, memory, tool calling, and task decomposition.
+- Build MCP servers to connect AI agents with SQL databases and external APIs.
+- Design and optimize RAG pipelines using embeddings and vector databases.
+- Integrate LLMs such as OpenAI, Claude, and Gemini.
+- Implement structured outputs, streaming, and function calling.
+- Develop scalable backend APIs using Python and FastAPI.
+- Optimize prompts, latency, context windows, and token consumption.
+- Implement AI evaluation, monitoring, and performance tracking.
+- Ensure secure authentication, access control, and data privacy.
+### 🛠️ Required Technical Skills
+- Python, Asyncio
+- Generative AI, LLMs & Agentic AI
+- LangGraph, LangChain, CrewAI
+- Model Context Protocol (MCP)
+- RAG, Embeddings & Vector Databases
+- Pinecone, Weaviate, ChromaDB
+- Ragas / DeepEval
+- FastAPI, Flask & REST APIs
+- Docker, Git & CI/CD
+- AWS / GCP / Azure
+- OAuth 2.0, API Keys & Scoped Permissions
+### 🎯 Mandatory Experience
+- Minimum 2 years of software engineering experience.
+- At least 1 year of hands-on LLM or AI Agent experience.
+- Practical experience developing MCP servers and AI agent tools.
+- GitHub portfolio or live projects demonstrating AI/LLM development.
+- Bachelor's degree in Computer Science, Engineering, or equivalent practical experience.
+### 📝 Interview Process
+1️⃣ Technical & Managerial Interview
+2️⃣ Client Technical Interview
+3️⃣ HR Round
+### 📩 How to Apply
+Interested candidates can share their updated resume along with:
+- Total Experience
+- Relevant AI/ML Experience
+- LLM & Agentic AI Experience
+- Notice Period
+- Current Location
+- GitHub / Portfolio Link
+📧 **Email:**
+contact@artowebix.in
+💬 Candidates from anywhere in India willing to relocate to Pune are welcome to apply. .
+📢 **Know someone who would be a great fit? Tag them or share this opportunity with your network!**
+#Hiring
+#AIEngineer
+#AgenticAI
+#GenerativeAI
+#LLM
+#MCP
+#LangGraph
+#LangChain
+#Python
+#RAG
+#FastAPI
+#MachineLearning
+#ArtificialIntelligence
+#PuneJobs
+#PuneHiring
+#TechJobs
+#BFSI
+#WeAreHiring
+----------------------------------------------------------------------
+
+## Job 59: AI Engineer | Company not specified
+Job reference: 6f9252f6b50fb8587d2729eb2e259b07
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/feed/update/urn:li:share:7533117284635058176/
+Posted By: N/A
+
+Hiring – AI Engineer (Agentic AI, LLM, Python)
+Location:
+Baner, Pune, Maharashtra
+Experience:
+2–6 years
+Employment Type:
+Full-time
+Open Positions:
+4
+Work Mode:
+Hybrid (2 days in office per week)
+Working Days:
+Monday to Friday
+Shift Timing:
+2:30 PM – 11:30 PM IST
+About the Role
+We are hiring an AI Engineer for a Data Science and AI Engineering company specializing in intelligent technology solutions for the Financial Services and BFSI ecosystem.
+The ideal candidate should have strong Python development skills and hands-on experience with LLMs, Agentic AI, RAG pipelines and multi-agent workflows.
+Roles & Responsibilities
+Design and develop multi-step agentic workflows using LangGraph or similar frameworks.
+Build intelligent AI agents with planning, tool selection, task decomposition and memory management capabilities.
+Develop MCP servers connecting AI agents to SQL databases and external APIs.
+Build and optimize RAG pipelines using embeddings and vector databases.
+Integrate LLMs such as OpenAI, Claude and Gemini.
+Implement tool calling, structured outputs and streaming.
+Develop scalable APIs using Python, FastAPI or Flask.
+Optimize prompts, latency, context windows and token consumption.
+Implement AI evaluation and performance monitoring.
+Ensure secure authentication, permissions and data privacy.
+Collaborate with cross-functional teams to deliver production-ready AI solutions.
+Mandatory Requirements
+Minimum 2 years of software engineering experience.
+Minimum 1 year of hands-on experience with LLMs or AI agents.
+Strong proficiency in Python and Asyncio.
+Hands-on experience with LangGraph, LangChain, CrewAI or equivalent frameworks.
+Experience developing MCP servers and agent tools.
+Experience with RAG, document ingestion, embeddings and vector databases.
+Knowledge of Pinecone, Weaviate, ChromaDB or similar databases.
+Experience with Ragas or DeepEval.
+Experience with FastAPI or Flask and REST API integrations.
+Knowledge of Git, Docker, CI/CD and AWS, GCP or Azure.
+Experience with OAuth 2.0, API keys and scoped permissions.
+Bachelor's degree in Computer Science, Engineering or equivalent practical experience.
+GitHub, portfolio or live projects demonstrating AI agent or LLM application development.
+Key Skills
+Python | Agentic AI | LLM | LangGraph | LangChain | CrewAI | RAG | MCP | FastAPI | Flask | Docker | AWS | Vector Databases | Asyncio | OAuth 2.0
+Interview Process
+Technical and Managerial Interview
+Client Technical Interview
+HR Round
+How to Apply
+Interested candidates can share their updated resume along with the following details:
+Total experience
+Relevant AI/ML experience
+LLM and Agentic AI experience
+Notice period
+Current location
+GitHub or portfolio link
+Email:
+contact@artowebix.in
+Candidates from anywhere in India who are willing to relocate to Pune are welcome to apply.
+Interested candidates can also DM us directly to discuss this opportunity.
+----------------------------------------------------------------------
+
+## Job 60: AI Engineer | Company not specified
+Job reference: 0e1e5e27a3d67373eaf1dbf3d3207b2c
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdUrAG3jZ&urlhash=C7YX&mt=WHyJ6vi0VviO9u7iDBdmDc0wZ70wzermze_4EAQFNyIflEVu9CQ8Dl-0q5aTX8ZP_O6-HR-9U4YAv_0ftOgsYYRcp4qcv2G1DrIs0i2mikt7YzNSmauaWcN8wuEnFA4ySTd9XrcGius2Qu7FPkHObdFhKeIcR_2lJGK3ppinx7C4YHiHS03STEKb_rjb99U&isSdui=true
+Posted By: N/A
+
+🚀
+Hiring: AI Engineer | Generative AI | Agentic AI | LLM | Python | RAG | Full Stack | UK Remote 🇬🇧
+Exciting opportunity for AI Engineers and Full-Stack Developers to build production-grade AI agents, LLM applications and intelligent automation systems for a global public transport technology platform.
+12-month fixed-term contract, fully remote across the United Kingdom
+, with competitive benefits and potential extension. Open to experienced AI/ML Engineers with Python, TypeScript, Vue.js, AWS, RAG, MCP and production AI experience.
+📍
+Location:
+United Kingdom (Remote)
+🌍
+Explore the full job description and apply:
+https://lnkd.in/dUrAG3jZ
+Not the right fit?
+Explore thousands of opportunities across AI, Software Engineering, Data Science, Finance, Marketing, HR and other domains, with remote, hybrid and onsite jobs worldwide:
+https://lnkd.in/dBbgmaQD
+#Hiring
+#AIJobs
+#AIEngineer
+#GenerativeAI
+#AgenticAI
+#LLM
+#PythonJobs
+#RemoteJobs
+#UKJobs
+#UnitedKingdomJobs
+#MachineLearning
+#FullStackDeveloper
+#RAG
+#MCP
+#TechJobs
+…
+more
+----------------------------------------------------------------------
+
+## Job 61: AI Engineer | Company not specified
+Job reference: 180fec1175eba804998465ef625e1ae0
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We're Hiring: AI Engineer II (Hybrid | Taguig City, Philippines)
+Are you passionate about building innovative AI solutions that solve real business problems? We're looking for an experienced
+AI Engineer
+to join our growing technology team and help deliver scalable, production-ready AI applications.
+📍
+Location:
+Bonifacio Global City, Taguig City, Philippines
+🏢
+Work Setup:
+Hybrid
+Key Responsibilities
+✅ Design and deliver AI applications and intelligent agents using:
+Large Language Models (LLMs)
+Retrieval-Augmented Generation (RAG)
+Prompt Engineering
+Tool Calling & MCP
+Agentic AI Patterns
+Microsoft Foundry & Azure AI Services
+✅ Build reusable AI agent skills and shared assets
+✅ Develop solutions using both code-first and low-code platforms, including:
+Power Platform
+Copilot Studio
+✅ Build and maintain:
+Microsoft Fabric Lakehouses
+Data Pipelines
+Semantic Models
+Fabric AI & Data Agents
+✅ Ensure AI solutions are production-ready with:
+Monitoring and observability
+Reliability and scalability
+Governance and Responsible AI practices
+Cost optimization
+Required Qualifications
+✔ Bachelor's degree in Computer Science, Computer Engineering, Mathematics, or a related field (or equivalent experience)
+✔ 3-5 years of experience in:
+Software Engineering
+AI/ML Engineering
+Low-Code Automation
+AI Solution Development
+✔ Strong Python programming skills
+✔ Experience building Generative AI applications, including:
+LLM-based solutions
+RAG architectures
+AI agents
+Tool/Function Calling
+Structured Outputs
+✔ Experience with:
+APIs and integrations
+Databases
+Cloud platforms (Azure preferred)
+Agile and DevOps practices
+CI/CD pipelines
+✔ Strong communication skills and fluency in English
+📩 Interested candidates may apply directly through LinkedIn or send their updated CV for to:
+alyssa.maranan@quesscorp.ph
+for consideration.
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#GenerativeAI
+#LLM
+#AzureAI
+#MicrosoftFabric
+#PowerPlatform
+#PythonDeveloper
+#TechJobs
+#HybridJobs
+#TaguigJobs
+#PhilippinesJobs
+----------------------------------------------------------------------
+
+## Job 62: AI Engineer | Company not specified
+Job reference: 801764ef9de6de89c7d23151f36232d9
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We're Hiring: AI Engineer | Permanent / FTE | Dublin, Ireland
+We are looking for an experienced
+AI Engineer
+to build secure, scalable, and production-ready AI applications and Agentic Workflows.
+📍
+Location:
+Dublin, Ireland
+🏢
+Work Mode:
+Hybrid – 3 Days from Office
+💼
+Employment Type:
+Permanent / FTE
+🔑 Mandatory Skills:
+Strong experience in Python AI / Generative AI
+Python, FastAPI, REST APIs
+RAG (Retrieval-Augmented Generation) & LLM Integration
+LangChain, LangGraph & LlamaIndex
+MCP (Model Context Protocol)
+MongoDB / NoSQL Databases
+ReadyAPI
+Experience moving AI solutions from POCs to production deployments
+⭐ Good to Have:
+Apache Airflow
+Blueverse GenAI Architecture / Platform
+Experience with AI security, evaluation, monitoring and CI/CD
+🎯 Role Highlights:
+Build and deploy production-grade AI applications and Agentic Workflows.
+Develop RAG pipelines and LLM-powered services.
+Design scalable APIs and AI orchestration workflows.
+Ensure security, reliability, performance and operational excellence.
+📩
+Interested candidates:
+Share your updated CV at **
+mjavvaji@primusglobal.com
+**
+#Hiring
+#AIEngineer
+#ImmediateHiring
+#GenerativeAI
+#ArtificialIntelligence
+#PythonDeveloper
+#PythonAI
+#FastAPI
+#MongoDB
+#NoSQL
+#RAG
+#LangChain
+#LangGraph
+#LlamaIndex
+#MCP
+#ModelContextProtocol
+#LLM
+#AgenticAI
+#AIAgents
+#AIDevelopment
+#ApacheAirflow
+#ReadyAPI
+#GenAI
+#GenAIJobs
+#MachineLearning
+#AIJobs
+#TechJobs
+#DublinJobs
+#IrelandJobs
+#HiringNow
+#PermanentJobs
+#FTE
+----------------------------------------------------------------------
+
+## Job 63: AI Engineer | Company not specified
+Job reference: 7365bb12e3d5272af43be7c1aa66e10a
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=http%3A%2F%2FPropFlow%2Eai&urlhash=aqGI&mt=3ccyZiDLC_sANRkRYJmzUM05740-x4x2lvwpf23X-TtCHCEZPwX_1Q9CpdakLkLQbgSQT3akz6ukpxGAQbSv7tDhxhCKEEUthOT0-p9enhqbIgVbgUqYShYFPrxehDTsGMbmJR6NBmWvh74sYr_Ky1-wztCh1kqDk2g-448fHlX5YJK5FttBhMnIg4blZkc&isSdui=true
+Posted By: N/A
+
+Hey @Jeet Patel 👋
+I've been following what
+#SteinnLabs
+is building, and when I saw you're hiring for React Frontend, Python Backend, Full Stack and AI Engineer roles, I had to reach out.
+I'm Vineet Bhardwaj, a BCA graduate and freelance developer who turns ideas into working products. I build full-stack web apps, AI automations and chatbots, and I like shipping things that real users actually use.
+🚀 What I've built:
+•
+PropFlow.ai
+: a multi-tenant real estate CRM SaaS (NestJS, Next.js, Prisma, Postgres)
+• BookNow: a booking platform with Razorpay payments and PDF invoicing
+• StockPilot Analytics: an inventory and e-commerce analytics dashboard
+• Plate Check: an AI nutrition scanner powered by Gemini Vision
+• Real-Time Meeting Translator: live Hindi↔English voice translation for Meet, Zoom and Teams
+I'm actively looking for an internship or full-time role, and I'd love to bring this energy to Steinn Labs. If there's a fit, I'd be glad to chat or share more of my work!
+🔗 GitHub:
+https://lnkd.in/dTgW3B77
+🔗 LinkedIn:
+https://lnkd.in/dite9BBS
+📧
+bhardwajvineet51@gmail.com
+#SteinnLabs
+#Hiring
+#ReactJS
+#Python
+#FullStackDeveloper
+#AIEngineer
+#OpenToWork
+----------------------------------------------------------------------
+
+## Job 64: AI Engineer | Company not specified
+Job reference: f0d9951fd693eef1af7db5dc786d5a9f
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀 AI Engineer – Microsoft Agent Builder
+📍 Location: Irvine, California
+💼 Openings: 3
+Role Overview: We are seeking an AI Engineer with strong hands-on experience in Microsoft Agent Builder to design, develop, and implement AI-powered agents and intelligent business solutions. The ideal candidate will have experience building conversational experiences, connecting enterprise data and applications, and implementing agent-based workflows within the Microsoft ecosystem.
+Key Responsibilities:
+Design, build, and configure AI agents using Microsoft Agent Builder.
+Develop conversational experiences and business-focused AI assistants.
+Connect agents to enterprise knowledge sources, business data, and applications.
+Configure topics, instructions, actions, and agent behavior.
+Implement workflows and integrations to automate business processes.
+Use Microsoft ecosystem tools to extend agent capabilities.
+Test, troubleshoot, and optimize agent responses and performance.
+Apply security, access control, and governance best practices.
+Collaborate with business stakeholders to understand use cases and requirements.
+Document solutions and support deployment and ongoing enhancements.
+Required Skills:
+Hands-on experience with Microsoft Agent Builder – mandatory.
+Experience developing and configuring AI agents and conversational applications.
+Understanding of Generative AI, LLMs, and prompt engineering.
+Experience integrating agents with enterprise data sources and business applications.
+Knowledge of Microsoft Power Platform and related Microsoft AI capabilities.
+Understanding of APIs, connectors, and workflow automation.
+Ability to troubleshoot and improve agent behavior and response quality.
+Strong problem-solving and communication skills.
+Preferred Skills:
+Microsoft Copilot Studio experience.
+Experience with Power Automate and Microsoft 365.
+Knowledge of Azure AI services and Azure OpenAI.
+Experience with Microsoft Graph, APIs, and enterprise integrations.
+Familiarity with responsible AI, security, and governance practices.
+📩 Share your updated resume to
+mannan@spsolinc.com
+or reach me at 469-647-3545.
+#Hiring
+#MicrosoftAgentBuilder
+#AIAgent
+#CopilotStudio
+#MicrosoftAI
+#PowerPlatform
+#GenAI
+#AIEngineer
+#IrvineJobs
+#CaliforniaJobs
+----------------------------------------------------------------------
+
+## Job 65: AI Engineer | Company not specified
+Job reference: b07eb14cd90b86f61f54e1909d15b225
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚨 IMMEDIATE HIRING | AI Engineer | USA
+CANDIDATES BASED IN USA ONLY
+📍 Location: USA (Remote / Hybrid / Onsite, project-dependent)
+📅 Duration: Contract / Long-Term Project
+💼 Employment Type: W2 | C2C | Contract
+⚡ Start Date: ASAP
+Passionate about Artificial Intelligence and intelligent automation? We are seeking AI Engineers to develop AI-powered applications, implement intelligent systems, and build innovative solutions.
+✅ Required Skills
+✔️ Artificial Intelligence ✔️ Python Programming ✔️ Machine Learning Fundamentals ✔️ Natural Language Processing ✔️ Deep Learning ✔️ TensorFlow / PyTorch
+⭐ Preferred Skills
+✔️ Generative AI ✔️ Large Language Models (LLMs) ✔️ LangChain ✔️ OpenAI APIs ✔️ Computer Vision ✔️ AI Model Deployment
+📩 Apply by sending your resume to:
+Tanyakharb47@gmail.com
+Visa status + Updated Resume
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#GenerativeAI
+#Python
+#USAJobs
+----------------------------------------------------------------------
+
+## Job 66: AI/ML Engineer | Company not specified
+Job reference: bf4c5067df3410ee5cbe3220fa07d708
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fpragetx%2Eai%2Fcareer&urlhash=lOF_&mt=YmaKpVqtKKkKQx4248q6hkGvwg2qB68FDpx46SWTLEvPakFHfOlNSl96qgbnlXVxSaRmNcephk1G52M065UNGG7vPgXxdBkt3LInEoXZSuwsosOxDDK237zMWtCxemyCCIihiK1iwh0XaZwVOt9yDXsAAIIouy514391je6LW55aEnIpQmxYegu9YsHprkQ&isSdui=true
+Posted By: PragetX AI
+
+We're Hiring | AI/ML Engineer 🥳
+Passionate about AI, Machine Learning, and building intelligent solutions? This opportunity might be for you!
+We're looking for talented
+AI/ML Engineers
+to join our growing team at
+PragetX AI
+Location: Ahmedabad (On-site)
+Experience Required: 2+ years
+Interested? Apply directly through our Careers Page: [
+https://pragetx.ai/career
+]
+Or simply connect with me on LinkedIn and let's have a conversation!
+Know someone who fits? Tag them or share this post! 🤝
+#Hiring
+#AIEngineer
+#MachineLearning
+#AhmedabadJobs
+----------------------------------------------------------------------
+
+## Job 67: AI Engineer | Company not specified
+Job reference: 4be9ed8641eca6893380f12056a8e91f
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdKKhCvTc&urlhash=8wws&mt=7nsvM1dG97o99KkndG7HZLemTxFp6dnK-1erm1bqeBBMsWDmKTvEoX0Nw5g9U_3Ufnwz0lrhW8tSkmbUxjpgtfzWnQ4Po7SgP1aa_fvYLYoIomL9Fzp7bwD9yV0LaV0Dy4jFH-ScXijqB6f6qGgDZlW_nVF_yKN0u6psunrmrsBClifip0YEByXwZ1egFwc&isSdui=true
+Posted By: N/A
+
+🚀
+We're Hiring in Bangalore!
+We are expanding our team and looking for skilled, passionate, and talented professionals to join us for exciting career opportunities in the cybersecurity and technology domain.
+Open Positions:
+- SOC Analyst – L2
+- SOC Analyst – L3
+- Threat Hunter
+- Detection & Automation Engineer
+- AI Engineer
+- Technical Account Manager
+📍
+Location:
+Bangalore
+If you have the right skills, experience, and passion to grow with us, we'd love to hear from you!
+📩
+Apply Now:
+https://lnkd.in/dKKhCvTc
+Know someone who might be a great fit? Feel free to share this opportunity with your network.
+Don't miss this opportunity to be part of our growing team!
+#Hiring
+#BangaloreJobs
+#CyberSecurityJobs
+#SOCAnalyst
+#ThreatHunting
+#AIEngineer
+#AutomationEngineer
+#TechnicalAccountManager
+#ITJobs
+#HiringNow
+…
+more
+----------------------------------------------------------------------
+
+## Job 68: AI Engineer | Company not specified
+Job reference: 7590368d0a3a858594ae54c53f78fff8
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We Are Hiring – AI Engineer | Dublin, Ireland
+We are looking for an experienced
+AI Engineer.
+📍
+Location:
+Dublin, Ireland (3 days onsite)
+💼
+Employment Type:
+Permanent / FTE
+Mandatory Skills:
+AI / Generative AI
+Python, AI & Python API Development
+FastAPI
+RAG & LLM Integration
+LangChain & LangGraph
+MongoDB / NoSQL
+MCP (Model Context Protocol)
+ReadyAPI
+Good to Have:
+Apache Airflow
+Blueverse
+GenAI Architecture & Platform
+Looking for professionals with hands-on experience in building, deploying, and maintaining production-ready AI applications, RAG pipelines, and agentic workflows.
+Important Requirements:
+Valid right to work in Ireland is mandatory.
+No visa sponsorship available.
+Only candidates currently residing in Ireland are requested to apply.
+📩 Interested candidates are requested to share their updated CV at
+achirala@primusglobal.com
+.
+#Hiring
+#AIEngineer
+#GenerativeAI
+#Python
+#FastAPI
+#RAG
+#LLM
+#LangChain
+#LangGraph
+#MongoDB
+#MCP
+#ApacheAirflow
+#DublinJobs
+#IrelandJobs
+#PermanentJobs
+#TechJobs
+…
+more
+----------------------------------------------------------------------
+
+## Job 69: AI Engineer | Company not specified
+Job reference: 2c68baa6383853ebc59107787fa2ccc7
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+We Are Hiring – AI Engineer | Dublin, Ireland
+📍
+Location:
+Dublin, Ireland (3 days onsite) 💼
+Employment Type:
+Permanent
+Mandatory Skills:
+AI / Generative AI
+Python, AI & Python API Development
+FastAPI
+RAG & LLM Integration
+LangChain & LangGraph
+MongoDB / NoSQL
+MCP (Model Context Protocol)
+ReadyAPI
+Good to Have:
+Apache Airflow
+Blueverse
+GenAI Architecture & Platform
+Looking for professionals with hands-on experience in building, deploying, and maintaining production-ready AI applications, RAG pipelines, and agentic workflows.
+If you are interested, please send us an up-to-date CV to
+stammisetty@primusglobal.com
+🔹Note: We do not provide visa support (sponsorship)
+#PRIMUS
+#Hiring
+#AIEngineer #JavaDeveloper
+#Dublin
+#IrelandDevelopers
+#FullStackDeveloper
+#JavaFullStack
+#TechJobs
+#ITJobs
+#SoftwareDeveloper
+#JobOpening
+----------------------------------------------------------------------
+
+## Job 70: AI/ML ENGINEER | Company not specified
+Job reference: e29917fdc89053cb9606c9a20387e711
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww%2Esoftwarealliance%2Eio%2F&urlhash=-lSr&mt=rCU_wkmPL__m1wpFncPIDVBOAK5xbssJz0RaoyJc14J3jpOj015BYUL78rG8laWtrBNj1J0A8HifKbgky0jtafvU-i1x6pte8bJngC6Efsvr7tJcewd-IVOqMlpcEpTl1GJJwXfiYGwxySmOKnjw_7pWHlS8f8BzvqB6iDL3DyW9wrg&isSdui=true
+Posted By: N/A
+
+🚀
+WE'RE HIRING: AI/ML ENGINEER
+Software Alliance
+is looking for a talented AI/ML Engineer to join our growing team and help us build intelligent, scalable, and innovative AI-powered solutions.
+If you're passionate about Artificial Intelligence, Machine Learning, Computer Vision, and Generative AI, we'd love to hear from you!
+📌 Job Details
+Position:
+AI/ML Engineer
+Experience:
+2–3 Years
+Work Mode:
+On-Site
+Location:
+Pakistan
+🧠 Required Technical Skills
+Programming & Machine Learning
+Python
+Scikit-learn, XGBoost, Random Forest
+Regression & Classification
+Deep Learning & Computer Vision
+PyTorch, TensorFlow, Keras
+OpenCV, YOLO, Object Detection
+Multi-Object Tracking & Person Re-Identification (ReID)
+Generative AI & NLP
+LLMs, RAG, Prompt Engineering
+GPT, Gemini, Llama
+Transformers, Hugging Face, NLTK, spaCy
+Vector Databases & Backend
+FAISS, ChromaDB, Pinecone
+FastAPI, REST APIs
+MLOps, Cloud & Deployment
+MLflow, DVC, Docker, CI/CD
+Model Versioning, Experiment Tracking & Monitoring
+Model Serving, TensorRT
+AWS EC2, S3, IAM, ECR, SageMaker
+Data Science & Tools
+Pandas, NumPy, Matplotlib
+Data Preprocessing & Feature Engineering
+Git, GitHub, Linux
+📩 How to Apply?
+Interested candidates can share their updated resumes at:
+HR@softwarealliance.io
+Subject: Application – AI/ML Engineer
+Join Software Alliance and build the future with us!
+#Hiring
+#AIEngineer
+#MachineLearning
+#ArtificialIntelligence
+#PythonDeveloper
+#ComputerVision
+#GenerativeAI
+#LLM
+#SoftwareAlliance
+#JobsPakistan
+----------------------------------------------------------------------
+
+## Job 71: AI/ML ENGINEER | Company not specified
+Job reference: f2d5134249a679c9b112dd5d51fda206
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🤖 NOW HIRING | AI/ML ENGINEER | CANADA 🇨🇦 & USA 🇺🇸
+Ready to kick-start your career in Artificial Intelligence and Machine Learning? 🚀
+We are exploring exciting AI/ML Engineer opportunities across Canada 🇨🇦 and the United States 🇺🇸. Fresh graduates and early-career professionals are encouraged to apply!
+💼 Position: AI/ML Engineer
+Experience: 0–3 Years (Freshers Welcome!)
+Locations: Canada 🇨🇦 & USA 🇺🇸
+Work Type: Remote | Hybrid | On-site (depending on the opportunity)
+📍 Hiring Locations:
+🇨🇦 Canada:
+Toronto, ON
+Vancouver, BC
+Calgary, AB
+Montreal, QC
+Ottawa, ON
+🇺🇸 United States:
+New York, NY
+Dallas, TX
+Houston, TX
+Chicago, IL
+San Francisco, CA
+Seattle, WA
+Boston, MA
+Austin, TX
+🛂 Work Authorization Requirements:
+🇨🇦 Canada:
+Canadian Citizens
+Permanent Residents (PR)
+Open Work Permit Holders
+Post-Graduation Work Permit (PGWP) Holders
+🇺🇸 USA:
+US Citizens
+Permanent Residents (Green Card Holders)
+Candidates with valid US work authorization
+⚠️ Important: We are currently considering candidates based in Canada and the USA who have valid work authorization. We are not processing applications from candidates based outside these locations.
+🔧 What You'll Do:
+Develop and deploy machine learning models
+Analyze real-world datasets and build intelligent solutions
+Design, train, test, and optimize ML models
+Work with Python, TensorFlow, PyTorch, and Scikit-learn
+Explore Generative AI, LLMs, and emerging AI technologies
+Collaborate with software engineering and data science teams
+🎓 What We're Looking For:
+Degree in Computer Science, IT, AI/ML, Data Science, or a related field
+2024, 2025 & 2026 graduates welcome
+Strong Python programming fundamentals
+Basic knowledge of Machine Learning and Deep Learning
+Familiarity with SQL, statistics, and data preprocessing
+Interest in Generative AI, LLMs, and modern AI frameworks
+Strong analytical and problem-solving skills
+✨ Why Join Us?
+Hands-on experience with real-world AI projects
+Mentorship from experienced professionals
+Exposure to Generative AI, LLMs, and Machine Learning
+Opportunities for professional growth and development
+Supportive and collaborative work environment
+📩 Interested in starting your AI/ML career?
+Comment "INTERESTED" below or send us a DM with your updated resume to explore available opportunities.
+#Hiring
+#NowHiring
+#AIJobs
+#AIML
+#AIEngineer
+#MachineLearning
+#MachineLearningEngineer
+#ArtificialIntelligence
+#DeepLearning
+#DataScience
+#DataScientist
+#GenerativeAI
+#GenAI
+#LLM
+#LargeLanguageModels
+#PythonDeveloper
+#PythonProgramming
+#TensorFlow
+#PyTorch
+#ScikitLearn
+#MLOps
+#NLP
+#ComputerVision
+#DataAnalytics
+#TechJobs
+#ITJobs
+#EntryLevelJobs
+#FreshersJobs
+#GraduateJobs
+#JuniorAIEngineer
+#CareerOpportunities
+#TechCareers
+#CanadaJobs
+#CanadaHiring
+#CanadaCareers
+#TorontoJobs
+#VancouverJobs
+#CalgaryJobs
+#USAJobs
+#USAHiring
+#USACareers
+#NewYorkJobs
+#TexasJobs
+#CaliforniaJobs
+#RemoteJobs
+#HybridJobs
+#NorthAmericaJobs
+----------------------------------------------------------------------
+
+## Job 72: Senior AI Engineer | Company not specified
+Job reference: f2e2d574109d3ba9e6f54adfb060455f
+Country/Location: Not specified
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdAtKCu5X&urlhash=Bi8-&mt=qpx9t1h_HKPv3THZ3Pv84d2iGIK7BlxdocBgwCVBPB4yezDmF1bsEXP3wZM_pZqRjdO-YwnxSXUReRw5wS-gnv4PWgMWmwdYcerkS_ROZUWJhUTeNyF6r-DiLdW9bQM3bydS5os3kx4uSgiRYI8j4jhKXteHbeIOk87ujspcmg6NJrYsL7V876W1PZ-kW6U&isSdui=true
+Posted By: N/A
+
+We're hiring Senior AI Advisors and Senior AI Engineers to join our team in Finland, Sweden, and Norway!
+Building on our Anthropic partnership and Google Cloud expertise, we help Nordic customers get Claude and modern AI into real, trusted daily use.
+What we’re looking for:
+Senior AI Advisor
+🔸 You lead customers’ Claude projects from the first workshop to a measured result, and set the AI direction with their business leaders.
+Senior AI Engineer
+🔸 You bring Claude Code and other AI agents into daily use for developers and business teams alike, from secure setup to hands-on workshops with their own real work.
+Why Codento?
+We offer flexibility, genuine psychological safety, and strong support for continuous learning and certifications. You’ll be surrounded by sharp, empathetic colleagues who celebrate each other’s growth.
+Read more and apply for the open positions in your country:
+https://lnkd.in/dAtKCu5X
+#Codento
+#Anthropic
+#Claude
+#GoogleCloud
+#Hiring
+#AIEngineer
+#AIAdvisor
+----------------------------------------------------------------------
+
+## Job 73: AI Engineer | Company not specified
+Job reference: bad1b3a9a28873216b07fe5bb6637cb7
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+Hiring: Agentic AI Engineer – Java Full Stack
+📍
+Location:
+Los Angeles, CA (Hybrid – 3 Days Onsite)
+⏳
+Duration:
+Long Term
+💼
+Employment Type:
+Contract / Contract-to-Hire (C2H)
+Job Description
+We are looking for a hands-on
+Agentic AI Engineer
+with strong Java Full Stack development experience to build and deliver AI-powered applications and autonomous agent-based solutions.
+The ideal candidate should have strong development skills in Python, Node.js, AWS and Agentic AI, with the ability to independently drive technical deliverables with minimal supervision.
+Key Responsibilities
+Design and develop AI agents and autonomous agent-based workflows.
+Build AI-powered applications using LLMs and agent orchestration.
+Develop backend services and APIs using Python and Node.js.
+Build and deploy scalable AI applications on AWS.
+Integrate AI agents with enterprise applications, APIs and databases.
+Leverage Java Full Stack experience for enterprise application development and integration.
+Independently own development tasks and deliver production-ready solutions.
+Required Skills
+Hands-on experience in Agentic AI development.
+Strong Python and Node.js development skills.
+AWS cloud development experience.
+Java Full Stack development background.
+Experience with REST APIs and enterprise application integration.
+Strong problem-solving skills and ability to work independently.
+Preferred Skills
+LangChain, LangGraph, CrewAI or similar frameworks.
+RAG, Vector Databases and Prompt Engineering.
+AWS Bedrock and other AWS AI services.
+Multi-Agent Systems and LLM integration.
+Work Authorization
+Candidates with valid US work authorization will be considered for C2H opportunities.
+Eligible categories include:
+US Citizens (USC)
+Green Card Holders (GC)
+H4 EAD
+TN
+L2 EAD
+GC-EAD
+E3
+Other eligible US work authorization categories, subject to employment and client requirements.
+Visa sponsorship is not available. Any applicable employer-specific authorization or transfer requirements must be satisfied.
+Interested candidates:
+Please share your updated resume along with your current location, work authorization status and contact details.
+📩 Apply or connect to discuss this opportunity.
+#Hiring
+#AgenticAI
+#AIEngineer
+#GenerativeAI
+#Python
+#NodeJS
+#AWS
+#JavaFullStack
+#LLM
+#LosAngelesJobs
+#USJobs
+…
+more
+----------------------------------------------------------------------
+
+## Job 74: AI Engineer | Jopana Healthcare Technology Pvt Ltd
+Job reference: e0ee1ae486592882fa79ab551473b96f
+Country/Location: Not specified
+Apply URL: Not provided
+Posted By: N/A
+
+🚀
+WE ARE HIRING | DevOps & AI Engineer
+📍
+Location:
+Bangalore
+🏢
+Company:
+Jopana Healthcare Technology Pvt Ltd.
+Jopana is looking for an experienced
+Senior DevOps & AI Engineer
+who can take ownership of our cloud infrastructure, AI-powered services, system reliability and engineering architecture.
+We are looking for a hands-on technical professional who can build scalable systems, strengthen infrastructure security, optimise cloud costs and guide our in-house engineering team.
+Key Responsibilities:
+🔹
+AWS Infrastructure & DevOps
+Design and manage AWS infrastructure using Terraform or AWS CDK.
+Build CI/CD pipelines and manage development, staging and production environments.
+Implement secure deployments, backups and disaster recovery.
+🔹
+Observability & System Reliability
+Implement centralised logging, monitoring and distributed tracing.
+Set up performance dashboards, alerts and incident management.
+Improve application reliability and system availability.
+🔹
+AI Service Development
+Build and deploy AI-powered microservices, LLM features, smart search and recommendation systems.
+Work with Amazon Bedrock and third-party LLM APIs.
+Ensure AI solutions meet data privacy, security and quality standards.
+🔹
+Engineering Architecture & Advisory
+Guide backend architecture, APIs, PostgreSQL and database optimisation.
+Conduct architecture and code reviews.
+Mentor developers and establish engineering best practices.
+🔹
+Performance Benchmarking & Cost Optimisation
+Conduct API benchmarking, load testing and stress testing.
+Identify performance bottlenecks and scalability issues.
+Optimise AWS infrastructure costs and implement cost-monitoring practices.
+Required Technical Expertise:
+Strong hands-on experience with AWS Cloud and DevOps.
+Expertise in Terraform / AWS CDK and CI/CD.
+Experience with Docker, Kubernetes and microservices.
+Strong knowledge of Python / Node.js and AI/LLM integrations.
+Experience with PostgreSQL, Supabase and database optimisation.
+Knowledge of monitoring tools, distributed tracing and load testing.
+Strong problem-solving, architecture and team mentoring skills.
+Who Should Apply?
+Professionals who enjoy working hands-on while taking ownership of technical architecture, infrastructure strategy and engineering excellence.
+📩
+Interested candidates:
+Share your updated resume at 6383211952 or DM us on LinkedIn.
+Be part of building scalable and intelligent healthcare technology solutions with Jopana!
+#Hiring
+#SeniorDevOpsEngineer
+#AIEngineer
+#AWS
+#CloudInfrastructure
+#DevOpsJobs
+#ArtificialIntelligence
+#LLM
+#Terraform
+#Kubernetes
+#Microservices
+#Python
+#NodeJS
+#PostgreSQL
+#BangaloreJobs
+#TechHiring
+#HealthcareTechnology
+#Jopana
+…
+more
+----------------------------------------------------------------------

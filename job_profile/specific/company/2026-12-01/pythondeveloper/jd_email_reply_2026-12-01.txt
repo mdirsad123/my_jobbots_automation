@@ -1,0 +1,19 @@
+To: twinkle.sahu@gammaedge.io
+Subject: Application for Python Developer – GammaEdge Technologies
+
+Dear Hiring Team,
+
+I am applying for the Python Developer position at GammaEdge Technologies. I have 3+ years of experience developing Python backend services, REST APIs, SQL-based business applications, and cloud automation workflows.
+
+- Built Python REST APIs and business modules using Flask, FastAPI, and MySQL, including authentication and workflow integrations.
+- Developed Python-based AWS workflows and data-processing automation using Lambda, Glue, S3, Step Functions, and REST API integrations.
+- Worked with Git/GitHub, Docker, Pytest, and applied LLM API integration, prompt automation, and RAG concepts.
+
+My strongest experience is in Python backend development, API integration, debugging, and cloud-based automation. My AI/GenAI exposure is application-oriented, including LLM API workflows and data preparation, rather than dedicated ML model research.
+
+Please find my updated CV attached. I would welcome the opportunity to discuss how my experience aligns with your requirements.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

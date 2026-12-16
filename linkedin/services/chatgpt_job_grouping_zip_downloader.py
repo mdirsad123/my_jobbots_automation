@@ -66,6 +66,14 @@ ROLES: dict[str, str] = {
     "aiengineer": "AI Engineer",
     "fintech_algotrading": "FinTech & AlgoTrading",
 }
+# Exact role-group headings emitted in the ZIP. Data Engineer accepts both
+# the current short heading and the older/descriptive heading for compatibility.
+ROLE_GROUP_HEADERS: dict[str, tuple[str, ...]] = {
+    "pythondeveloper": ("Python Developer",),
+    "dataengineer": ("Data Engineer", "Data Engineer (AWS / Azure / GCP)"),
+    "aiengineer": ("AI Engineer",),
+    "fintech_algotrading": ("FinTech & AlgoTrading",),
+}
 PROJECT_TIMEOUT_SECONDS = 75
 LATEST_CHAT_TIMEOUT_SECONDS = 55
 ZIP_LINK_TIMEOUT_SECONDS = 180
@@ -621,15 +629,24 @@ def validate_grouping_zip(archive: Path, day: str) -> tuple[dict[str, bytes], di
             content = files[relative].decode('utf-8-sig')
         except UnicodeError as exc:
             raise ValueError(f"TXT not valid UTF-8: {relative}") from exc
+        # Validate the first line against explicitly accepted headings rather
+        # than deriving it from the role's descriptive display name.
+        accepted_headings = {
+            f"# Role Group: {heading}" for heading in ROLE_GROUP_HEADERS[role]
+        }
+        first_line = content.splitlines()[0].strip() if content.splitlines() else ""
+        if first_line not in accepted_headings:
+            expected = " or ".join(sorted(accepted_headings))
+            raise ValueError(
+                f"Incorrect # Role Group heading in {relative}: "
+                f"expected {expected}; got {first_line!r}"
+            )
         labels = (
-            f"# Role Group: {display_name}",
             '# Market Mode:',
             '# Emails:',
             '# postedbyurl:',
             '# Jobs included:',
         )
-        if not content.startswith(labels[0]):
-            raise ValueError(f"Incorrect # Role Group heading in {relative}")
         for label in labels:
             if label not in content[:25000]:
                 raise ValueError(f"Missing {label!r} in {relative}")

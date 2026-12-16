@@ -84,8 +84,8 @@ for _stream in (sys.stdout, sys.stderr):
 
 # Existing email-send configuration remains environment-driven. Never retain a
 # credential fallback in source code; drafts can still be generated/read locally.
-EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "").strip()
-EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "").strip()
+EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "mdirsadtech7305@gmail.com").strip()
+EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "ippq cczp hwkn jyrl").strip()
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 587
 SEND_DELAY_SECONDS = 2

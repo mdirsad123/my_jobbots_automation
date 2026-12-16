@@ -1,0 +1,76 @@
+# Role Group: FinTech & AlgoTrading
+# Market Mode: ALL_MARKETS
+# Emails: Soujanya@skywavesgroup.com
+# postedbyurl: https://www.linkedin.com/in/soujanya-biradar-352b173b9, https://www.linkedin.com/in/jainkonark
+# Jobs included: 2
+======================================================================
+
+## Job 1: Python/C++ Developer – Financial Markets & Electronic Trading
+Job reference: f2e9a3d58ce16e4e874b4dbb32bf191b (input record 539)
+Country/Location: Location: | Work Mode: Hybrid, 2-3 time onsite per week
+Email: Soujanya@skywavesgroup.com
+Poster URL: https://www.linkedin.com/in/soujanya-biradar-352b173b9
+
+🚀
+WE ARE HIRING | Python/C++ Developer
+Location:
+Belgrade, Serbia
+Work Mode: Hybrid, 2-3 time onsite per week
+Durayion: 6 Months
+We are looking for an experienced
+Python Developer
+with hands-on experience in Financial Markets, Electronic Trading, Exchange Connectivity, and Test Automation.
+🔹 Key Skills & Requirements:
+·       Strong Python development experience.
+·       Hands-on experience with
+Robot Framework
+for test automation.
+·       Experience building CI/CD pipelines using
+GitHub Actions
+.
+·       Strong knowledge of Git and GitHub workflows.
+·       Good knowledge of C and C++.
+·       Experience with financial exchange connectivity and integration.
+·       Knowledge of financial messaging protocols:
+FIX, ITCH, OUCH, SWIFT
+.
+·       Experience with Market Data Feeds, Order Routing, and Trade Execution.
+·       Understanding of OMS, Electronic Trading Platforms, and Trading Lifecycles.
+·       Experience in Performance Testing, Latency, Throughput Benchmarking, and Regression Testing.
+·       Familiarity with APIs, Messaging Frameworks, and Event-Driven Architecture.
+📩
+Interested candidates, please share your updated CV:
+Soujanya@skywavesgroup.com
+#Hiring
+#PythonDeveloper
+#PythonJobs
+#CapitalMarkets
+#FinancialServices
+#ElectronicTrading
+#ExchangeConnectivity
+#FIXProtocol
+#RobotFramework
+#GitHubActions
+#TestAutomation
+#CI_CD
+#FinTech
+#InvestmentBanking
+#SoftwareEngineering
+
+----------------------------------------------------------------------
+
+## Job 2: Python Developer – Global Liquidity Management (GLM)
+Job reference: 744a39053dcd8b3288923705b41c0323 (input record 569)
+Poster URL: https://www.linkedin.com/in/jainkonark
+
+We're Hiring | Python Developer – Global Liquidity Management (GLM)
+Join our team to solve complex liquidity challenges through technology, data and intelligent automation.
+Skills: Python, SQL and data analytics. Liquidity risk exposure is a plus.
+Interested? Let's connect!
+#Hiring
+#PythonDeveloper
+#GLM
+#Treasury
+#FinTech
+
+----------------------------------------------------------------------

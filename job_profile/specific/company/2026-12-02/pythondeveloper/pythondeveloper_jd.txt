@@ -1,0 +1,700 @@
+# Role Group: Python Developer
+# Market Mode: ALL_MARKETS
+# Emails: ajmath@arkinfotechspectrum.com, shalini@prophecytechs.com, devakar@prophecytechs.com, ritesh.kumar@synkriom.com, pratibha.khatik@skedgroup.in, jatinsarmall3@gmail.com, rahuls@praruh.in, sreenath@fusiongts.com, hensi.kotecha@bnbrun.com, kaavya@prophecytechs.com, Karuna@prophecytechs.com, deb@infinitysolutions.ca, ishita.sharma@programming.com
+# postedbyurl: https://www.linkedin.com/in/sarnav-dutta, https://www.linkedin.com/in/shalini-ramesh-076608376, https://www.linkedin.com/in/devakar-balachandran-a44869111, https://www.linkedin.com/company/skedgroup-innovations, https://www.linkedin.com/in/jatin-sarmal-8a840a452, https://www.linkedin.com/in/rahul-singh-437a4b234, https://www.linkedin.com/in/sreenath-reddy-612a6b305, https://www.linkedin.com/in/hensikotecha, https://www.linkedin.com/in/kaavya-shreei-b4608a322, https://www.linkedin.com/in/preeti-rani-6534b622b
+# Jobs included: 14
+======================================================================
+
+## Job 1: Python Software Engineer | Deloitte
+Job reference: 7acb0e8de9f609596b97bcd5f7f433c8 (input record 214)
+Poster URL: https://www.linkedin.com/in/sarnav-dutta
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+Deloitte HIRING | MULTIPLE TECHNOLOGY & ENGINEERING ROLES
+We are looking for talented professionals to join our growing technology teams!
+📌 Experience: 4–11 years
+📌 Levels: L35 & L45
+📌 Work locations: Bengaluru | Hyderabad | Pune | Chennai (role-dependent)
+🔍 Open Positions:
+1. Python Software Engineer
+Python, FastAPI/Django, AWS/GCP/Azure
+2. MuleSoft Integration Engineer
+MuleSoft, DataWeave, RAML, Anypoint Studio, REST/SOAP/HTTP
+3. Automation Engineer – Selenium + Tosca
+Selenium, Tosca, Tosca DEX, Tricentis Tosca
+4. Automation Engineer – Selenium + UiPath
+Selenium and UiPath Testing
+5. Scrum Master / Delivery Management
+Scrum Master, Delivery Management, AI tools
+6. Boomi Integration Engineer
+Dell Boomi
+7. Gen AI Software Engineer
+Gen AI, Angular/React, Java/.NET
+8. Agentic AI Software Engineer
+Agentic AI, Machine Learning, Gen AI/ML solutions and autonomous systems
+9. Full Stack Java Developer – React
+Java Development + React
+10. Full Stack Java Developer – Angular
+Java Development + Angular
+💡 Opportunities are available across different experience levels, with specific requirements varying by position.
+Interested candidates: Feel free to connect with me or send me a direct message with your updated resume and preferred role.
+If you have applied in last 12 months, then you won’t be eligible for referal.
+Please share this post with anyone who might be interested!
+#Hiring
+#TechJobs
+#PythonJobs
+#MuleSoft
+#AutomationTesting
+#Selenium
+#UiPath
+#Tosca
+#GenAI
+#AgenticAI
+#JavaDeveloper
+#FullStackDeveloper
+#Boomi
+#ScrumMaster
+#BengaluruJobs
+#HyderabadJobs
+#PuneJobs
+#ChennaiJobs
+
+----------------------------------------------------------------------
+
+## Job 2: Senior Python Developer
+Job reference: 6654647351ea4f2e8e87e1ebc079d362 (input record 521)
+Country/Location: 📍 Location: Remote (Preferably Dallas, TX)
+Source URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533634521758396417
+Email: ajmath@arkinfotechspectrum.com
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚀 WE ARE HIRING – Senior Python Developer with C# Experience
+📍 Location: Remote (Preferably Dallas, TX)
+We are looking for a Senior Python Developer with strong experience in Python, PHP, C#, .NET, and Microsoft Azure.
+🔹 Mandatory Skills:
+Strong hands-on experience in Python, PHP, and C#.
+.NET 7/8/10 and REST API development.
+Azure Functions (HTTP, Timer, Service Bus, Event Grid).
+Azure App Services and Azure platform services.
+High-throughput, low-latency API development.
+OAuth2, JWT, Azure AD / Microsoft Entra ID.
+API resiliency patterns (Retries, Timeouts, Circuit Breakers).
+Azure Cosmos DB.
+Application Insights, Azure Monitor, Logging and Distributed Tracing.
+CI/CD pipelines and deployment automation.
+🔹 Good to Have:
+Azure Container Apps.
+Containerized workloads.
+📩 Interested candidates, please share your updated resume.
+📧
+ajmath@arkinfotechspectrum.com
+#Hiring
+#PythonDeveloper
+#CSharp
+#DotNet
+#PHP
+#Azure
+#AzureFunctions
+#RESTAPI
+#RemoteJobs
+#SoftwareJobs
+#BackendDeveloper
+#ITJobs
+
+----------------------------------------------------------------------
+
+## Job 3: PYTHON DEVELOPER | Prophecy Technologies
+Job reference: 43cf2f8167f7d25312475ecbeeea51e5 (input record 529)
+Country/Location: 📍 Location:
+Email: shalini@prophecytechs.com
+Poster URL: https://www.linkedin.com/in/shalini-ramesh-076608376
+
+🚀
+WE ARE HIRING – PYTHON DEVELOPER
+🐍
+"We are looking for a passionate and skilled Python Developer with strong programming knowledge and a passion for building innovative software solutions!" 🚀
+📌 Job Title:
+Python Developer
+📍 Location:
+Alpharetta, GA (locals Only)
+🔹 Required Skills:
+Strong knowledge of Python programming.
+Understanding of OOP concepts.
+Knowledge of Django / Flask / FastAPI.
+Experience with MySQL / PostgreSQL.
+Understanding of REST API development.
+Basic knowledge of HTML, CSS, and JavaScript.
+Familiarity with Git and GitHub.
+Good problem-solving and analytical skills.
+🔹 Roles & Responsibilities:
+Develop and maintain Python-based applications.
+Build and integrate REST APIs.
+Write clean, reusable, and efficient code.
+Work with databases and backend technologies.
+Debug and troubleshoot applications.
+Collaborate with the development team.
+📩
+Interested candidates can share their resumes at:
+shalini@prophecytechs.com
+📢 Know someone who is looking for a Python Developer opportunity? Tag them or share this post!
+#Hiring
+#PythonDeveloper
+#PythonJobs
+#PythonProgramming
+#DjangoDeveloper
+#Flask
+#FastAPI
+#SoftwareDeveloper
+#ITJobs
+#FreshersHiring
+#ExperiencedHiring
+#BackendDeveloper
+#WebDevelopment
+#TechJobs
+#JobOpportunity
+#CareerOpportunities
+#LinkedInJobs
+#Recruitment
+
+----------------------------------------------------------------------
+
+## Job 4: PYTHON DEVELOPER | Prophecy Technologies
+Job reference: 109e2e9fccb39fec395814bfa8606487 (input record 531)
+Country/Location: Prophecy Technologies is looking for an experienced Python Developer for an onsite opportunity in Alpharetta, GA. | 📍 Location: Alpharetta, GA / Only locals
+Source URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533526338645929984 | https://www.linkedin.com/groups/99563/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533526237647101952
+Email: devakar@prophecytechs.com
+Poster URL: https://www.linkedin.com/in/devakar-balachandran-a44869111
+Merged duplicate source records: 537:8f17e0c7edcf40ff69529c1c7b39f3a8, 538:a05266d4bb127d7d733769a97a8ddbb1, 544:0b9aefe3e207f1b89abf4b80d604332d
+
+🚨 URGENT HIRING – PYTHON DEVELOPER 🚨
+Prophecy Technologies is looking for an experienced Python Developer for an onsite opportunity in Alpharetta, GA.
+📌 Position: Python Developer
+📍 Location: Alpharetta, GA / Only locals
+🏢 Work Mode: Onsite
+💼 Experience: 6+ Years Preferred
+Required Skills:
+Strong Python programming experience
+Django / Flask / FastAPI
+REST API Development
+SQL / PostgreSQL / MySQL
+Microservices
+Git & Version Control
+🔥 INTERVIEW SCHEDULE:
+📅 Today – December 1: Video Interview (2 PM – 5 PM EST)
+📅 Tomorrow – December 2: Face-to-Face Interview in Alpharetta, GA.
+⚠️ IMPORTANT:
+Profiles required immediately.
+Candidates must be available for today's video interview.
+Face-to-face interview in Alpharetta, GA is MANDATORY.
+Local candidates who can attend the onsite interview are preferred.
+📩 Interested candidates and vendors, please share profiles immediately!
+📧
+devakar@prophecytechs.com
+#Hiring
+#PythonDeveloper
+#PythonJobs
+#AlpharettaGA
+#GeorgiaJobs
+#USITRecruitment
+#ImmediateHiring
+#OnsiteJobs
+#ProphecyTechnologies
+
+----------------------------------------------------------------------
+
+## Job 5: Python Developer
+Job reference: 9384a217063011abcffecb5ca5861eb7 (input record 532)
+Country/Location: We are actively looking for an experienced Python Developer for an onsite contract opportunity in Princeton, NJ. | Location: Princeton, NJ (Onsite)
+Source URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533644063816790016
+Email: ritesh.kumar@synkriom.com
+
+🚀 Hiring: Python Developer – W2 Only
+We are actively looking for an experienced Python Developer for an onsite contract opportunity in Princeton, NJ.
+📌 Job Details:
+Position: Python Developer
+Location: Princeton, NJ (Onsite)
+Employment Type: W2 Only
+Duration: 6 Months
+Experience: 4+Years
+Preference: Local NJ candidates only
+Required Skills:
+Strong hands-on experience with Python.
+Unix Shell scripting (grep, sed, awk).
+Windows Batch scripting.
+Visual Basic.
+XML.
+ETL tools such as Pervasive Data Integrator (Actian DataConnect).
+Additional Requirements:
+Strong troubleshooting and problem-solving skills.
+Experience with data integration and ETL processes.
+Ability to work onsite in Princeton, NJ.
+📩 Interested W2 candidates: Please share your updated resume and contact details.
+ritesh.kumar@synkriom.com
+#Hiring
+#W2Only
+#PythonDeveloper
+#PythonJobs
+#NewJerseyJobs
+#PrincetonNJ
+#OnsiteJobs
+#W2Jobs
+#UnixShell
+#ETL
+#ActianDataConnect
+#ITJobs
+
+----------------------------------------------------------------------
+
+## Job 6: PYTHON DEVELOPER | Skedgroup Innovations Pvt Ltd
+Job reference: 0acdc6e4a6702024838d4d5aba6ccb96 (input record 536)
+Country/Location: 📍 Location: | Indore (Work From Office)
+Posted By: Skedgroup Innovations Pvt ltd
+Email: pratibha.khatik@skedgroup.in
+Poster URL: https://www.linkedin.com/company/skedgroup-innovations
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚀
+WE'RE HIRING | PYTHON DEVELOPER
+Skedgroup Innovations Pvt ltd
+is looking for a skilled and passionate Python Developer to join our growing team!
+📌 Position:
+Python Developer
+💼 Experience:
+3–4 Years
+📍 Location:
+Indore (Work From Office)
+⚡ Joining:
+Immediate Joiners Only
+🤝 Interview Mode:
+Walk-in Interviews Only
+🛠️ Required Skills:
+Strong proficiency in
+#Python
+.
+Hands-on experience with
+#Django
+, Flask or FastAPI.
+Good understanding of REST API development and integration.
+Experience with databases such as
+#MySQL
+, PostgreSQL or MongoDB.
+Knowledge of
+#Celery
+,
+#Redis
+and asynchronous task processing.
+Familiarity with
+#AWS
+services (Lambda, S3, SQS, SNS, EC2) will be an advantage.
+Experience with Docker and
+#Git
+.
+Strong problem-solving and debugging skills.
+📩 Interested candidates can share their updated resumes at:
+pratibha.khatik@skedgroup.in
+If you know someone who fits this role, tag them or share this post.
+#Hiring
+#PythonDeveloper
+#PythonJobs
+#Django
+#Flask
+#FastAPI
+#ImmediateJoiners
+#WalkInInterviews
+#IndoreJobs
+#ITJobs
+#SKEDGroup
+
+----------------------------------------------------------------------
+
+## Job 7: Python Software Engineer
+Job reference: b9267d8073fe1519bfa639897617612c (input record 542)
+Country/Location: CANDIDATES BASED IN USA ONLY | 📍 Location: USA (Remote / Hybrid, project-dependent)
+Email: jatinsarmall3@gmail.com
+Poster URL: https://www.linkedin.com/in/jatin-sarmal-8a840a452
+
+🚨 IMMEDIATE HIRING | Python Software Engineer | USA
+CANDIDATES BASED IN USA ONLY
+📍 Location: USA (Remote / Hybrid, project-dependent)
+📅 Duration: Contract / Long-Term Project
+💼 Employment Type: W2 | C2C | Contract
+⚡ Start Date: ASAP
+Passionate about clean, efficient backend code? We are seeking a Python Developer to build scalable APIs and data-driven applications.
+✅ Required Skills
+✔️ Strong Python programming
+✔️ Django / Flask / FastAPI
+✔️ RESTful API design
+✔️ SQL & NoSQL databases
+✔️ Unit testing (PyTest)
+✔️ Agile / Scrum
+⭐ Preferred Skills
+✔️ AWS / GCP cloud services
+✔️ Docker & Kubernetes
+✔️ Celery / Redis
+✔️ Linux environment
+✔️ Git / CI/CD
+📩 Apply by sending your resume to:
+jatinsarmall3@gmail.com
+Include: Visa status + Updated Resume
+#Connections
+#Hiring
+#PythonDeveloper
+#Django
+#FastAPI
+#SoftwareEngineer
+#USAJobs
+#ITJobs
+#HiringNow
+
+----------------------------------------------------------------------
+
+## Job 8: Python Developer | Praruh Technologies
+Job reference: 6bcc1f47e53269f8c956a1f3dc289312 (input record 545)
+Email: rahuls@praruh.in
+Poster URL: https://www.linkedin.com/in/rahul-singh-437a4b234
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+We're Hiring: Python Developer (4+ Years of Experience)
+Praruh Technologies is looking for an experienced Python Developer to join our team.
+We're looking for someone with strong Python development skills, good problem-solving abilities, and experience building scalable applications. Knowledge of networking and SNMP will be an added advantage.
+What we're looking for:
+4+ years of experience in Python development.
+Good knowledge of Django, Flask, or FastAPI.
+Experience working with REST APIs and databases.
+Understanding of backend development and system integration.
+Knowledge of SNMP (Simple Network Management Protocol).
+Experience with network monitoring or network management systems (NMS) is a plus.
+Ability to write clean, scalable, and maintainable code.
+Good to Have:
+Knowledge of Artificial Intelligence (AI) and Machine Learning (ML).
+Experience with Generative AI and LLMs.
+Familiarity with OpenAI APIs or AI-powered applications.
+Understanding of networking concepts, device monitoring, and SNMP polling.
+If you're interested or know someone who could be a good fit, feel free to share your resume at:
+Email:
+rahuls@praruh.in
+Contact Person:
+Rahul Singh
+Company:
+Praruh Technologies
+Looking forward to connecting with talented developers!
+#Hiring
+#PythonDeveloper
+#SNMP
+#Networking
+#NMS
+#AI
+#MachineLearning
+#GenerativeAI
+#TechHiring
+
+----------------------------------------------------------------------
+
+## Job 9: Junior Python Automation Engineer
+Job reference: c6d62aec5a9daebcdb2a3ee7a712eff0 (input record 546)
+Country/Location: Location: | Remote – USA
+Email: sreenath@fusiongts.com
+Poster URL: https://www.linkedin.com/in/sreenath-reddy-612a6b305
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚀
+Hiring: Junior Python Automation Engineer
+📍
+Location:
+Remote – USA
+💼
+Experience:
+4–6 Years ONLY
+🛂
+Visa:
+Any Genuine Visa (Passport Number Required)
+⚠️
+Important: Please do NOT submit candidates with more than 6 years of experience. The budget does not support higher-experience profiles. Strictly looking for 4–6 years only.
+Must-Have Skills:
+Strong hands-on Python programming and test automation.
+Experience developing automated test scripts and frameworks.
+CPU/GPU workload creation, execution and validation.
+Post-silicon or system-level validation experience.
+PostgreSQL / SQL for test data validation.
+Debugging, log analysis and root-cause investigation.
+Experience with driver debugging and failure analysis.
+Good to Have:
+CPU/GPU/APU validation experience.
+AMD, Intel, NVIDIA or Qualcomm platforms.
+Linux/Windows system testing.
+PyTest, Git, Jenkins and CI/CD.
+Firmware, driver and performance testing.
+📩
+Please share:
+Updated Resume, Visa Status, Current Location, Availability and Expected Rate.
+📧
+Email:
+sreenath@fusiongts.com
+#Hiring
+#PythonAutomation
+#PythonDeveloper
+#TestAutomation
+#PostSiliconValidation
+#CPU
+#GPU
+#SemiconductorJobs
+#RemoteJobs
+#ContractJobs
+
+----------------------------------------------------------------------
+
+## Job 10: Python Developer | BNBRun
+Job reference: 9edf9b69d57173dcb01016104e43bdb7 (input record 547)
+Country/Location: 📍 Location: Ahmedabad, work from office (only local candidates preferred)
+Posted By: Hensi K.
+Email: hensi.kotecha@bnbrun.com
+Poster URL: https://www.linkedin.com/in/hensikotecha
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+We're hiring a Python Developer (Django) - 2+ years.
+📍 Location: Ahmedabad, work from office (only local candidates preferred)
+⏱️ Notice period: Immediate to 15 days
+💼 Type: Full-time
+What you'll actually build
+• ERP/CRM modules in Python and Django, from logic to release
+• REST APIs with DRF that power our Angular frontend
+• Approval workflows, validations and data processing for compliance-heavy businesses
+• Fast MySQL/PostgreSQL queries and a well-tuned ORM
+• Background jobs with Celery and Redis
+• Fixes for production issues, plus help with deployments on Linux/AWS
+You'll fit in if you have
+• 2–3 years of Python, with strong hands-on Django (mandatory)
+• Solid DRF, REST API design, authentication and error handling
+• Good OOP fundamentals and SQL/ORM optimization skills
+• Git, plus basic HTML/CSS/JS
+• The confidence to work in an existing codebase and ship on your own
+Extra points for: Celery/Redis, Angular, AWS, Docker/CI-CD, or ERP/SaaS experience. Familiarity with audit logs or role-based permissions also helps.
+Why BNBRun?
+You'll be in a lean team where you own whole features, not tickets. You'll learn how regulated industries actually run, and your work goes live fast.
+If you like turning complex business rules into clean backend code, let's talk.
+📩 Share your resume on
+hensi.kotecha@bnbrun.com
+#Hiring
+#PythonDeveloper
+#Django
+#DRF
+#BackendDeveloper
+#AhmedabadJobs
+#ImmediateJoiner
+#ERP
+#TechJobs
+#itjobs
+#Gujaratjobs
+#developerjobs
+#immediatejoinee
+#CRM
+#celery
+#redis
+#python
+
+----------------------------------------------------------------------
+
+## Job 11: Python Developer | Prophecy Technologies
+Job reference: 2b65c370720805fa7886b503ac7deeaa (input record 560)
+Country/Location: 📍 Location: Alpharetta, GA
+Source URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533535938656788480 | https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533509305648590849
+Email: kaavya@prophecytechs.com, Karuna@prophecytechs.com
+Poster URL: https://www.linkedin.com/in/kaavya-shreei-b4608a322
+Merged duplicate source records: 535:7b652e12f034f5a0461c89aa92d498ee, 564:24556e09395408120305f684aa7ee40b
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚀 Hiring: Python Developer | Alpharetta, GA (F2F)
+📍 Location: Alpharetta, GA
+🤝 Interview Mode: Face-to-Face (F2F)
+💼 Job Title: Python Developer
+Max Rate: 58$ Max on C2C
+We're looking for a skilled Python Developer with strong programming expertise and experience building scalable applications.
+✅ Required Skills:
+Strong hands-on experience in Python programming
+Experience with Python frameworks such as Django, Flask, or FastAPI
+Strong knowledge of REST API development and integration
+Experience working with PostgreSQL, MySQL, or SQL Server
+Good understanding of Data Structures, Algorithms, and Object-Oriented Programming (OOP)
+Experience with Git and version control systems
+Strong debugging, unit testing, and troubleshooting skills
+Understanding of application deployment and CI/CD processes
+📌 Preferred Qualifications:
+Ability to work in a fast-paced development environment
+Strong analytical and problem-solving skills
+Excellent communication and collaboration abilities
+📩 Interested candidates, please share your updated resume.
+Contact:
+📧
+Karuna@prophecytechs.com
+#PythonDeveloper
+#PythonJobs
+#Django
+#Flask
+#FastAPI
+#RESTAPI
+#SQL
+#PostgreSQL
+#MySQL
+#Git
+#CICD
+#Hiring
+#TechJobs
+#AlpharettaGA
+#F2FInterview
+#ProphecyTechs
+#OpenToWork
+
+----------------------------------------------------------------------
+
+## Job 12: Senior Python Automation Engineer
+Job reference: c4658b7b90c11d67c532b1a345882f69 (input record 561)
+Country/Location: We are looking for an experienced Senior Python Automation Engineer to join our team for an exciting full-time, remote opportunity! | 📍 Location: Remote (Work From Home)
+Source URL: https://www.linkedin.com/groups/14274442/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533583676245438464
+Email: deb@infinitysolutions.ca
+
+🚀 WE ARE HIRING | Senior Python Automation Engineer
+We are looking for an experienced Senior Python Automation Engineer to join our team for an exciting full-time, remote opportunity!
+📌 Position: Senior Python Automation Engineer
+📍 Location: Remote (Work From Home)
+💼 Employment Type: Full-Time Only
+🛂 Visa: All visa types accepted except H1B and OPT.
+🔹 Mandatory Skills:
+Strong hands-on Python programming and test automation.
+Automated test case development and execution.
+CPU/GPU workload creation and execution.
+Post-silicon validation and system-level testing.
+PostgreSQL / SQL for test data validation.
+Debugging, log analysis, and root-cause investigation.
+Experience with embedded software testing or hardware validation.
+🔹 Good to Have:
+CPU/GPU/APU validation experience.
+Exposure to AMD, Intel, NVIDIA, or Qualcomm platforms.
+Linux/Windows system-level debugging.
+Device driver and firmware validation.
+PyTest, Git, Jenkins, and CI/CD.
+Performance, stress, and regression testing.
+🎯 What We Are Looking For:
+Candidates with strong Python automation expertise and hands-on experience in CPU/GPU post-silicon validation, workload development, and driver debugging.
+📩 Interested candidates: Please share your updated resume
+deb@infinitysolutions.ca
+#Hiring
+#PythonDeveloper
+#PythonAutomation
+#AutomationEngineer
+#SeniorPythonEngineer
+#PostSiliconValidation
+#CPUTesting
+#GPUTesting
+#Semiconductor
+#EmbeddedTesting
+#PyTest
+#PostgreSQL
+#Linux
+#FirmwareValidation
+#RemoteJobs
+#FullTimeJobs
+#TechJobs
+#urgent
+
+----------------------------------------------------------------------
+
+## Job 13: Python Automation Engineer
+Job reference: 2b960db985d43c4a54ccedc7a045ace1 (input record 565)
+Country/Location: Location:
+Posted By: Preeti rani
+Email: ishita.sharma@programming.com
+Poster URL: https://www.linkedin.com/in/preeti-rani-6534b622b
+
+🚀
+We're Hiring: Python Automation Engineer
+📍
+Location:
+Bangalore
+💼
+Experience:
+2–4.9 Years
+⏳
+Notice Period:
+Immediate Joiners Preferred
+🔹 Job Summary
+We are looking for a skilled
+Python Automation Engineer
+with strong hands-on experience in Python programming and automation testing. The ideal candidate should have experience in developing automation frameworks, UI/API automation and working with tools like Selenium, Pytest or Playwright.
+Exposure to AI-powered testing tools and GenAI/LLM testing will be an added advantage.
+🔹 Key Responsibilities
+: Develop and maintain automated test scripts using Python.
+: Design, develop and enhance automation testing frameworks.
+: Perform functional, regression, UI and API automation testing.
+: Work with Selenium, Pytest or Playwright.
+: Leverage AI-powered tools to improve test automation efficiency and coverage.
+: Explore GenAI/LLM testing approaches and prompt validation.
+: Identify, report and track defects.
+: Collaborate with development and QA teams.
+: Integrate automation scripts into CI/CD pipelines.
+🔹 Required Skills
+✅ Strong Python programming skills.
+✅ Hands-on experience with Selenium, Pytest or Playwright.
+✅ Automation framework development.
+✅ UI and API automation testing.
+✅ Functional and regression testing.
+✅ Exposure to AI-powered testing tools.
+✅ Understanding of Agile/Scrum methodologies.
+✅ Knowledge of Git, Jenkins and CI/CD pipelines.
+🔹 Good to Have
+⭐ GenAI / LLM Testing
+⭐ Prompt Validation
+⭐ AI-assisted Test Automation
+⭐ Postman / API Testing Tools
+📩 Interested candidates shared your resume at
+ishita.sharma@programming.com
+#Hiring
+#PythonAutomation
+#PythonDeveloper
+#AutomationTesting
+#Pytest
+#Selenium
+#Playwright
+#AITesting
+#GenAITesting
+#QAJobs
+#BangaloreJobs
+Preeti rani
+Riddhi Kuchhal
+Preeti Asija
+Om Pathak
+Pooja Arora
+Rajesh Sanuria
+Ridhima Chitkara
+Kanika Sharma
+Anjali Trinach
+
+----------------------------------------------------------------------
+
+## Job 14: PYTHON DEVELOPER | Elevate Digital
+Job reference: 7fa51671689a4d4f99ac7b200d33aa00 (input record 568)
+Country/Location: WE'RE HIRING: PYTHON DEVELOPER (REMOTE) | 🌍 Location: Remote – Worldwide
+Apply URL: https://lnkd.in/depwQmfW
+Source URL: https://www.linkedin.com/groups/14047525/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533525022250979328
+
+WE'RE HIRING: PYTHON DEVELOPER (REMOTE)
+Elevate Digital is looking for a skilled and motivated Python Developer to join its growing team!
+✨ Job Details:
+🏢 Company: Elevate Digital
+💼 Position: Python Developer
+🌍 Location: Remote – Worldwide
+💰 Salary: $30 – $35/Hour
+⏰ Work Type: Remote
+🚀 Requirements:
+requirements are in website.
+🔗 Apply Now:
+https://lnkd.in/depwQmfW
+#pythondeveloper
+#pythonjobs
+#softwaredeveloper
+#programmingjobs
+#remotejobs
+#techjobs
+#workfromhome
+#hiring
+
+----------------------------------------------------------------------

@@ -1,0 +1,8 @@
+[
+  {
+    "role": "aiengineer",
+    "project_url": "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project",
+    "draft_text": "DATE=2026-12-01; ROLE=pythondeveloper. Use the attached current JD pythondeveloper_jd.txt and the truthful canonical candidate context from specific/master_prompt.txt and md_irsad.md. For this request, the EXACT five file names inside 2026-12-01/pythondeveloper/ are: md_irsad_cv_pythondeveloper.md, md_irsad_cv_pythondeveloper.pdf, md_irsad_cv_pythondeveloper.docx, jd_email_reply_2026-12-01.txt, interview_prep_pythondeveloper_2026-12-01.pdf. The three CV file names MUST NOT contain a date. Generate and link exactly ONE downloadable archive named 2026-12-01_pythondeveloper.zip (hyphens in date; no prefix/suffix/version). These exact filenames OVERRIDE any older date-based names in cached Project files or prior chats. Follow the current Section 13 for all other requirements: truthful role-level CV, 2-page portrait CV PDF and DOCX, email TXT and anonymous 16:9 interview-prep PDF. Validate ZIP integrity and five files; never mix employers. If Project source files are inaccessible, say so.",
+    "saved_at": "2026-12-01T16:51:48+00:00"
+  }
+]

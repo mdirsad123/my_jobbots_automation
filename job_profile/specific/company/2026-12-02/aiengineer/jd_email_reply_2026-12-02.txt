@@ -1,0 +1,19 @@
+Subject: Application for AI Engineer
+
+Dear Hiring Team,
+
+I am applying for an AI Engineer opportunity. I bring 3+ years of Python and software engineering experience across backend APIs, AWS-based data workflows, ETL pipelines, and business application development. I also have practical exposure to LLM APIs, prompt-driven automation, and RAG concepts.
+
+My strongest relevant experience includes:
+- Building Python REST APIs and backend workflows with Flask, FastAPI, SQL, and MySQL.
+- Developing AWS serverless and data-processing workflows using Glue, PySpark, Lambda, S3, Step Functions, DynamoDB, and CloudWatch.
+- Applying Python automation, LLM APIs, prompt automation, and data preparation to workflow-oriented use cases.
+
+I would welcome the opportunity to discuss how my Python, backend, data engineering, and applied AI automation experience could support your AI application development work. I am particularly interested in roles where I can contribute to reliable AI-enabled services while continuing to deepen my hands-on GenAI engineering skills.
+
+Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

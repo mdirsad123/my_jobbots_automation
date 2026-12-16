@@ -138,3 +138,8 @@ chmod +x start_linkedin_fastapi.sh
 # activate environement
 cd ~/ird-projects/my_jobbots_automation
 source .venv/bin/activate
+
+# Run email fast api in Ubuntu terminal
+cd ~/ird-projects/auto-email-recruiter-reply
+chmod +x start_recruiter_email.sh
+./start_recruiter_email.sh

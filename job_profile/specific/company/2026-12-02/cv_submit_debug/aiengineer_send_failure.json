@@ -1,0 +1,7 @@
+{
+  "role": "aiengineer",
+  "url": "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project",
+  "status": "failed",
+  "error": "RuntimeError: SEND BLOCKED: attachment chip(s) missing: ['aiengineer_jd.txt']. Expected attachment: ['aiengineer_jd.txt']. Check this ChatGPT tab.",
+  "button_probe": "Direct verified XPath: //button[@aria-label='Send']"
+}

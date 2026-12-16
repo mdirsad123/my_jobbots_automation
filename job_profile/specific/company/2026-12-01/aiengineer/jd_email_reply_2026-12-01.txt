@@ -1,0 +1,19 @@
+Subject: Application for AI Engineer
+
+Dear Hiring Team,
+
+I am applying for the AI Engineer opportunity. I bring 3+ years of Python, backend, and data engineering experience, building REST APIs, AWS-based data workflows, and business automation applications.
+
+My relevant strengths include:
+- Python backend development with FastAPI, Flask, REST APIs, SQL, and database integrations.
+- AWS serverless workflows, ETL/data processing, document automation, monitoring, and error handling.
+- Practical exposure to LLM APIs, prompt-driven automation, RAG concepts, and AI-assisted workflows.
+
+My strongest hands-on experience is in Python application engineering, API integration, data processing, and workflow automation. I would welcome the opportunity to discuss how these skills can support AI-enabled applications while I continue to deepen my production GenAI and agentic-AI expertise.
+
+Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

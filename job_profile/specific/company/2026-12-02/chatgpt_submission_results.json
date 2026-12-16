@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "roles": {
+    "pythondeveloper": {
+      "status": "failed",
+      "jd_filename": "pythondeveloper_jd.txt",
+      "jd_path": "/home/ubuntu/ird-projects/my_jobbots_automation/job_profile/specific/company/2026-12-02/pythondeveloper/pythondeveloper_jd.txt",
+      "project_url": "https://chatgpt.com/g/g-p-6ad4d3d115b88191a0927cd7080b617d/project",
+      "required_attachments": [
+        "pythondeveloper_jd.txt"
+      ],
+      "chat_url": "https://chatgpt.com/g/g-p-6ad4d3d115b88191a0927cd7080b617d/project",
+      "timestamp_local": "2026-12-02T14:45:56+00:00",
+      "error": "RuntimeError: SEND BLOCKED: attachment chip(s) missing: ['pythondeveloper_jd.txt']. Expected attachment: ['pythondeveloper_jd.txt']. Check this ChatGPT tab."
+    },
+    "dataengineer": {
+      "status": "failed",
+      "jd_filename": "dataengineer_jd.txt",
+      "jd_path": "/home/ubuntu/ird-projects/my_jobbots_automation/job_profile/specific/company/2026-12-02/dataengineer/dataengineer_jd.txt",
+      "project_url": "https://chatgpt.com/g/g-p-6ad4d3eb4e3881918beb94639237e5fb/project",
+      "required_attachments": [
+        "dataengineer_jd.txt"
+      ],
+      "chat_url": "https://chatgpt.com/g/g-p-6ad4d3eb4e3881918beb94639237e5fb/project",
+      "timestamp_local": "2026-12-02T14:46:46+00:00",
+      "error": "RuntimeError: SEND BLOCKED: attachment chip(s) missing: ['dataengineer_jd.txt']. Expected attachment: ['dataengineer_jd.txt']. Check this ChatGPT tab."
+    },
+    "aiengineer": {
+      "status": "failed",
+      "jd_filename": "aiengineer_jd.txt",
+      "jd_path": "/home/ubuntu/ird-projects/my_jobbots_automation/job_profile/specific/company/2026-12-02/aiengineer/aiengineer_jd.txt",
+      "project_url": "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project",
+      "required_attachments": [
+        "aiengineer_jd.txt"
+      ],
+      "chat_url": "https://chatgpt.com/g/g-p-6ad4d288ac7c81918f8a37d44b485efa/project",
+      "timestamp_local": "2026-12-02T14:47:31+00:00",
+      "error": "RuntimeError: SEND BLOCKED: attachment chip(s) missing: ['aiengineer_jd.txt']. Expected attachment: ['aiengineer_jd.txt']. Check this ChatGPT tab."
+    },
+    "fintech_algotrading": {
+      "status": "sent",
+      "jd_filename": "fintech_algotrading_jd.txt",
+      "jd_path": "/home/ubuntu/ird-projects/my_jobbots_automation/job_profile/specific/company/2026-12-02/fintech_algotrading/fintech_algotrading_jd.txt",
+      "project_url": "https://chatgpt.com/g/g-p-6ad4d3df646481919b57dc116e98be5b/project",
+      "required_attachments": [
+        "fintech_algotrading_jd.txt"
+      ],
+      "chat_url": "https://chatgpt.com/g/g-p-6ad4d3df646481919b57dc116e98be5b-fintech-algotrading-cv-generation/c/6b102f9e-f280-83e8-b84b-d6a89dc9e728",
+      "timestamp_local": "2026-12-02T14:48:59+00:00"
+    }
+  }
+}

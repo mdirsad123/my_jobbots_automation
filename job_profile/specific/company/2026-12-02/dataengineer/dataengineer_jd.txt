@@ -1,0 +1,3126 @@
+# Role Group: Data Engineer
+# Market Mode: ALL_MARKETS
+# Emails: mk@harvintek.com, rama@dvgts.com, Swaraj.a@logicplanet.com, pujitha.thota@rits-it.com, snehaa@advutionglobal.in, Hari@techvow.co, sahil.m@clevanoollc.com, Rakesh.Padala@heptarc.com, yashi@purplehires.com, piyush.sisodia@conov8.com, hr@datamon.ae, dinesh@blisshr.in, aditya.s@gvrinfotek.com, adityasharma.tekinspirations@gmail.com, aryav@qubryx.com, pavan.gaikwad@bravensinc.com, preeti.kattimani@cogency.net, rictika@ermrecruits.com, Vipul@maintec.com, deepak.chaudhary@deltassi.com, ujna@alliedhrm.com, Kowsalya@infowaygroup.com, subbu@prajoshinc.com, jatinsarmall3@gmail.com, balaji.t@galaxyitech.com, preity.m@apideltech.com, manaswi.v@clevanoollc.com, Tharshika@infowaygroup.com, pudhiya@infowaygroup.com, vamsi.k@creenosolutions.com, mani.p@creenosolutions.com, pavan.gorakk@gmail.com, pranay@dvgts.com, nitin.raj@diverselynx.com, pavithra.ramesh@novintix.com, priyanka@agilesquadinc.com, gayathirie@fragmadata.com, cpoojitha@asofttek.com, Shalima@apptad.com, sachin@yptllc.com, ashwathi@vulliinc.com, aparuchuri@primusglobal.com, ravinder.m@mlopssol.com, khaleel.moghal@zapcg.com, bhoomika@vizoninc.com, mujahid0601m@gmail.com, nitu@trianotechnologies.com, careers@cyrino.com, nc.jpitstaffing@gmail.com, tapathi@learnbeyondconsulting.com, sagar@momentousa.com, varun.sunil@tigeranalytics.com, abhishekm@phdata.io, Shreyash@sibitalent.com, kaushal.kishore1@pyramidci.om, careers@talentarchrsolutions.com
+# postedbyurl: https://www.linkedin.com/in/renaudvanderstraeten, https://www.linkedin.com/in/murali-krishna-1a3478329, https://www.linkedin.com/in/bharghavi-c-a71ab92a8, https://www.linkedin.com/in/k-gayathri-82836a227, https://www.linkedin.com/in/snehaa-r-k, https://www.linkedin.com/in/hari-prasad-273078355, https://www.linkedin.com/in/mhd-sahil, https://www.linkedin.com/in/rakeshpadala, https://www.linkedin.com/in/yashi-goyal, https://www.linkedin.com/in/satendra-k-00ab6851, https://www.linkedin.com/in/piyush-sisodia-a393ab397, https://www.linkedin.com/in/vishakha-sharma-3518277a, https://www.linkedin.com/in/dinesh-makwana-9ba938170, https://www.linkedin.com/company/qubryx, https://www.linkedin.com/in/pawan-gaikwad-71702a2b8, https://www.linkedin.com/in/preeti-s-kattimani-70987624a, https://www.linkedin.com/in/rictika-karati-832622372, https://www.linkedin.com/in/swaraj-abbugari-90a040182, https://www.linkedin.com/company/solvify-au, https://www.linkedin.com/in/abhishek-sen-1545bb246, https://www.linkedin.com/in/deepakchaudhary15, https://www.linkedin.com/in/ujna-anwar-780932187, https://www.linkedin.com/in/subbuteppali, https://www.linkedin.com/in/jatin-sarmal-8a840a452, https://www.linkedin.com/in/balaji-thanneeru-30543137a, https://www.linkedin.com/in/preity-meghani-87b614334, https://www.linkedin.com/in/manaswi-vaddi-815770369, https://www.linkedin.com/in/tharshika-viswanathan-3293362a8, https://www.linkedin.com/in/pudhiya-m-446a21244, https://www.linkedin.com/in/vamsi-karumanchi-82394043b, https://www.linkedin.com/in/pavan-kumar-707641b3, https://www.linkedin.com/in/nitin-raj-2231b727b, https://www.linkedin.com/in/pavithra-r29, https://www.linkedin.com/in/toodi-priyanka-reddy-96b628378, https://www.linkedin.com/in/gayathiri-e15, https://www.linkedin.com/in/esther-tanyan-734532203, https://www.linkedin.com/company/ramboll, https://www.linkedin.com/in/shalima-singh-1725071a0, https://www.linkedin.com/in/sachin-lavaniya-572728346, https://www.linkedin.com/in/jigar-joshi-92ab02267, https://www.linkedin.com/in/ashwathi-b-73381832b, https://www.linkedin.com/company/adobe, https://www.linkedin.com/in/anudeep-paruchuri-11408a127, https://www.linkedin.com/in/ravinder-mortha-648972226, https://www.linkedin.com/in/mo-akib-67173c378, https://www.linkedin.com/in/moghalkhaleel, https://www.linkedin.com/in/bhoomikadimri106a5219, https://www.linkedin.com/in/shaik-mujahid-hussain, https://www.linkedin.com/in/nitu-nag-b17a9b428, https://www.linkedin.com/company/cutshort, https://www.linkedin.com/company/cyrino, https://www.linkedin.com/in/bhavisha-talentacquisition, https://www.linkedin.com/in/naman-chandra-41226a414, https://www.linkedin.com/in/thapathi-gadi-b47064170, https://www.linkedin.com/in/naveensagarns, https://www.linkedin.com/in/n4nandubs, https://www.linkedin.com/in/dinesh-patnaik-130035b2, https://www.linkedin.com/in/abhishek-m-b0154a13a, https://www.linkedin.com/company/shlglobal, https://www.linkedin.com/company/citi, https://www.linkedin.com/in/shreyashupadhyaya, https://www.linkedin.com/in/kaushal-kishore-b0b71a31, https://www.linkedin.com/in/talentarc-hr-solutions-6b7159405
+# Jobs included: 67
+======================================================================
+
+## Job 1: Data Engineer / Data & AI openings | Orange Business
+Job reference: 39a508a6b9b5e201527143e687f75df4 (input record 152)
+Country/Location: I’m hiring for six Data & AI roles at Orange Business in Brussels (hybrid). Here’s where you could make an impact:
+Apply URL: https://www.linkedin.com/jobs/view/4494829833/
+Poster URL: https://www.linkedin.com/in/renaudvanderstraeten
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+Want to build better data platforms, put GenAI into production, or help teams use AI in their day-to-day work?
+I’m hiring for six Data & AI roles at Orange Business in Brussels (hybrid). Here’s where you could make an impact:
+Tech Lead Data Ops Engineering
+— Guide a team of consultants and stay hands-on with cloud data projects.
+https://lnkd.in/eQVEFiXB
+Medior/Senior Data Engineer – Consultant
+— Build reliable cloud data pipelines and design data models for analytics.
+https://lnkd.in/eqwu5bXQ
+Senior AI/GenAI Engineer – Consultant
+— Turn GenAI prototypes into production-ready solutions.
+https://lnkd.in/eDsnauYZ
+AI Solutions Lead (Technical Presales)
+— Turn client challenges into practical AI roadmaps and proposals.
+https://lnkd.in/e76xrHhZ
+AI Transformation & Adoption Lead
+— Help clients move beyond AI pilots with training and measurable adoption goals.
+https://lnkd.in/e7T-ka6w
+Cloud Data Architect – Consultant
+— Lead the design and rollout of modern cloud data platforms.
+https://lnkd.in/eNbUkAbr
+Languages:
+English plus French or Dutch.
+See a role you’d love to do? Apply through the link and tell us what you’d like to build, lead, or change.
+Know someone who’d be a great fit? Send them this post.
+
+----------------------------------------------------------------------
+
+## Job 2: SENIOR DATA ENGINEER | Capital One (client)
+Job reference: db8f9ad235247b85915d6f41cf5075dd (input record 269)
+Country/Location: Location: | McLean, VA / Remote
+Email: mk@harvintek.com
+Poster URL: https://www.linkedin.com/in/murali-krishna-1a3478329
+
+🚀
+WE ARE HIRING | SENIOR DATA ENGINEER | CAPITAL ONE EXPERIENCE REQUIRED
+We are actively looking for an experienced
+Senior Data Engineer
+for an exciting 12-month contract opportunity.
+📍
+Location:
+McLean, VA / Remote
+⏳
+Duration:
+12 Months
+🏢
+Previous Capital One Experience:
+Mandatory
+🔑 Required Technical Skills:
+Python – Mandatory
+PySpark – Mandatory
+Java and Scala
+Apache Spark (Batch & Streaming)
+AWS: Step Functions, DynamoDB, Lambda, EMR, Glue
+Apache Airflow
+Databricks
+Snowflake
+📌 Candidate Requirements:
+Strong hands-on experience in Python, PySpark, and Apache Spark.
+Previous professional experience working with Capital One is mandatory.
+Strong expertise in AWS data engineering technologies.
+Experience building and maintaining scalable data pipelines.
+📩
+Interested candidates:
+Please share your updated resume.
+📧
+Email:
+mk@harvintek.com
+🤝
+Recruiters, Staffing Partners & Vendors:
+Please share suitable profiles or connect with us for this opportunity.
+🔄 Please Like, Comment & Repost to help us reach the right candidates and professional network.
+#Hiring
+#SeniorDataEngineer
+#DataEngineer
+#CapitalOne
+#PythonJobs
+#PySpark
+#ApacheSpark
+#AWSJobs
+#Databricks
+#Snowflake
+#Airflow
+#JavaJobs
+#Scala
+#USITJobs
+#ContractJobs
+#RemoteJobs
+#VirginiaJobs
+#ITRecruitment
+#TechHiring
+#Harvintek
+
+----------------------------------------------------------------------
+
+## Job 3: Senior AWS Data Engineer
+Job reference: 45381bf9db707c778a03ca3cf590fd7a (input record 274)
+Country/Location: 📍 Location: Los Angeles, CA | 🏢 Work Mode: [Onsite]
+Source URL: https://www.linkedin.com/groups/10401301/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533553595930058752
+Email: rama@dvgts.com
+
+🚀 We’re Hiring: Senior AWS Data Engineer
+📍 Location: Los Angeles, CA
+🏢 Work Mode: [Onsite]
+We are looking for an experienced Senior Data Engineer with strong hands-on expertise in building and managing scalable cloud data platforms and production-grade data pipelines.
+Key Skills & Requirements:
+Strong experience with Amazon Redshift or Databricks (Data Warehouse / Lakehouse).
+Proficiency in Python and Advanced SQL.
+Hands-on experience with Apache Airflow (DAG development, scheduling, monitoring).
+Strong knowledge of dbt for data modeling, testing, and transformations.
+Experience with Apache Spark, PySpark, or Spark SQL.
+Data ingestion experience using Fivetran, Airbyte, AWS DMS, Kafka, or Kinesis.
+Knowledge of Apache Iceberg, Delta Lake, or Hudi.
+Experience with data quality, governance, and observability tools.
+Good to Have:
+AWS services: S3, Glue, Lambda, IAM, EMR.
+Streaming and real-time data pipelines.
+Terraform, Docker, and CI/CD.
+📩 Interested candidates: Please share your updated resume via DM or email at
+rama@dvgts.com
+#Hiring
+#SeniorDataEngineer
+#DataEngineering
+#AWS
+#Databricks
+#AmazonRedshift
+#Python
+#PySpark
+#ApacheAirflow
+#DBT
+#BigData
+#CloudDataEngineering
+#Lakehouse
+#Retail
+#Commerce
+#C2C
+#W2
+#CorptoCorp
+#Benchsales
+#Hotlist
+
+----------------------------------------------------------------------
+
+## Job 4: AWS Data Engineer
+Job reference: fb20b95dfe54670dfaee26cef97b86fe (input record 282)
+Apply URL: https://lnkd.in/gC_gk2eZ
+Source URL: https://www.linkedin.com/showcase/outsideir35/
+
+#hiring
+AWS Data Engineer
+Apply here:
+https://lnkd.in/gC_gk2eZ
+Senior Data Engineer £500 - £600 per day Remote Outside IR35This is an opportunity to join a specialist technology consultancy delivering impactful digital transformation projects across the UK public sector. Youll play a key role in building modern, scalable data platforms that support better decision-making, improved public services, and data-driven outcomes for government organisations.The CompanyThey are a technology solutions provider focused on delivering high-quality digital and data services within the public sector. Working with government organisations, they help modernise data ecosystems, improve operational efficiency, and enable organisations to make better use of their data. Their teams combine deep technical expertise with a strong understanding of public sector delivery, security, and governance requirements.The Role and Deliverables Design, build, and maintain scalable, secure data pipelines using AWS services and Apache Spark. Develop and optimise data models and data warehouse solutions, including Amazon Redshift and Apache Iceberg environments. Deliver high-quality ETL/ELT solutions that provide trusted, validated datasets for analytics and reporting. Monitor, troubleshoot, and optimise data platforms to improve performance, reliability, and data quality. Collaborate with Data Architects, Analysts, DevOps teams, and business stakeholders to deliver data solutions aligned to project objectives. Provide technical leadership, support engineering best practices, and contribute to the development of data engineering capability across the team. Your Skills & Experience Strong experience as a Senior Data Engineer delivering cloud-based data solutions. Expertise across AWS services including AWS DMS, S3, Lambda, Step Functions, Glue, Athena, Redshift, and IAM. Strong hands-on experience with Apache Spark for large-scale data processing. Experience working with Apache Iceberg, DBT, and modern data engineering toolsets. Advanced SQL skills and experience optimising performance within data warehouse environments. Strong knowledge of Amazon Redshift, including schema design, workload management, and Redshift Spectrum. Experience designing and building ETL/ELT pipelines using AWS Glue, EMR, Apache Airflow, or similar technologies. Understanding of data modelling principles and best practice data architecture. Strong Java development skills and experience building data pipeline solutions. Experience using Git and working within Agile delivery environments. Proven experience delivering data solutions within UK government or public sector organisations. Eligibility to obtain UK Security Clearance
+
+----------------------------------------------------------------------
+
+## Job 5: Data Engineer
+Job reference: d59d41317ea4527288b0710b8bac16db (input record 285)
+Country/Location: Location: Atlanta GA/Charlotte, NC/St. Louis, MO
+Email: Swaraj.a@logicplanet.com, pujitha.thota@rits-it.com
+Poster URL: https://www.linkedin.com/in/bharghavi-c-a71ab92a8 | https://www.linkedin.com/in/k-gayathri-82836a227
+Merged duplicate source records: 290:c6d612deb099098424a06ab72ee8d118
+
+Role: DevOps Data Engineer / Data Platform Engineer
+Location: Atlanta GA/Charlotte, NC/St. Louis, MO
+Duration: Long Term
+Role Summary
+We are seeking a DevOps Data Engineer to design, build, and operate scalable data pipelines and the cloud infrastructure behind them. This role blends data engineering with DevOps practices (CI/CD, infrastructure as code, observability, and automation) to deliver reliable, secure, and high-performing data platforms. You will work closely with data engineers, analysts, data scientists, and application teams to move data from source to insight with speed and quality.
+Key Responsibilities
+Design, build, and maintain batch and streaming data pipelines (ETL/ELT) that are scalable, resilient, and cost-efficient
+Develop and manage infrastructure as code for data platforms using Terraform, CloudFormation, or similar tools
+Build and maintain CI/CD pipelines for data workflows, code, and infrastructure (Jenkins, GitHub Actions, GitLab CI, Azure DevOps)
+Automate deployment, testing, monitoring, and recovery of data pipelines and data platform components
+Implement data quality checks, validation frameworks, and data observability
+Monitor pipeline and platform health; troubleshoot incidents and perform root cause analysis
+Optimize performance and cost of cloud data warehouses, lakes, and compute resources
+Enforce security, governance, and compliance standards (access controls, encryption, secrets management, audit logging)
+Containerize and orchestrate workloads using Docker and Kubernetes
+Collaborate with cross-functional teams to translate business and analytics requirements into technical solutions
+Document architecture, runbooks, and operational procedures
+Participate in on-call rotation and incident response as needed
+Required Qualifications
+Bachelor's degree in Computer Science, Engineering, Information Systems, or equivalent experience
+4+ years of experience in data engineering, DevOps, or a combined role
+Strong proficiency in
+Python
+and
+SQL
+; scripting experience (Bash/PowerShell)
+Hands-on experience with at least one major cloud platform (
+AWS, Azure, or GCP
+)
+Experience with data pipeline and orchestration tools such as Airflow, dbt, Spark, Kafka, Glue, Data Factory, or similar
+Experience with cloud data warehouses/lakehouses (Snowflake, Redshift, BigQuery, Databricks, Synapse)
+Proven experience with infrastructure as code and CI/CD tooling
+Working knowledge of Docker and Kubernetes
+Experience with Git-based workflows and code review practices
+Familiarity with monitoring and logging tools (Datadog, Splunk, Prometheus/Grafana, CloudWatch)
+Preferred Qualifications
+Cloud certifications (AWS Certified Data Engineer/DevOps Engineer, Azure Data Engineer, GCP Professional Data Engineer, or Terraform Associate)
+Experience with streaming platforms (Kafka, Kinesis, Event Hubs)
+Knowledge of data modeling, data governance, and metadata/catalog tools
+Experience with DataOps or MLOps practices
+Exposure to financial services, healthcare, or other regulated industries
+Experience with configuration management tools (Ansible, Chef, Puppet)
+Familiarity with Agile/Scrum methodologies
+Email -
+Swaraj.a@logicplanet.com
+
+----------------------------------------------------------------------
+
+## Job 6: Data & Analytics Engineering openings (Python, Snowflake, AWS)
+Job reference: d6ff5943599bff8e8bbdc6024c0336f3 (input record 295)
+Country/Location: Location: | Current Location
+Email: snehaa@advutionglobal.in
+Poster URL: https://www.linkedin.com/in/snehaa-r-k
+
+URGENT HIRING | DATA & ANALYTICS PROFESSIONALS | HYDERABAD F2F DRIVE
+We are conducting a
+Face-to-Face Interview Drive this weekend at Hyderabad
+and looking for experienced professionals across multiple Data & Analytics technologies.
+Immediate Joiners ONLY
+Open Positions:
+1. Alteryx + Python Developer
+-Strong experience in Alteryx and Python development.
+2. Snowflake + Python + SQL Developer
+-Strong Python application development experience.
+-Complex SQL queries and performance tuning.
+-Experience processing large volumes of data.
+-Exposure to Snowflake, Airflow, Kubernetes and Pandas.
+-Pytest, data mapping and reference data experience preferred.
+3. AWS + Snowflake Data Engineer / Lead
+-Strong hands-on experience in AWS and Snowflake.
+-Data engineering, pipeline development and data orchestration.
+-Python, SQL, data quality and automation.
+-Experience in cloud data platforms preferred.
+4. Data Modeler – AWS + Snowflake
+-9+ years of experience in Data Modeling.
+-Strong AWS and Snowflake experience.
+-Expertise in dimensional and normalized data modeling.
+-Medallion architecture, lakehouse and semantic layers.
+-SQL, data governance and data quality.
+5. Data Scientist – Python + Machine Learning
+-5+ years of experience in Data Science / Analytics.
+-Strong Python, SQL and Machine Learning skills.
+-Experience in predictive analytics and automation.
+-ML model development and deployment.
+-Healthcare / operational analytics experience preferred.
+6. SSIS + SSAS + Power BI + DWH
+-12+ years of Data Development experience.
+-Strong SQL Server, SSIS, SSAS and Power BI.
+-Excellent experience in Data Warehousing.
+-Mandatory London Insurance Market domain experience.
+-Exposure to On-Prem and Azure SQL DWH.
+-Phinsys product experience preferred.
+Location:
+Hyderabad
+Interview:
+This Weekend – Face-to-Face Drive
+Joining:
+Immediate Joiners ONLY
+Interested candidates, please share your updated resumes at
+snehaa@advutionglobal.in
+Please mention:
+Total Experience
+Relevant Experience
+Current Location
+Current CTC
+Expected CTC
+Notice Period / LWD
+Immediate joiners with relevant skills are encouraged to apply. Please share with your network!
+#Hiring
+#HyderabadJobs
+#F2FDrive
+#ImmediateJoiners
+#Alteryx
+#Python
+#Snowflake
+#AWS
+#SQL
+#DataEngineering
+#DataModeling
+#DataScientist
+#MachineLearning
+#SSIS
+#SSAS
+#PowerBI
+#DataWarehouse
+#Azure
+#ITJobs
+#UrgentHiring
+
+----------------------------------------------------------------------
+
+## Job 7: Data Engineer
+Job reference: f99f713c01f4931a74a200c81820bf6a (input record 301)
+Country/Location: Location: | Remote
+Email: Hari@techvow.co
+Poster URL: https://www.linkedin.com/in/hari-prasad-273078355
+
+🚀
+We’re Hiring: Data Engineer – Databricks, Machine Learning & GenAI
+📍
+Location:
+Remote
+💼
+Work Mode:
+100% Remote
+We are looking for a talented
+Data Engineer with strong hands-on experience in Databricks, Machine Learning, and Generative AI
+to join our team!
+The ideal candidate should have experience building scalable data pipelines, developing machine learning models, and implementing GenAI solutions using modern Databricks technologies.
+🔹 Must-Have Skills
+✅ Databricks, Python, PySpark & SQL
+✅ ETL/ELT pipeline development
+✅ Delta Lake & Unity Catalog
+✅ Machine Learning – Model Training & Deployment
+✅ MLOps & MLflow
+✅ Generative AI, LLMs, RAG & Prompt Engineering
+✅ Databricks Mosaic AI, Vector Search & Model Serving
+✅ Azure or AWS cloud experience
+✅ Data pipeline development & performance optimization
+🔹 Good to Have
+Banking & Financial Services (BFSI) experience
+LangChain
+Agentic AI
+TensorFlow or PyTorch
+🎯 Key Requirement
+Candidates must have strong practical experience in
+Databricks Data Engineering + Machine Learning + Generative AI
+.
+📩 Interested candidates, please share your updated resume or reach out to discuss this opportunity.
+Hari@techvow.co
+#Hiring
+#DataEngineer
+#Databricks
+#PySpark
+#Python
+#MachineLearning
+#GenAI
+#GenerativeAI
+#LLM
+#RAG
+#MLOps
+#DataEngineering
+#RemoteJobs
+#AIJobs
+
+----------------------------------------------------------------------
+
+## Job 8: Data Engineer
+Job reference: c646da36976206d06a41e8b9ebb2abd5 (input record 302)
+Country/Location: 📍Location: Navi Mumbai
+Email: sahil.m@clevanoollc.com
+Phone: 9363201920
+Poster URL: https://www.linkedin.com/in/mhd-sahil
+
+🚀We’re Hiring: Data Engineer - Data Integration | IBM Project
+📍Location: Navi Mumbai
+🗓 Interview: All over Indian IBM
+💼 Experience: 2 years to 4 years
+We are looking for an Data Engineer - Data Integration to join an exciting project with IBM
+✅Must be Immediate joiner or 10 days notice period
+✅Experience : 2+ years of experience of IBM CDC development and suppport for version 6.5/10.2/11.4 Technology : CDC 10.2, 11.4, DB2, Oracle, ETL DataStage. OS : AIX, Windows, Solaris, Linux Domain : Banking, Insurance Other Should know CDC installation, configuration on source and target as per the environment specifications
+✅Should know how to create instance, map the tables, columns. Should know how to identify if the supplementary logging is disabled by sourceShould know the details about the ports to be opened for the CDC installation.
+✅Fix pack installation./Software installation and PMR support. Prepare impact analysis & estimations for change requests, enhancements and system integrations.
+💡 Looking for professionals who can work independently and deliver high-quality data solutions.
+📩 Interested candidates, please share your resume through mail or whats app or tag someone who might be a great fit!
+BY - SAHIL HR
+✉️
+sahil.m@clevanoollc.com
+📱 9363201920
+#IBM
+#DataEngineer
+#CDCDevelopment
+#ChangeDataCapture
+#DataEngineering
+#DataIntegration
+#MumbaiJobs
+#Hiring
+#ITJobs
+
+----------------------------------------------------------------------
+
+## Job 9: Data Engineer
+Job reference: 0346f154991380f17cf62483361e0859 (input record 303)
+Country/Location: Loc: Remote / Hybrid
+Email: Rakesh.Padala@heptarc.com
+Phone: 9177805127
+Poster URL: https://www.linkedin.com/in/rakeshpadala
+
+🚀
+We’re Hiring: Data Engineer / ETL Developer
+We are looking for experienced Data Engineers / ETL Developers with strong SQL and Snowflake expertise to join our team.
+Experience:
+4 to 6 Years
+Loc: Remote / Hybrid
+Role:
+Data Engineer / ETL Developer
+🔹 Must-Have Skills:
+4+ years of experience in Data Engineering or ETL Development.
+Strong SQL skills with hands-on Snowflake experience.
+Experience with at least one ETL tool: Azure Data Factory (ADF), SSIS, Informatica, or Talend.
+Good understanding of data types, NULL handling, and date transformations.
+Experience in Unit Testing.
+Hands-on experience with Git.
+🔹 Good-to-Have Skills:
+CRM data experience (Salesforce or Dynamics 365).
+Python programming.
+Data Migration project experience.
+Salesforce data extraction using SOQL, Bulk API, or Data Loader.
+📩 Interested candidates can share their updated resumes.
+If you are interested or know someone who would be a good fit, please reach out or share this post.
+#Hiring
+#DataEngineer
+#ETLDeveloper
+#Snowflake
+#SQL
+#AzureDataFactory
+#Informatica
+#SSIS
+#Talend
+#Python
+#Salesforce
+#DataMigration
+#ITJobs
+Regards,
+Padala Rakesh | Heptarc
+E:
+Rakesh.Padala@heptarc.com
+M: 9177805127
+
+----------------------------------------------------------------------
+
+## Job 10: Data Engineer
+Job reference: 9248f8b376901d481ff0842d04431323 (input record 304)
+Country/Location: Location: | Washington, DC (100% Remote)
+Email: yashi@purplehires.com
+Poster URL: https://www.linkedin.com/in/yashi-goyal
+
+🚀
+Hiring: Power BI + Data Engineer (Analytics Engineer)
+📍
+Location:
+Washington, DC (100% Remote)
+⏳
+Duration:
+Contract / Full-Time
+Must-Have Skills:
+Strong SQL & Python
+dbt & Airflow
+Snowflake / Cloud Data Warehouse
+Power BI, DAX & Data Modeling
+Data Pipelines, ETL/ELT & Analytics
+Looking for a hands-on professional with strong experience across both Data Engineering and Power BI development.
+📩 Interested candidates, share your updated resume at
+yashi@purplehires.com
+#Hiring
+#PowerBI
+#DataEngineer
+#AnalyticsEngineer
+#Python
+#SQL
+#Snowflake
+#dbt
+#Airflow
+#RemoteJobs
+#C2C
+#W2
+#fulltime
+#contractopportunity
+
+----------------------------------------------------------------------
+
+## Job 11: Data Engineer
+Job reference: cd88215b7ef9f52df079de6d9e8dceae (input record 307)
+Poster URL: https://www.linkedin.com/in/satendra-k-00ab6851
+
+🚀 Hiring: Data Engineer (Snowflake | AWS | dbt | Airflow) | Asset Management Domain
+We are looking for a talented
+Data Engineer
+with strong experience in cloud data platforms and asset management to join a high-impact data transformation and migration program.
+📌 Role Overview
+You will be responsible for designing, developing, testing, and maintaining scalable data pipelines that support a next-generation data platform in the
+Asset Management / Capital Markets
+space. The role involves working closely with Data Engineering, Migration, Architecture, and Business teams to deliver robust data solutions using modern cloud technologies.
+🔹 Key Skills Required
+✅ Snowflake
+✅ AWS Data Services
+✅ dbt
+✅ Apache Airflow
+✅ Advanced SQL
+✅ ETL/ELT Development
+✅ Data Quality & Reconciliation
+✅ Source-to-Target Mapping
+✅ Data Modeling Concepts
+✅ Unit Testing, SIT & UAT Support
+🎯 Experience
+3-7+ years of Data Engineering experience
+Strong hands-on expertise in SQL and data pipeline development
+Experience with Snowflake, AWS, dbt, and Airflow
+Knowledge of data migration, validation, and publishing processes
+Strong documentation and stakeholder collaboration skills
+Nice to Have
+Oracle-to-Snowflake migration experience
+Python development
+Erwin Data Modeling
+CI/CD for Data Pipelines
+Automated Data Testing Frameworks
+#Hiring
+#DataEngineer
+#Snowflake
+#AWS
+#dbt
+#Airflow
+#SQL
+#DataEngineering
+#AssetManagement
+#CapitalMarkets
+#ETL
+#ELT
+#CloudData
+#Oracle
+#Python
+#DataMigration
+#FinTechJobs
+#CareerOpportunity
+#TechHiring
+#LinkedInJobs
+send resume in Inbox
+
+----------------------------------------------------------------------
+
+## Job 12: Data Engineer
+Job reference: d938183cb921d75a0d974af5c067bacb (input record 308)
+Country/Location: 📍 Location: Malvern, PA (Hybrid)
+Email: piyush.sisodia@conov8.com
+Poster URL: https://www.linkedin.com/in/piyush-sisodia-a393ab397
+
+🚀
+Hiring: Data Engineer
+📍 Location: Malvern, PA (Hybrid)
+⏳ Duration: 6+ Months
+🛂 Visa: OPT Highly Preferred
+Job Requirements:
+Strong experience in AWS services: Glue, S3, Redshift, ECS, Lambda, Step Functions, IAM, CloudWatch
+Expertise in Python, PySpark, Spark and SQL
+Hands-on experience with ETL pipelines and data integration
+Experience with AWS data architecture and data processing
+Knowledge of CI/CD, GitHub and test automation
+Strong data quality, troubleshooting and communication skills
+Important:
+Candidates must have an updated LinkedIn profile and genuine visa documentation.
+An independent AI assessment is mandatory before the client interview. Candidates must complete the assessment fairly and independently. This is a critical part of the selection process.
+📩 Interested candidates, please share your updated resume at
+piyush.sisodia@conov8.com
+#DataEngineer #Hiring #AWS #PySpark #Python #SQL #ETL #DataEngineering #AWSGlue #AmazonS3 #Redshift #Spark #CloudComputing #C2C #ContractJobs
+
+----------------------------------------------------------------------
+
+## Job 13: Data Engineer
+Job reference: b5d72fd822efd28766741ab6a56c5b05 (input record 310)
+Country/Location: Location:
+Email: hr@datamon.ae
+Phone: 9561988207
+Poster URL: https://www.linkedin.com/in/vishakha-sharma-3518277a
+
+Hiring: Data Engineer (Azure Databricks | AI/ML)
+📍
+Location:
+Abu Dhabi, UAE
+💼
+Experience:
+4 to 6 years
+⏱️
+Joining:
+Immediate joiners preferred
+Key Skills
+Data Engineering: pipelines, ETL/ELT, data modelling
+Azure Databricks (PySpark, Delta Lake)
+AI/ML algorithms: model development and deployment support
+Azure ecosystem: Data Factory, Synapse, ADLS
+Responsibilities
+Build and optimize scalable data pipelines on Azure Databricks
+Work with data scientists to prepare data and implement AI/ML algorithms
+Ensure data quality, performance, and security
+Requirements
+4 to 6 years of hands-on Data Engineering experience
+Strong Python, SQL, and Spark skills
+Practical exposure to ML algorithms and workflows
+Interested?
+📞 Call: 9561988207
+📧 Email:
+hr@datamon.ae
+👉 Follow the
+Datamon
+page for more updates.
+#Hiring
+#DataEngineer
+#AzureDatabricks
+#AIML
+#AbuDhabiJobs
+#UAEJobs
+#ImmediateJoiners
+#Datamon
+
+----------------------------------------------------------------------
+
+## Job 14: Junior Data Engineer
+Job reference: 2a773c7fc44cecc721cddd7499290bc6 (input record 312)
+Country/Location: 📍 Location: Bangalore | 🏢 Work Mode: Hybrid
+Email: dinesh@blisshr.in
+Phone: 8097594056
+Poster URL: https://www.linkedin.com/in/dinesh-makwana-9ba938170
+
+🚀 We're Hiring: Junior Data Engineer
+📍 Location: Bangalore
+💼 Experience: 1–2 Years
+🏢 Work Mode: Hybrid
+⚡ Joining: Immediate Joiners Only
+Key Skills:
+- Strong knowledge of Python and SQL
+- Basic understanding of ETL processes and data pipelines
+- Knowledge of data cleaning, transformation and data integration
+- Understanding of databases and data warehousing concepts
+- Familiarity with Git and cloud platforms (AWS/Azure) is an added advantage
+Candidate Requirements:
+- 1–2 years of relevant experience in Data Engineering
+- Strong analytical and problem-solving skills
+- Must be available to join immediately
+- Willing to work in a hybrid model from Bangalore
+📩 Interested candidates can share their updated resumes at:
+dinesh@blisshr.in
+📞 Contact: 8097594056
+Please share this opportunity with your network or tag someone who might be a good fit!
+#Hiring
+#JuniorDataEngineer
+#DataEngineer
+#PythonJobs
+#SQLJobs
+#BangaloreJobs
+#ImmediateJoiners
+#HybridJobs
+#DataEngineering
+#ITJobs
+#BlissHR
+
+----------------------------------------------------------------------
+
+## Job 15: SENIOR DATA ENGINEER | Selective Insurance
+Job reference: 8f504127436f643f864c2a06780dd0c8 (input record 316)
+Country/Location: Location: | Short Hills, NJ – 2 Days Hybrid
+Source URL: https://www.linkedin.com/groups/13724836/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533530755134640128 | https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533530674696445952
+Email: aditya.s@gvrinfotek.com, adityasharma.tekinspirations@gmail.com
+Merged duplicate source records: 506:d57e83b1941064a2ac7a64f9b527c8ad
+
+🚨
+IMMEDIATE HIRING – SENIOR DATA ENGINEER
+🚨
+📍
+Location:
+Short Hills, NJ – 2 Days Hybrid
+💼
+Duration:
+6 Months CTH
+🏢
+Client:
+Selective Insurance
+🎥
+Interview:
+Face-to-Face
+US Citizens Only
+📌
+Candidates:
+Local NJ candidates only
+🔗
+LinkedIn:
+Proper/Genuine LinkedIn required
+🔥 Key Skills Required:
+Strong
+Azure & Databricks
+experience
+Hands-on
+ETL/ELT pipeline development
+Strong
+Python & SQL
+Databricks
+Unity Catalog
+Spark Declarative Pipelines
+Data ingestion within Databricks
+Experience designing and implementing data engineering projects
+Strong understanding of data and ability to derive insights from datasets
+Good analytical and problem-solving skills
+Ability to learn and adapt quickly
+💡
+Must be hands-on:
+Candidates should have strong experience building and implementing data pipelines in Azure/Databricks environments.
+📩
+Interested US Citizen candidates, please share your updated resume + LinkedIn profile.
+📧
+aditya.s@gvrinfotek.com
+📧
+adityasharma.tekinspirations@gmail.com
+#Hiring
+#SeniorDataEngineer
+#DataEngineer
+#Azure
+#Databricks
+#Python
+#SQL
+#Spark
+#ETL
+#DataEngineering
+#NewJerseyJobs
+#NJJobs
+#HybridJobs
+#CTH
+#USCitizen
+#TechJobs
+
+----------------------------------------------------------------------
+
+## Job 16: Data Engineer | Qubryx
+Job reference: e2ab247365e3d4eb2b9b81d3b1caa213 (input record 319)
+Country/Location: Location: | Remote
+Posted By: Qubryx
+Email: aryav@qubryx.com
+Poster URL: https://www.linkedin.com/company/qubryx
+
+We're Hiring | Data Engineer – Geospatial Development
+Qubryx
+is looking for an experienced
+Data Engineer with hands-on expertise in Geospatial Development
+to join our growing team!
+📍
+Location:
+Remote
+👨‍💻
+Experience:
+3+ Years
+What we're looking for:
+Strong Python programming and data engineering skills.
+Hands-on experience with geospatial libraries such as GeoPandas, Shapely, Leafmap, Folium, Leaflet, and Mapbox.
+Experience with ESRI ArcGIS, QGIS, and Google Earth.
+Good understanding of spatial databases such as PostGIS and SQL Server Spatial.
+Experience in developing spatial data pipelines, interactive maps, and geospatial visualizations.
+Knowledge of cloud platforms (Azure/AWS) and spatial data management.
+📩
+Interested candidates can share their updated resumes at:
+aryav@qubryx.com
+#Hiring
+#DataEngineer
+#GeospatialDevelopment
+#Python
+#GIS
+#ArcGIS
+#QGIS
+#GeoPandas
+#DataEngineering
+#KochiJobs
+#remotejobs
+
+----------------------------------------------------------------------
+
+## Job 17: Data Engineer
+Job reference: 633e06b51b3af864cdc55f475fcefe0f (input record 321)
+Country/Location: Location: | Irving, TX (Hybrid)
+Email: pavan.gaikwad@bravensinc.com
+Poster URL: https://www.linkedin.com/in/pawan-gaikwad-71702a2b8
+
+🚀
+Hiring: Databricks Data Engineer
+🚀
+📍
+Location:
+Irving, TX (Hybrid)
+⏳
+Duration:
+12+ Months
+We are seeking an experienced
+Databricks Data Engineer
+to join a high-impact data engineering team. The ideal candidate will have strong expertise in
+Databricks, PySpark, Apache Kafka, SQL, Delta Lake, Azure Data Factory (ADF), CI/CD, and Data Modeling
+, with hands-on experience building scalable, enterprise-grade data solutions.
+🔹 Key Responsibilities:
+✅ Design and develop scalable data pipelines using Databricks, PySpark, and Kafka
+✅ Build and optimize ETL/ELT processes with Delta Lake and Azure Data Factory
+✅ Implement Kafka-based ingestion frameworks with schema validation, replay mechanisms, and monitoring
+✅ Develop Bronze, Silver, and Gold data layers using Medallion Architecture
+✅ Design SCD Type 4 history frameworks for auditability and change tracking
+✅ Perform data migration, reconciliation, validation, and production cutover activities
+✅ Enable platform capabilities including security, observability, CI/CD, and operational controls
+✅ Collaborate with architects, product owners, QA teams, and business stakeholders to deliver end-to-end solutions
+🎯 Desired Experience:
+✔ Medallion Architecture (Bronze/Silver/Gold)
+✔ Kafka Schema Registry & Event-Driven Architecture
+✔ Data Quality Frameworks & Performance Optimization
+✔ Monitoring & Observability tools
+✔ Healthcare Data Domain experience
+✔ Agile/Scrum delivery methodologies
+📩 If you have the required experience and are interested in exploring this opportunity, please share your updated resume on
+pavan.gaikwad@bravensinc.com
+#Hiring
+#Databricks
+#DataEngineer
+#PySpark
+#ApacheKafka
+#AzureDataFactory
+#DeltaLake
+#DataEngineering
+#BigData
+#DataPlatform
+#CloudEngineering
+#Azure
+#ETL
+#ELT
+#CI_CD
+#HealthcareData
+#IrvingTX
+#HybridJobs
+#TechJobs
+#OpenToWork
+#BravensInc
+
+----------------------------------------------------------------------
+
+## Job 18: Data Engineer | Cogency
+Job reference: 4f064181c00b63d0b95a97081d5c5476 (input record 323)
+Country/Location: Current Location
+Email: preeti.kattimani@cogency.net
+Poster URL: https://www.linkedin.com/in/preeti-s-kattimani-70987624a
+
+🚀
+WE ARE HIRING | Data Engineer – Data Platforms (PySpark / Databricks)
+Cogency is looking for skilled Data Engineering professionals with experience in modernizing legacy data pipelines and building scalable data processing solutions.
+📌
+JOB DETAILS
+Position:
+Data Engineer – Data Platforms
+🔹
+KEY TECHNICAL SKILLS
+PySpark
+Spark SQL
+Delta Live Tables (DLT)
+SSIS Package Modernization
+ColdFusion Backend Pipeline Modernization
+Data Ingestion Frameworks
+Data Transformation
+Data Partitioning and Performance Tuning
+🔹
+KEY RESPONSIBILITIES
+Modernize complex SSIS packages and ColdFusion backend pipelines into PySpark, Spark SQL and Delta Live Tables (DLT).
+Design and build reusable data ingestion frameworks.
+Develop historical data load routines.
+Implement complex data transformations.
+Work on indexing and partitioning strategies.
+Perform cluster performance tuning and optimization.
+Mentor offshore team members and provide technical guidance.
+Conduct code reviews and ensure adherence to coding best practices.
+📩
+INTERESTED CANDIDATES CAN SHARE THEIR UPDATED CV AT:
+preeti.kattimani@cogency.net
+Please share the following details:
+Total Experience
+Relevant Data Engineering Experience
+PySpark Experience
+Spark SQL Experience
+Delta Live Tables (DLT) Experience
+SSIS Modernization Experience
+Current CTC
+Expected CTC
+Notice Period
+Current Location
+#Hiring
+#DataEngineer
+#DataPlatforms
+#PySpark
+#SparkSQL
+#Databricks
+#DeltaLiveTables
+#DLT
+#SSIS
+#DataModernization
+#DataEngineering
+#Cogency
+
+----------------------------------------------------------------------
+
+## Job 19: DATA ENGINEER | ERM Placement Services
+Job reference: 9bc1d17de2f83eaa15198b1003b4261b (input record 330)
+Email: rictika@ermrecruits.com
+Poster URL: https://www.linkedin.com/in/rictika-karati-832622372
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚀
+WE ARE HIRING | DATA ENGINEER (SNOWFLAKE + DBT)
+ERM Placement Services is hiring for
+one of the Big 4 consulting firms!
+📌
+Position:
+Senior Associate – Data Engineer
+💼
+Experience:
+4-12 Years
+📍
+Locations:
+Hyderabad | Bangalore | Kolkata | Gurgaon | Pune
+Key Skills Required:
+Strong hands-on experience in Snowflake (Streams, Tasks, Warehouses, Stages).
+Expertise in SQL, window functions and query optimisation.
+Experience with Python and Snowpark.
+Knowledge of Data Warehousing, ELT, SCD, CDC and Dimensional Modelling.
+Understanding of US Healthcare Payer domain, X12, HIPAA and PHI.
+Experience with Git, CI/CD and pipeline testing.
+Familiarity with AI tools such as GitHub Copilot and Snowflake Copilot.
+📩
+Interested candidates can share their updated resumes at:
+rictika@ermrecruits.com
+#Hiring
+#Big4Hiring
+#DataEngineer
+#Snowflake
+#DBT
+#Python
+#Snowpark
+#SQL
+#HealthcareIT
+#PayerDomain
+#HyderabadJobs
+#BangaloreJobs
+#KolkataJobs
+#GurgaonJobs
+#PuneJobs
+#ERMPlacementServices
+
+----------------------------------------------------------------------
+
+## Job 20: Data Engineer
+Job reference: a5cf6c0cd8081c6b713e5c738f0cb0d8 (input record 336)
+Email: swaraj.a@logicplanet.com
+Poster URL: https://www.linkedin.com/in/swaraj-abbugari-90a040182
+
+Greetings from Logic planet Inc.
+Interested candidates can share their resume at
+swaraj.a@logicplanet.com
+🚀 Hiring: DevOps Data Engineer
+📍 Atlanta, GA | Charlotte, NC | St. Louis, MO
+Key Skills Required:
+·        Strong hands-on experience with Python and SQL
+·        Experience with AWS / Azure / GCP
+·        Data Engineering: ETL/ELT, Apache Airflow, Spark, Kafka, or dbt
+·        CI/CD: Jenkins, GitHub Actions, GitLab CI, or Azure DevOps
+·        Infrastructure as Code (IaC): Terraform or CloudFormation
+·        Containerization: Docker and Kubernetes
+·        Cloud Data Platforms: Snowflake, Redshift, BigQuery, or Databricks
+·        Monitoring tools: Grafana, Prometheus, Datadog, or CloudWatch
+·        Strong experience in automation, deployment, monitoring, and troubleshooting
+Responsibilities:
+·        Build and maintain scalable data pipelines.
+·        Automate infrastructure provisioning and deployments.
+·        Implement CI/CD pipelines and DataOps practices.
+·        Monitor and optimize cloud data platforms.
+·        Ensure data quality, security, and reliability
+Looking for candidates with strong
+Data Engineering + DevOps + Cloud
+experience.
+#Hiring #DevOpsEngineer #DataEngineer #DevOpsDataEngineer #DataEngineering #AWS #Azure #GCP #Python #SQL #Terraform #Kubernetes #Airflow #CloudJobs #USJobs
+
+----------------------------------------------------------------------
+
+## Job 21: DATA ENGINEER | Solvify
+Job reference: 431aef931635bd7e6df8ea6ae2cca1f8 (input record 337)
+Country/Location: 🚨 HIRING – DATA ENGINEER | Remote Role 🚨 | Location: Remote
+Poster URL: https://www.linkedin.com/company/solvify-au
+
+🚨 HIRING – DATA ENGINEER | Remote Role 🚨
+We’re looking for a skilled Data Engineer to join our growing team at Solvify. If you’re passionate about building scalable data pipelines, managing large datasets, and designing efficient data infrastructure, we’d love to hear from you.
+Location: Remote
+Average Salary: AUD $110,000 – $165,000/year
+Experience: 2+ years in Data Engineering, SQL, Python, ETL/ELT, or Cloud Data Platforms
+Comment “Interested” and our team will reach out via DM if your profile matches our requirements.
+#Hiring
+#DataEngineer
+#DataEngineering
+#Python
+#SQL
+#ETL
+#DataPipelines
+#CloudComputing
+#BigData
+#TechJobs
+#RemoteJobs
+#Solvify
+
+----------------------------------------------------------------------
+
+## Job 22: Data Engineer | BeineX
+Job reference: fc87a51826dc3f51dc7716ca88134bfe (input record 339)
+Country/Location: Location: India & UAE
+Apply URL: https://lnkd.in/gpQF6HpK
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgpQF6HpK&urlhash=S1NW&mt=zx5dmErnEexy2J5fZk4qP9QlOgHaeA5TBi3jzCAWfmVWeI3qf4hnb9fbxxJ4xGfKjl7I6-6b3Bi-_xEjMmXZ0brZaIoafeShQvshUT51IuFOhcegIDfcJnTyLkWJl1_orNZrLsylIthqOFV-lmXAQIWHTju2iC353mDOiMGkc-JA1NKdua44tRqs2vsuTe0&isSdui=true
+Poster URL: https://www.linkedin.com/in/abhishek-sen-1545bb246
+
+BeineX is Hiring: Data Engineers | India & UAE
+Looking to take your Data Engineering career to the next level?
+BeineX is hiring skilled Data Engineers to join its growing team.
+Position: Data Engineer
+Experience: 2–4 Years
+Location: India & UAE
+Employment: Full-Time, Permanent
+Joining: Immediate or within 30 days
+Key Skills Required:
+* Azure Data Factory (ADF)
+* Azure Databricks & Apache Spark
+* Microsoft Fabric
+* Python, Scala & PySpark
+* SQL & Snowflake
+* ETL/ELT Pipeline Development
+* Azure Synapse Analytics
+* Data Warehousing & Data Modeling
+* Azure DevOps, GitLab & Jenkins
+* Docker & Kubernetes
+What makes this opportunity exciting?
+Work on modern cloud data platforms, develop scalable data pipelines, optimize data processing, and collaborate with experienced engineering teams.
+Apply Here:
+https://lnkd.in/gpQF6HpK
+Know someone who fits this role? Share this opportunity with them!
+Follow Abhishek Sen for daily job updates, internships, hiring alerts, and career opportunities.
+#Hiring
+#DataEngineer
+#AzureJobs
+#MicrosoftFabric
+#DataEngineering
+
+----------------------------------------------------------------------
+
+## Job 23: Data Engineer
+Job reference: a044627a292efcf47180adc0d7a3f432 (input record 340)
+Country/Location: 🚀 Hiring: Data Engineer | Charlotte, NC | Day 1 Onsite | 📍 Location: Charlotte, NC – Local NC and nearby-state candidates preferred (SC, GA, VA, TN).
+Source URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533612415607898112 | https://www.linkedin.com/groups/10545463/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533705659196895232 | https://www.linkedin.com/groups/10472901/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533612156945096704
+Email: Vipul@maintec.com
+Merged duplicate source records: 431:bacffbd8ea4adb29de96862f278c63a4, 453:5728bc21b1ef3554a0a73a62157120a9
+
+🚀 Hiring: Data Engineer | Charlotte, NC | Day 1 Onsite
+📍 Location: Charlotte, NC – Local NC and nearby-state candidates preferred (SC, GA, VA, TN).
+🏢 Work Mode: Day 1 Onsite
+💼 Employment: C2C / W2
+🤝 Interview: Face-to-Face (Mandatory)
+Email:
+Vipul@maintec.com
+Mandatory Skills:
+Strong hands-on experience in Python and/or Java
+Data Engineering and scalable data pipeline development
+Apache Spark / Apache Flink or similar frameworks
+Amazon Kinesis or real-time streaming technologies
+Oracle Database and SQL
+Amazon S3 APIs and object storage integration
+Schema validation, exception handling, and data quality monitoring
+Good to Have: Apache Iceberg, Parquet, NetApp Object Store.
+📩 Interested candidates, please share updated resumes at:
+Vipul@maintec.com
+Please share:
+Full Name & Current Location
+Total / Relevant Experience
+Python/Java Experience
+Spark/Flink & Kinesis Experience
+Oracle Experience
+Work Authorization
+Availability for Onsite & F2F Interview
+Priority for candidates local to NC and nearby states who can attend Day 1 onsite and face-to-face interviews.
+#Hiring
+#DataEngineer
+#Python
+#Java
+#ApacheSpark
+#ApacheFlink
+#AmazonKinesis
+#Oracle
+#AWS
+#CharlotteNC
+#C2C
+#W2
+#OnsiteJobs
+
+----------------------------------------------------------------------
+
+## Job 24: DATA ENGINEER
+Job reference: 797b1a021d207dc498bf5ac28a0b3c7d (input record 345)
+Country/Location: Location: | 100% Remote – USA
+Email: deepak.chaudhary@deltassi.com
+Poster URL: https://www.linkedin.com/in/deepakchaudhary15
+
+🚀
+URGENT HIRING: PALANTIR FOUNDRY DATA ENGINEER
+We are looking for an experienced
+Palantir Foundry Data Engineer
+for an exciting opportunity with
+WWT (World Wide Technology)
+.
+📍
+Location:
+100% Remote – USA
+💼
+Engagement:
+C2C
+💰
+Rate:
+$70/hr
+⏳
+Duration:
+6+ Months
+🛂
+Visa:
+No restrictions – All visa types accepted.
+🔹 Must-Have Technical Skills:
+Hands-on experience with
+Palantir Foundry
+.
+Strong knowledge of
+SQL, Python, and PySpark
+.
+Experience with Foundry Ontology and ontology-driven application development.
+Building and maintaining data pipelines and transformations.
+Experience with Foundry tools:
+Workshop, Map, and Slate
+.
+Git / Bitbucket and CI/CD tools (Jenkins, CodeBuild, CodePipeline).
+Platform monitoring and alerting experience.
+🔹 Key Responsibilities:
+Develop and maintain Foundry applications and Ontology Objects.
+Build data pipelines and transform datasets.
+Partner with business SMEs to deliver data and analytics solutions.
+Support application enhancements, documentation, and optimization.
+Participate in Agile/Scrum delivery activities.
+⭐
+Ideal Candidate:
+A hands-on Foundry Data Engineer who can combine data engineering, ontology modeling, and Foundry application development.
+📩
+Bench Sales Teams & Staffing Partners – Let's Connect!
+Please share your matching C2C candidates directly at:
+📧
+deepak.chaudhary@deltassi.com
+Include the candidate's updated resume, current location, visa status, availability, and expected rate.
+Immediate submissions preferred!
+#Hiring
+#C2CJobs
+#PalantirFoundry
+#FoundryDeveloper
+#DataEngineer
+#Python
+#PySpark
+#SQL
+#DataEngineering
+#RemoteJobs
+#WWT
+#BenchSales
+#StaffingPartners
+
+----------------------------------------------------------------------
+
+## Job 25: Data Engineer
+Job reference: d60f0c654bd8ccd78d59e5dee5eecba1 (input record 347)
+Country/Location: 📍 Location: Remote (Work From Home)
+Email: ujna@alliedhrm.com
+Poster URL: https://www.linkedin.com/in/ujna-anwar-780932187
+
+📢 We're Hiring: Data Engineer (Azure / Oracle)
+📍 Location: Remote (Work From Home)
+🇮🇳 Eligibility: Only Indian candidates can apply
+📅 Duration: 6 Months – Extendable
+💼 Experience:
+We are looking for skilled Data Engineers with expertise in Azure Cloud, Azure Data technologies, and Oracle to work on data engineering and architecture-related requirements.
+Key Skills & Requirements:
+✅ Agile
+✅ Azure Cloud
+✅ Azure Data
+✅ Data Architecture
+✅ Databricks
+✅ Data Governance
+✅ Azure Data Factory (ADF)
+✅ SQL
+📩 Interested candidates: Please share your updated CV via direct message or email to
+ujna@alliedhrm.com
+#Hiring
+#DataEngineer
+#AzureData
+#AzureCloud
+#AzureDataFactory
+#Databricks
+#DataArchitecture
+#DataGovernance
+#SQL
+#RemoteJobs
+#WorkFromHome
+#IndiaJobs
+
+----------------------------------------------------------------------
+
+## Job 26: DATA ENGINEER
+Job reference: d6f9b67474c90d078abddf8bb26507b0 (input record 348)
+Country/Location: 📍 Location: Phoenix, AZ | 🏢 Work Mode: Onsite
+Source URL: https://www.linkedin.com/groups/99563/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533605229141835776 | https://www.linkedin.com/groups/14221126/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533604872567349250
+Email: Kowsalya@infowaygroup.com
+Phone: 9258352129
+Merged duplicate source records: 357:5d90eaf8b83dad642a76fe54b9782d62
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚨 WE ARE HIRING – DATA ENGINEER (DATABRICKS) 🚨
+📍 Location: Phoenix, AZ
+🏢 Work Mode: Onsite
+💼 Experience: 3–6+ Years
+Visa: H1B / GC / USC
+🏢 Client Requirement: Only candidates with previous Walmart experience
+🔹 Key Responsibilities:
+Design, develop, and optimize scalable batch and streaming data pipelines.
+Build ETL/ELT pipelines using PySpark, Spark SQL, and Delta Lake.
+Develop data ingestion solutions from databases, APIs, files, and streaming sources.
+Orchestrate workflows using Databricks Workflows and Delta Live Tables (DLT).
+Deliver reliable and governed datasets for Analytics, BI, and AI/ML workloads.
+🔹 Required Skills:
+Strong hands-on production experience with Databricks.
+Apache Spark, PySpark, Spark SQL, and Delta Lake.
+Delta Live Tables (DLT) and Databricks Workflows.
+Unity Catalog and Lakehouse Architecture.
+Strong Python and SQL skills.
+Experience with AWS (S3, Glue, IAM) or Azure (ADLS Gen2, Data Factory, Entra ID, Key Vault).
+Git and CI/CD pipelines.
+Knowledge of dimensional and relational data modeling.
+⭐ Good to Have:
+Databricks Certified Data Engineer Associate or Professional certification.
+📩 Interested candidates, please share your updated resume.
+📧 Email:
+Kowsalya@infowaygroup.com
+📞 Contact: 9258352129
+⚠️ Note: Previous Walmart experience is mandatory.
+Please share or refer suitable candidates!
+#Hiring
+#DataEngineer
+#Databricks
+#PySpark
+#ApacheSpark
+#SparkSQL
+#DeltaLake
+#AWS
+#Azure
+#DataEngineering
+#PhoenixAZ
+#WalmartExperience
+#H1B
+#GreenCard
+#USC
+#ContractJobs
+#Infoway
+
+----------------------------------------------------------------------
+
+## Job 27: DATA ENGINEER
+Job reference: 32c8a22a83c2356ae26e00c1b54e3c98 (input record 349)
+Country/Location: Location: | Remote
+Email: subbu@prajoshinc.com
+Poster URL: https://www.linkedin.com/in/subbuteppali
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚀
+WE ARE HIRING | DATA ENGINEER
+📌
+Position:
+Data Engineer
+📍
+Location:
+Remote
+⏳
+Duration:
+12+ Months Contract Position
+🔹
+Key Skills Required:
+Requirement:
+· We need a Data Engineer who can build, optimize, and operate modern data pipelines and transformation frameworks across Snowflake, dbt, Python, orchestration, cloud infrastructure, APIs, event-driven ingestion, security, cost management, and data quality.
+· This role should be hands-on. The candidate must be able to design and build reliable pipelines, troubleshoot production issues, optimize cost/performance, and partner with analytics engineers and architects.
+·
+Candidates must have at least 3-5 years of recent experience in Property & Casualty (P&C) insurance.
+📩
+Interested candidates:
+Share your resume at
+subbu@prajoshinc.com
+#Hiring
+#DataEngineer
+#DataEngineering
+#Snowflake
+#dbt
+#Python
+#InsuranceJobs
+#PropertyAndCasualty
+#PAndCInsurance
+#RemoteJobs
+#ContractJobs
+
+----------------------------------------------------------------------
+
+## Job 28: Data Engineer
+Job reference: 623c9d217bf077d8c1ec558eaf7f9a24 (input record 350)
+Country/Location: CANDIDATES BASED IN USA ONLY | 📍 Location: USA (Remote / Hybrid / Onsite, project-dependent)
+Email: jatinsarmall3@gmail.com
+Poster URL: https://www.linkedin.com/in/jatin-sarmal-8a840a452
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+🚨 IMMEDIATE HIRING | Data Engineer | USA
+CANDIDATES BASED IN USA ONLY
+📍 Location: USA (Remote / Hybrid / Onsite, project-dependent)
+📅 Duration: Contract / Long-Term Project
+💼 Employment Type: W2 | C2C | Contract
+⚡ Start Date: ASAP
+Passionate about big data pipelines and analytics? We are seeking talented Data Engineers to build, optimize, and maintain scalable data architectures.
+✅ Required Skills
+✔️ Python / Scala / Java
+✔️ Advanced SQL
+✔️ Apache Spark / PySpark
+✔️ ETL / ELT pipeline development
+✔️ Cloud Data Warehouses (Snowflake / Redshift / BigQuery)
+✔️ AWS / Azure data services
+⭐ Preferred Skills
+✔️ Apache Airflow
+✔️ Kafka / Kinesis (Real-time streaming)
+✔️ Databricks
+✔️ Data modeling & governance
+✔️ Agile / Scrum
+📩 Apply by sending your resume to:
+jatinsarmall3@gmail.com
+Visa status + Updated Resume
+#Connections
+#Hiring
+#DataEngineer
+#BigData
+#Python
+#Snowflake
+#PySpark
+#USAJobs
+#HiringNow
+
+----------------------------------------------------------------------
+
+## Job 29: Data Engineer
+Job reference: 8cb73328c406588a9b7c4b7d44e97a2c (input record 352)
+Country/Location: Location: | San Jose, CA / Morrisville, NC 100% Onsite
+Email: balaji.t@galaxyitech.com
+Poster URL: https://www.linkedin.com/in/balaji-thanneeru-30543137a
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+Now Hiring: Data Engineer – Snowflake
+Location:
+San Jose, CA / Morrisville, NC 100% Onsite
+Position:
+Contract
+Required Skills:
+Strong hands-on experience with Snowflake, SQL, and Python.
+Experience developing and maintaining ETL/ELT pipelines.
+Strong knowledge of Data Warehousing and Data Modeling.
+Experience with Snowflake Streams, Tasks, and Snowpipe.
+Hands-on experience with Apache Airflow or equivalent orchestration tools.
+Cloud experience with AWS / Azure / GCP.
+Knowledge of Git, CI/CD, and workflow automation.
+Experience with data quality, monitoring, and performance optimization.
+📩
+Interested candidates:
+balaji.t@galaxyitech.com
+#Hiring
+#DataEngineer
+#Snowflake
+#SnowflakeDeveloper
+#PythonDeveloper
+#SQL
+#ETL
+#ELT
+#DataEngineering
+#DataWarehousing
+#DataModeling
+#ApacheAirflow
+#AWS
+#Azure
+#GCP
+#C2CJobs
+#ContractJobs
+#SanJoseJobs
+#MorrisvilleJobs
+#CaliforniaJobs
+#NorthCarolinaJobs
+#ITJobs
+
+----------------------------------------------------------------------
+
+## Job 30: Data Engineer
+Job reference: 3d49802e5c73ef4263847cc9cc64950e (input record 354)
+Country/Location: Location:
+Email: preity.m@apideltech.com
+Poster URL: https://www.linkedin.com/in/preity-meghani-87b614334
+
+🚀 Hiring: Data Engineer | Bangalore | Immediate Joiners Preferred
+We're looking for an experienced
+Data Engineer
+to join a high-impact data migration and cloud engineering project.
+📍
+Location:
+Bangalore
+💼
+Payroll Company:
+Apidel Technology
+📝
+Role:
+Data Engineer
+⏳
+Experience:
+3+ Years
+⚡
+Immediate Joiners Preferred
+Key Responsibilities
+✅ Design and develop end-to-end data migration pipelines using AWS services such as S3, Glue, Redshift, and Lambda.
+✅ Build scalable ETL/ELT pipelines for structured and unstructured data.
+✅ Develop optimized data models for analytics and downstream applications.
+✅ Collaborate with cross-functional teams to translate business requirements into technical solutions.
+✅ Implement data quality checks, monitoring, and automation for reliable data operations.
+✅ Perform deep-dive data analysis and create highly optimized SQL solutions.
+Required Skills
+✔ Strong programming experience in
+Python, Java, or Scala
+✔ Hands-on experience with
+SQL
+and data analysis
+✔ Experience in
+ETL development
+and data pipeline implementation
+✔ Strong knowledge of
+AWS services
+(S3, Glue, Redshift, Lambda)
+✔ Good understanding of
+Unix/Linux
+environments
+✔ Experience with
+Shell Scripting
+✔ Strong understanding of
+Data Warehousing
+and
+Data Modeling
+concepts
+Preferred Skills
+⭐ Experience with large-scale data migration projects
+⭐ Knowledge of Informatica, SSIS, or similar ETL tools
+⭐ Understanding of Star Schema and Snowflake Schema designs
+📩 Interested candidates can share their updated resume:
+preity.m@apideltech.com
+#Hiring
+#DataEngineer
+#AWS
+#Python
+#Java
+#Scala
+#SQL
+#ETL
+#DataEngineering
+#BangaloreJobs
+#CloudComputing
+#DataMigration
+#Redshift
+#Glue
+#Lambda
+#S3
+#ImmediateJoiner
+#ApidelTechnology
+#TechJobs
+#CareerOpportunity
+
+----------------------------------------------------------------------
+
+## Job 31: Data Engineer
+Job reference: 1b3a5b740ce66c6b603b96c7964999ed (input record 356)
+Country/Location: Location:
+Email: manaswi.v@clevanoollc.com
+Poster URL: https://www.linkedin.com/in/manaswi-vaddi-815770369
+
+🚀
+WE ARE HIRING: IBM CDC Administrator – Data Engineer / Data Integration
+We are looking for an experienced IBM CDC Administrator with strong expertise in Change Data Capture development, administration, configuration, and production support.
+📌
+Job Details
+Position:
+Data Engineer – Data Integration (CDC Admin)
+Experience:
+4+ Years
+Location:
+Navi Mumbai
+Qualification:
+BE / BTech / MTech
+Certification:
+IBM CDC Certification preferred
+🔍
+Key Skills & Requirements
+Technical Skills:
+4+ years of experience in IBM CDC development and support.
+Hands-on experience with IBM CDC versions 6.5 / 10.2 / 11.4.
+Strong knowledge of CDC 10.2 and 11.4.
+Experience with DB2, Oracle, ETL DataStage.
+Knowledge of AIX, Windows, Solaris, and Linux operating systems.
+Key Responsibilities:
+Perform IBM CDC installation and configuration on source and target systems.
+Create CDC instances and configure table and column mappings.
+Identify and troubleshoot supplementary logging issues at the source.
+Understand and configure required ports for CDC installation.
+Perform fix pack and software installations.
+Handle PMR support and troubleshoot CDC-related issues.
+Prepare impact analysis and effort estimations for change requests, enhancements, and system integrations.
+Provide development and production support for IBM CDC environments.
+Domain Experience:
+Banking
+Insurance
+🎯
+Ideal Candidate:
+An experienced IBM CDC professional with strong administration, installation, configuration, troubleshooting, and production support expertise.
+📩
+Interested candidates?
+Share your updated resume at
+manaswi.v@clevanoollc.com
+Know someone who matches this requirement? Tag them or share this opportunity!
+#Hiring
+#IBMCDC
+#CDCAdmin
+#DataEngineer
+#DataIntegration
+#IBMDataStage
+#DB2
+#Oracle
+#ETL
+#BankingJobs
+#InsuranceJobs
+#NaviMumbaiJobs
+#ITJobs
+#Recruitment
+
+----------------------------------------------------------------------
+
+## Job 32: DATA ENGINEER
+Job reference: 041121b1d17e6281987294b9e5522344 (input record 360)
+Country/Location: Location: | Phoenix, AZ (Onsite)
+Email: Tharshika@infowaygroup.com, pudhiya@infowaygroup.com
+Phone: 9258158079, 9255926160, 9252414895
+Poster URL: https://www.linkedin.com/in/tharshika-viswanathan-3293362a8 | https://www.linkedin.com/in/pudhiya-m-446a21244
+Merged duplicate source records: 359:2ec004a50f29fc8ee5a222a632ee8d17
+
+🚀
+WE ARE HIRING – DATA ENGINEER (DATABRICKS)
+📍
+Location:
+Phoenix, AZ (Onsite)
+💼
+Experience:
+3–6+ Years
+We are looking for an experienced
+Data Engineer with strong Databricks expertise
+to design, develop, and optimize scalable batch and streaming data pipelines on cloud-based Lakehouse platforms.
+🔹 Key Skills & Responsibilities:
+Strong hands-on experience with Databricks, Apache Spark, PySpark, and Spark SQL.
+Expertise in Python, SQL, Delta Lake, and Delta Live Tables (DLT).
+Experience building ETL/ELT batch and streaming data pipelines.
+Knowledge of Medallion Architecture (Bronze, Silver, Gold).
+Experience with Databricks Workflows and Unity Catalog.
+Hands-on experience with AWS (S3, Glue, IAM) or Azure (ADLS Gen2, Data Factory).
+Strong understanding of data modeling, performance optimization, and CI/CD.
+Exposure to Kafka, dbt, Terraform, and ML/AI data preparation is a plus.
+📩 Interested candidates, please share your updated resume:
+Email:
+pudhiya@infowaygroup.com
+Phone: (925)-241-4895 Ext 143
+Feel free to share this opportunity with your network!
+#Hiring
+#DataEngineer
+#Databricks
+#PySpark
+#ApacheSpark
+#Python
+#SQL
+#DeltaLake
+#DataEngineering
+#AWS
+#Azure
+#ETL
+#Lakehouse
+#PhoenixAZ
+#OnsiteJobs
+#USJobs
+#TechJobs
+#InfowayGroup
+
+----------------------------------------------------------------------
+
+## Job 33: Data Engineer
+Job reference: 9ac0d0d75a6f6db58a92eb34a0a72353 (input record 362)
+Country/Location: We're Hiring | Data Architect & Data Engineer | 100% REMOTE - USA | Location: REMOTE - USA
+Email: vamsi.k@creenosolutions.com, mani.p@creenosolutions.com, pavan.gorakk@gmail.com
+Poster URL: https://www.linkedin.com/in/vamsi-karumanchi-82394043b | https://www.linkedin.com/in/pavan-kumar-707641b3
+Merged duplicate source records: 314:66efaf861b7183aa37297fa1c82a22bc
+
+📢
+We're Hiring | Data Architect & Data Engineer | 100% REMOTE - USA
+We are actively looking for experienced
+Data Architects and Data Engineers
+for exciting opportunities supporting modern data platform initiatives.
+Location: REMOTE - USA
+🔹
+Position 1: Data Architect
+Strong hands-on experience with Snowflake, dbt, and Python.
+Expertise in modern data platform architecture and scalable data solutions.
+Experience with data modeling, orchestration, cloud infrastructure, and API/event-driven ingestion.
+Knowledge of data governance, security, data quality, and cost optimization.
+Ability to define architecture standards, guide engineering teams, review designs, and resolve production issues.
+Experience with AI-ready semantic and metadata foundations.
+🔹
+Position 2: Data Engineer
+Strong hands-on experience with Snowflake, dbt, and Python.
+Experience building, optimizing, and maintaining reliable data pipelines.
+Knowledge of orchestration, cloud infrastructure, APIs, and event-driven ingestion.
+Experience with data transformation, data quality, security, and cost/performance optimization.
+Ability to troubleshoot production issues and collaborate with architects and analytics engineering teams.
+🚨
+Mandatory Requirement for BOTH Positions:
+3–5+ years of recent hands-on experience in Property & Casualty (P&C) Insurance is mandatory.
+📌
+Candidate Location:
+Must be currently based in the USA.
+📩 Interested candidates, please share your updated resume at
+pavan.gorakk@gmail.com
+, mentioning the position you're applying for.
+Feel free to share this opportunity with your network or tag someone who might be a good fit!
+#Hiring
+#USAJobs
+#DataArchitect
+#DataEngineer
+#Snowflake
+#dbt
+#Python
+#DataEngineering
+#DataArchitecture
+#PCInsurance
+#PropertyAndCasualty
+
+----------------------------------------------------------------------
+
+## Job 34: Data Engineer
+Job reference: e25a30160dae5c33abe27a1d3a190f3f (input record 364)
+Country/Location: 📍 Location: Naperville, IL, USA only Locals
+Source URL: https://www.linkedin.com/groups/10472901/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533558207034630144
+Email: pranay@dvgts.com
+
+🚀 WE ARE HIRING | Data Engineer – Microsoft Fabric (Mid-Level)
+📍 Location: Naperville, IL, USA only Locals
+💼 Experience: 3–5 Years Only Locals
+📌 Employment Type: Contract only locals
+🛠️ Technology: Microsoft Fabric
+Visa: OPT,F1, Except H1B,GC
+📩 Interested candidates? Please share your updated resume to
+pranay@dvgts.com
+We are looking for a skilled Data Engineer with hands-on Microsoft Fabric experience to build and maintain enterprise data platforms, develop scalable data pipelines, and deliver trusted datasets for business intelligence and analytics.
+🔑 Key Skills & Responsibilities
+Microsoft Fabric – Data Factory, Lakehouse, Warehouse & Dataflows Gen2.
+Fabric Pipelines and Medallion Architecture (Bronze, Silver, Gold).
+Strong SQL, Python, PySpark & Spark SQL.
+Data Modeling – Star Schema, Fact & Dimension Tables, Kimball Methodology.
+Power BI Semantic Models and DAX.
+OneLake and Delta Tables.
+ETL/ELT Development and Enterprise Data Integration.
+Data Governance, Data Quality, Microsoft Purview, RLS & CLS.
+Git, Azure DevOps and CI/CD.
+⭐ Good to Have
+Oracle Fusion, Workday and Salesforce integration experience.
+Azure Synapse, Azure Data Factory or Databricks.
+Experience in Finance, Retail, Restaurant or Hospitality Analytics.
+Microsoft Certifications – DP-600 / DP-700.
+🎯 What We're Looking For
+3–5 years of experience in Data Engineering or Analytics Engineering.
+Strong hands-on experience building data solutions using Microsoft Fabric.
+Ability to develop scalable pipelines and governed Lakehouse/Warehouse solutions.
+Experience working with business stakeholders to deliver enterprise KPIs and reporting solutions.
+📩 Interested candidates? Please share your updated resume to
+pranay@dvgts.com
+🤝 Know someone who would be a great fit? Tag them or share this opportunity!
+#Hiring
+#DataEngineer
+#MicrosoftFabric
+#FabricDataEngineer
+#DataEngineering
+#Python
+#PySpark
+#SQL
+#PowerBI
+#Azure
+#MicrosoftAzure
+#DataFactory
+#Lakehouse
+#DataWarehouse
+#OneLake
+#DeltaLake
+#ETL
+#ELT
+#DataModeling
+#DataAnalytics
+#NapervilleJobs
+#IllinoisJobs
+#ContractJobs
+
+----------------------------------------------------------------------
+
+## Job 35: Data Engineer
+Job reference: 8c71f728fff207d96051a4cdb4fe60e7 (input record 365)
+Country/Location: Location: | Houston, TX (100% Onsite from Day 1)
+Email: nitin.raj@diverselynx.com
+Poster URL: https://www.linkedin.com/in/nitin-raj-2231b727b
+
+🚀
+Hiring: Data Engineer
+📍
+Location:
+Houston, TX (100% Onsite from Day 1)
+⏳
+Duration:
+Long-term Contract
+💰
+Bill Range:
+$55–65/hr
+Required Skills & Expertise:
+Strong hands-on experience with
+Databricks and Python
+(Transaction Intelligence).
+Full-stack development experience with
+React, Spring Boot, Python, and SQL/NoSQL
+.
+Experience with
+AWS databases and Oracle database products
+.
+📢
+Interested candidates:
+Are you an experienced Data Engineer looking for your next opportunity? If you have the required skills and are comfortable working onsite in Houston, TX from Day 1, share your updated resume, current location, and contact details.
+📩
+Send your resume:
+nitin.raj@diverselynx.com
+Qualified candidates are encouraged to apply!
+#Hiring
+#DataEngineer
+#Databricks
+#Python
+#AWS
+#Oracle
+#React
+#SpringBoot
+#HoustonJobs
+#ITJobs
+#LongTermContract
+
+----------------------------------------------------------------------
+
+## Job 36: Junior Data Engineer (post also lists Senior Data Engineer) | NovintiX
+Job reference: 60bf801de69a2cd651eaa5f43835af81 (input record 374)
+Country/Location: Location:
+Email: pavithra.ramesh@novintix.com
+Poster URL: https://www.linkedin.com/in/pavithra-r29
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+WE ARE HIRING | JUNIOR & SENIOR DATA ENGINEER
+NovintiX is looking for talented and passionate Data Engineers at Junior and Senior levels to join our growing team. We are seeking professionals with strong technical expertise in data engineering, cloud technologies, data integration, and large-scale data processing.
+📌
+Open Positions:
+Junior Data Engineer – 2–4 Years
+Senior Data Engineer – 6–8 Years
+📍
+Location:
+Coimbatore
+💻 Roles & Responsibilities
+Design, develop, maintain, and optimize scalable ETL/ELT data pipelines.
+Extract, transform, and load data from multiple structured and unstructured sources.
+Develop data processing solutions using Python, SQL, and PySpark.
+Build and maintain Data Lakes, Data Warehouses, and modern data platforms.
+Work with Azure/AWS cloud services for data storage, processing, and integration.
+Develop and manage data workflows using Azure Data Factory (ADF) and other orchestration tools.
+Perform data cleansing, transformation, validation, and quality checks to ensure data accuracy and consistency.
+Optimize SQL queries, data models, and pipeline performance.
+Implement data integration solutions and troubleshoot pipeline failures.
+Collaborate with cross-functional teams, including data analysts, architects, developers, and business stakeholders.
+Ensure data reliability, scalability, security, and governance across data platforms.
+Support deployment, monitoring, and maintenance of data engineering solutions.
+Contribute to technical documentation and follow data engineering best practices.
+🛠️ Required Technical Skills
+Strong proficiency in SQL and Python.
+Hands-on experience with PySpark / Apache Spark.
+Good understanding of ETL/ELT processes and data pipeline architecture.
+Experience with Azure or AWS cloud platforms.
+Knowledge of Azure Data Factory (ADF).
+Experience with Data Lakes, Data Warehouses, and data modelling.
+Understanding of data integration, transformation, and processing.
+Power BI / Tableau knowledge will be an added advantage.
+📩 Interested in exploring this opportunity?
+We would love to connect with professionals who are passionate about building scalable data solutions and working with modern data technologies.
+📧 Share your updated resume to
+pavithra.ramesh@novintix.com
+or DM me directly.
+Know someone who would be a great fit? Tag them or share this opportunity with your network!
+#WeAreHiring
+#DataEngineer
+#JuniorDataEngineer
+#SeniorDataEngineer
+#DataEngineering
+#Python
+#SQL
+#PySpark
+#Azure
+#AWS
+#ETL
+#DataAnalytics
+#CoimbatoreJobs
+#NovintiX
+#Hiring
+
+----------------------------------------------------------------------
+
+## Job 37: DATA ENGINEER
+Job reference: ad40442cbef1a1fb1223f24ef4d233bd (input record 376)
+Country/Location: Location:
+Email: priyanka@agilesquadinc.com
+Poster URL: https://www.linkedin.com/in/toodi-priyanka-reddy-96b628378
+
+🚨
+HIRING: DATA ENGINEER – GCP CERTIFICATION REQUIRED
+🚨
+We are looking for experienced
+Data Engineers
+with a valid
+Google Cloud Platform (GCP) Certification
+for exciting opportunities across the USA.
+🔹 Required Skills:
+Strong experience in Data Engineering
+Hands-on experience with Google Cloud Platform (GCP)
+Valid GCP Certification (Mandatory)
+Experience in data pipelines, ETL/ELT, and cloud data solutions
+Strong SQL and Python skills
+🔹 Visa Requirements:
+H1B
+H4 EAD
+GC EAD
+📍
+Location:
+USA
+📩 Interested candidates can share their updated resumes.
+Email:
+priyanka@agilesquadinc.com
+Agile Squad Inc. – Connecting Talent with Opportunities!
+#Hiring
+#DataEngineer
+#GCP
+#GoogleCloud
+#H1B
+#H4EAD
+#GCEAD
+#USITJobs
+#AgileSquadInc
+
+----------------------------------------------------------------------
+
+## Job 38: Azure Data Engineer | Role Overview We
+Job reference: e6655baf433f5d5a5637d11df8ba61c3 (input record 378)
+Country/Location: Location:(Hybrid) Bengaluru - Based Candidates Only
+Email: gayathirie@fragmadata.com
+Poster URL: https://www.linkedin.com/in/gayathiri-e15
+
+Azure Data Engineer (Microsoft Fabric)
+Experience: 3+ Years
+Location:(Hybrid) Bengaluru - Based Candidates Only
+Role Overview We are looking for an Azure Data Engineer with strong hands-on experience in Microsoft Fabric, PySpark, Azure Data Factory (ADF), Azure Databricks, and Azure Synapse Analytics to build and optimize scalable data pipelines and lakehouse architectures.
+Key Responsibilities
+Build and maintain ETL/ELT data pipelines using Azure Data Factory and Microsoft Fabric Data Pipelines.
+Develop scalable data transformations using PySpark and SQL in Azure Databricks and Fabric Notebooks.
+Design and manage Lakehouse and Data Warehouse solutions on Microsoft Fabric (OneLake) and Azure Synapse Analytics.
+Optimize Spark jobs, Delta tables, and data models (Medallion Architecture) for performance and cost efficiency.
+Must-Have Skills
+Strong proficiency in PySpark, Python, and SQL.
+Hands-on production experience with Microsoft Fabric (OneLake, Lakehouse, Data Warehouse).
+Proven expertise in Azure Data Factory, Azure Databricks, and Azure Synapse Analytics.
+Good understanding of Delta Lake, data modeling, and CI/CD (Azure DevOps/Git).
+To apply (Bengaluru-based candidates only), please respond to this invite or email your updated CV directly to
+gayathirie@fragmadata.com
+.
+#BengaluruJobs #BangaloreJobs #BengaluruTech #HybridJobs #BengaluruHiring #MicrosoftFabric #AzureDataEngineer #AzureDataFactory #AzureDatabricks #AzureSynapse #OneLake #DeltaLake #DataEngineering #DataEngineer #BigData #PySpark #ETL #DataLakehouse #DataWarehouse #Hiring #JobOpening #TechHiring #DataJobs #WeAreHiring
+
+----------------------------------------------------------------------
+
+## Job 39: Data Engineer
+Job reference: 50ce1fc1b04a81ab173dfe9926073348 (input record 380)
+Country/Location: 📍 Location: Chicago, IL, USA | 🏢 Work Mode: Onsite
+Source URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7533636891783536640
+Email: cpoojitha@asofttek.com
+
+🚀 We're Hiring | MS Fabric Data Engineer
+📍 Location: Chicago, IL, USA
+🏢 Work Mode: Onsite
+Job Description:
+We are looking for a skilled MS Fabric Data Engineer with hands-on experience in building and maintaining data pipelines and developing data solutions using Microsoft Fabric.
+Key Responsibilities:
+Develop and maintain data pipelines using Microsoft Fabric.
+Work with Fabric Lakehouse, Warehouse, and Dataflows Gen2.
+Build and manage ETL/ELT workflows.
+Develop data transformations using SQL and Python.
+Work with Microsoft Fabric Data Factory and pipelines.
+Integrate data from multiple sources.
+Ensure data quality and performance.
+Required Skills:
+Hands-on experience with Microsoft Fabric.
+Strong SQL and Python skills.
+Experience with ETL/ELT and data pipelines.
+Knowledge of Lakehouse and Data Warehouse concepts.
+Azure Data Services and Power BI knowledge is preferred.
+📩 Interested candidates, please share your updated resume along with current location and work authorization.
+Email:
+cpoojitha@asofttek.com
+#Hiring
+#MicrosoftFabric
+#DataEngineer
+#Azure
+#SQL
+#Python
+#ChicagoJobs
+
+----------------------------------------------------------------------
+
+## Job 40: Data Engineer
+Job reference: 759aa77a223d885e49caa51482116871 (input record 383)
+Country/Location: 📍 Mississauga, ON (1 day/week onsite - Thursdays)
+Poster URL: https://www.linkedin.com/in/esther-tanyan-734532203
+Merged duplicate source records: 388:a2edeefa509ded644a97f896095b3d94
+
+🚨 Hiring: Databricks Data Engineer
+📍 Mississauga, ON (1 day/week onsite - Thursdays)
+💰 Up to $65-88/hr INC
+📅 6-Month Contract (extension potential)
+⚡ Start Date: ASAP
+We're looking for a hands-on Data Engineer to support a major Dynamics 365 migration project. The ideal candidate will have strong experience building scalable data pipelines, data transformations, and working within modern lakehouse environments.
+Must-Haves:
+• Databricks (production environment experience)
+• PySpark & Python
+• Medallion Architecture (Bronze, Silver, Gold layers)
+• ETL/ELT pipeline development
+• Advanced SQL
+• Data transformation, validation, and quality checks
+• Experience with databases and lakehouses
+Nice to Have:
+Azure Data Factory (ADF), Azure cloud data services, enterprise-scale data environments.
+If you're interested, please reach out to me directly with your updated resume and the best contact number to reach you at.
+#Hiring
+#DataEngineer
+#Databricks
+#PySpark
+#SQL
+#Azure
+#AzureDataFactory
+#DataEngineering
+#ETL
+#ELT
+#Dynamics365
+#ContractJobs
+#TechJobs
+#MississaugaJobs
+
+----------------------------------------------------------------------
+
+## Job 41: Analytics Engineer | Ramboll
+Job reference: 50ad3f35baeb6389843a15292fa8b488 (input record 393)
+Country/Location: Work Location: Chennai, India
+Apply URL: https://lnkd.in/dKYGAtrT
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdKYGAtrT&urlhash=D3jR&mt=VQuCch-9yF931qvDa2Inv2HV6m1W3tO0gBCITu4Jez_yupIPnpA7X_lunkJDNlk6_ASYesq-LAO08IAVC1kuoWOe7PreuOo1OtROLBYj3ajqNoMcUHLRe1iqhKDgI_MctF55OsxGlgkrnZyLEhFwSoDUpiXIoqV6mN9vhGVjpiYZQoWxvxPOGCw5K3ST70E&isSdui=true
+Posted By: Ramboll
+Poster URL: https://www.linkedin.com/company/ramboll
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+Ramboll
+is hiring - Data & Analytics Engineer
+Work Location: Chennai, India
+Experience: Several Years (Data Analytics, BI Development, or Data Engineering)
+Key Skills: SQL, Power BI, Microsoft Fabric, SSIS, SSAS (Tabular), DAX, Data Modelling & Warehousing (OLAP/ETL), Query Performance Tuning.
+𝐀𝐩𝐩𝐥𝐲 𝐡𝐞𝐫𝐞:
+https://lnkd.in/dKYGAtrT
+Why Your Twenties Matter and How to Make the Most of Them Now -
+https://lnkd.in/dSsWryqK
+🏷️ Tag a Data Engineer, Analytics Engineer, or BI Developer in your network who would be interested in this opportunity!
+#Hiring
+#DataEngineer
+#Analytics
+#PowerBI
+
+----------------------------------------------------------------------
+
+## Job 42: Data Engineer
+Job reference: 363097b8a2191c9e4d29647c2bdd00c8 (input record 402)
+Country/Location: Location: | Work Mode:
+Email: Shalima@apptad.com
+Poster URL: https://www.linkedin.com/in/shalima-singh-1725071a0
+
+Hi Jobseekers!
+Hope you all are doing well!
+I’m currently looking for experienced professionals for a #
+Data Engineer – #Palantir Foundry
+opportunity.
+If you have hands-on experience in
+#Palantir
+Foundry and are exploring new opportunities, this could be a great fit for you!
+📌
+Job Details:
+🔹
+Role:
+Data Engineer-Palantir
+🔹
+Experience:
+3+ Years
+🔹
+Location:
+Hyderabad – Kokapet
+🔹
+Work Mode:
+Hybrid (3 Days Work from Office)
+🔹
+Notice Period:
+Immediate Joiners
+🔹
+Payroll:
+Apptad Technology
+🔹
+Interview Process:
+R1 – Virtual | R2 – Face-to-Face(Hyderabad-Kokapet)
+Key Skills Required:
+#Palantir
+Foundry – Ontology, Pipeline Builder, Foundry Code & Code Repositories
+#Python
+&
+#PySpark
+#TypeScript
+Functions & OSDK (Ontology SDK)
+Workshop & Slate
+Data Lineage, Governance & Access Controls
+Palantir AIP / AIP Assist
+We are looking for candidates with strong hands-on experience in developing data pipelines, managing Foundry Ontology, and building data-driven applications and workflows.
+📩
+Interested candidates can share their updated resumes at
+Shalima@apptad.com
+Please mention your current location and notice period while sharing your profile.
+If you know someone who might be a good fit, feel free to tag them or share this opportunity!
+#Hiring
+#DataEngineer
+#PalantirFoundry
+#Python
+#PySpark
+#HyderabadJobs
+#ImmediateJoiners
+#ApptadTechnology
+#AdvanceAutoParts
+#DataEngineering
+
+----------------------------------------------------------------------
+
+## Job 43: DATABRICKS ENGINEER
+Job reference: 72103d7e4181bf8aaaf1f86dde6b8b3b (input record 406)
+Country/Location: 📍 Location: New Jersey, USA
+Email: sachin@yptllc.com
+Poster URL: https://www.linkedin.com/in/sachin-lavaniya-572728346
+
+🚀 NOW HIRING! | DATABRICKS ENGINEER | NEW JERSEY, USA 🇺🇸
+Calling all experienced Databricks and Data Engineering professionals!
+We are looking for a skilled
+Databricks Engineer
+for an exciting opportunity in New Jersey.
+📍 Location: New Jersey, USA
+💼 Position: Databricks Engineer
+We are interested in professionals with strong hands-on experience in Databricks and modern data engineering technologies.
+Relevant expertise may include:
+Databricks
+Apache Spark
+PySpark
+Data Engineering
+Data Pipelines
+SQL
+Cloud Data Platforms
+📩
+HOW TO APPLY:
+Send your updated resume to:
+📧
+sachin@yptllc.com
+Subject Line:
+Databricks Engineer – NJ
+🔄 Help us reach the right talent by sharing this opportunity!
+#Hiring
+#DatabricksEngineer
+#Databricks
+#ApacheSpark
+#PySpark
+#SparkSQL
+#DataEngineer
+#DataEngineering
+#BigData
+#DataAnalytics
+#DataLakehouse
+#ETL
+#ELT
+#AzureDatabricks
+#AWS
+#GCP
+#SQL
+#Python
+#NewJerseyJobs
+#NJJobs
+#USITJobs
+#TechJobs
+#ITRecruitment
+
+----------------------------------------------------------------------
+
+## Job 44: DATA ENGINEER | Genpact
+Job reference: e72d94bf3cca80c32a53e780fc6c7868 (input record 409)
+Country/Location: Location: | Work Mode:
+Apply URL: https://lnkd.in/d5RGWN5j
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fd5RGWN5j&urlhash=qoxq&mt=lrYgblco2_DeU7W4I6sq0YkwqivZVYAo3wzevvz02BjtmaFzlt65Pa2F64bHo7YYK-Fx6csoYiHYFrvpGMgVx_uUTUtBlHYxOVUAZ4ILoOmCqPBqbhG8yfUntnw9pTa7qRZtDRqpHpTDca7zASf37MOux_IpBKXmPqjTqCSByFHzJYLyOoitUiAOcVQc30E&isSdui=true
+Poster URL: https://www.linkedin.com/in/jigar-joshi-92ab02267
+
+🚀
+WE'RE HIRING | DATA ENGINEER
+Looking for your next opportunity in Data Engineering? Here's a great opportunity to explore!
+🏢
+Company:
+Genpact
+💼
+Position:
+Data Engineer 4A
+📍
+Location:
+Bangalore, India
+🏠
+Work Mode:
+Hybrid
+⏳
+Employment Type:
+Full-Time
+🔹 Key Skills:
+Python & SQL
+PySpark
+Data Engineering
+ETL / ELT Pipelines
+Data Integration
+Databricks
+Data Processing & Transformation
+💡 What You'll Do:
+Build and maintain scalable data pipelines.
+Develop data integration solutions.
+Work with large datasets and optimize data workflows.
+Support data quality and engineering processes.
+📅
+Application Deadline:
+December 31, 2026
+👉
+Apply Directly Here:
+https://lnkd.in/d5RGWN5j
+📢 Interested candidates can apply directly through the official company career portal.
+Know someone who might be a good fit? Share this opportunity!
+#Hiring
+#DataEngineer
+#DataEngineering
+#Python
+#SQL
+#PySpark
+#Databricks
+#ETL
+#BangaloreJobs
+#ITJobs
+#TechCareers
+#CareerOpportunities
+
+----------------------------------------------------------------------
+
+## Job 45: PySpark Developer
+Job reference: 2af0f59b70b10882aa432c7a8c60d2af (input record 417)
+Country/Location: Location:
+Email: ashwathi@vulliinc.com
+Poster URL: https://www.linkedin.com/in/ashwathi-b-73381832b
+
+Hiring: Python / PySpark Developer
+Location:
+Charlotte, NC
+Employment Type:
+C2C
+Experience:
+8+ Years (Preferred)
+Required Skills:
+Strong hands-on experience in Python and PySpark.
+Apache Spark, Spark SQL, and distributed data processing.
+Strong SQL and complex query optimization skills.
+ETL/ELT data pipeline development.
+Large-scale data ingestion and transformation.
+Hadoop, Hive, and Databricks.
+AWS or Azure cloud platforms.
+Data warehousing and data modeling.
+Spark performance tuning and optimization.
+Data quality validation and production support.
+Git, CI/CD, and Agile methodologies.
+Interested candidates, please share your updated resume.
+Email:
+ashwathi@vulliinc.com
+C2C Vendors & Consultants Welcome!
+#Hiring
+#C2C
+#H1B
+#Python
+#PySpark
+#PythonDeveloper
+#PySparkDeveloper
+#ApacheSpark
+#SQL
+#ETLDeveloper
+#DataEngineer
+#DataEngineering
+#CharlotteNC
+#ITJobs
+#USITJobs
+
+----------------------------------------------------------------------
+
+## Job 46: Data Engineer | Adobe
+Job reference: 34521cfc99e7d750e521b2ac060bd183 (input record 425)
+Country/Location: Location: Bengaluru, India
+Apply URL: https://lnkd.in/gCYRiaSs
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgCYRiaSs&urlhash=Ynk4&mt=yaqfEF1eLwPzLJ3PZfzJJASzA2SCHoisHQOSK-6gqODftLg64l-PxMT9XEF2_nnsrcyxTXkQftL4M95Yu7OfvVoY7tisl_qyhp4dShq7NKSjup9wneXfgBsrfh9fnMHiZ1Yki53Wnf1pCYdBj9Y9UjwkpLQ_tE7G4MjMyKQxnDrW-JOvJYu3LszDi4qAG2o&isSdui=true
+Posted By: Adobe
+Poster URL: https://www.linkedin.com/company/adobe
+
+ADOBE IS HIRING | DATA ENGINEER | BENGALURU |
+Looking to take your Data Engineering career to the next level? This opportunity at Adobe deserves your attention.
+Adobe
+is looking for skilled Data Engineers to join its data engineering and BI team in Bengaluru, India.
+If you have strong
+SQL
+skills, hands-on Databricks experience, and a passion for building scalable data pipelines, this could be your next career move.
+JOB DETAILS
+Company:
+Adobe
+Position: Data Engineer
+Location: Bengaluru, India
+Industry: IT / Software
+KEY SKILLS REQUIRED
+SQL (Complex Joins, CTEs, Window Functions)
+Python and PySpark
+Databricks and Delta Lake
+ETL / ELT Pipeline Development
+Data Warehousing and Dimensional Modelling
+Azure or AWS
+Git and Data Quality Testing
+GOOD TO HAVE
+Power BI, Unity Catalog, SSAS, SSIS and Databricks Performance Tuning.
+WHY CONSIDER THIS OPPORTUNITY?
+Work with one of the world's leading technology companies, contribute to data-driven solutions, and collaborate with teams building impactful digital experiences.
+Apply here :-
+https://lnkd.in/gCYRiaSs
+Know someone with SQL, Python and Databricks experience?
+Share this opportunity with them. Your repost could help someone find their next career move.
+Follow
+Preksha Parashar
+for regular updates on:
+MNC Job Openings
+IT and Software Jobs
+Data Analyst and Data Engineer Roles
+Experienced and Fresher Opportunities
+Career and Internship Updates
+Save this post for later and share it with your professional network.
+#AdobeHiring
+#AdobeCareers
+#DataEngineer
+#DataEngineering
+#BangaloreJobs
+#SQLJobs
+#PythonJobs
+#PySpark
+#Databricks
+#ETL
+#DataAnalytics
+#ITJobs
+#SoftwareJobs
+#Hiring
+#CareerOpportunities
+
+----------------------------------------------------------------------
+
+## Job 47: Data Engineer
+Job reference: 16775a938f314d2a37227bd7904fe694 (input record 426)
+Country/Location: Location: | Current Location:
+Email: aparuchuri@primusglobal.com
+Poster URL: https://www.linkedin.com/in/anudeep-paruchuri-11408a127
+
+Hiring: Data Engineer (Microsoft Fabric & AI-Assisted Development)
+📍
+Location:
+Bangalore
+💼
+Experience:
+3-5 Years
+⚡
+Notice Period:
+Immediate Joiners Preferred
+🎓
+Qualification:
+Bachelor's Degree in Computer Science, Information Technology, Data Engineering, Analytics, or equivalent experience
+About the Role
+We are seeking a skilled
+Data Engineer
+with hands-on experience in
+Microsoft Fabric
+,
+Python
+, and
+SQL
+to support large-scale data migration and modernization initiatives. The ideal candidate will play a key role in migrating
+Alteryx workflows to Microsoft Fabric
+, leveraging AI-assisted development tools such as
+Microsoft Copilot
+and
+Claude Code
+to improve productivity and accelerate delivery.
+Key Responsibilities:
+✅ Analyze existing Alteryx workflows and understand business logic, transformation rules, dependencies, inputs, outputs, and validation requirements.
+✅ Migrate Alteryx workflows into Microsoft Fabric using Data Pipelines, Dataflows Gen2, Spark Notebooks, OneLake, and Delta Tables.
+✅ Utilize AI-assisted development tools such as Microsoft Copilot and Claude Code for code generation, documentation, optimization, and problem-solving.
+✅ Review, validate, troubleshoot, and optimize AI-generated code before deployment.
+✅ Develop and maintain scalable data engineering solutions using Microsoft Fabric services.
+✅ Perform data validation, reconciliation, testing, and issue analysis to ensure migration accuracy.
+✅ Collaborate with Business Systems Analysts (BSAs), business users, and technical stakeholders to gather and validate requirements.
+✅ Troubleshoot workflow failures and implement corrective actions.
+✅ Follow Git-based source control and development best practices.
+✅ Create technical documentation, migration logic, assumptions, dependencies, and implementation details.
+✅ Participate in Agile ceremonies, solution reviews, testing, deployment readiness activities, and user validation sessions.
+Required Skills:
+✔ Strong hands-on experience with
+Microsoft Fabric
+✔ Experience with: Data Pipelines,Dataflows Gen2,OneLake,Delta Tables / Delta Parquet
+Spark Notebooks
+✔ Strong programming skills in
+Python
+✔ Advanced
+SQL
+development and optimization skills
+✔ Experience in
+ETL/ELT
+, Data Quality, Data Validation, and Workflow Orchestration
+✔ Understanding of Lakehouse Architecture
+✔ Hands-on experience with
+Git
+✔ Experience using
+Microsoft Copilot
+,
+Claude Code
+, or other AI-assisted development tools
+✔ Ability to validate, optimize, and troubleshoot AI-generated code
+✔ Strong analytical and problem-solving skills
+✔ Excellent communication and stakeholder management skills.
+Preferred Background:
+✅ Data Engineering
+✅ Data Migration Projects
+✅ Microsoft Fabric Implementations
+✅ Alteryx Workflow Development/Migration
+✅ Analytics & Data Modernization Programs
+Why Join?
+🔹 Work on cutting-edge Data & AI transformation projects
+🔹 Gain hands-on exposure to Microsoft Fabric ecosystem
+🔹 Leverage AI-assisted development tools in real-world implementations
+🔹 Collaborate with global business and technology teams
+📩 Interested candidates can share their updated resume along with:
+aparuchuri@primusglobal.com
+Experience:
+Current CTC:
+Expected CTC:
+Notice Period:
+Current Location:
+#Hiring
+#DataEngineer
+#MicrosoftFabric
+#DataPipelines
+#DataflowGen2
+#OneLake
+#DeltaLake
+#DeltaTables
+#PythonDeveloper
+#SQLDeveloper
+#ETL
+#ELT
+#DataMigration
+#Alteryx
+#Analytics
+#MicrosoftCopilot
+#ClaudeCode
+#BangaloreJobs
+#ImmediateJoiners
+#TechHiring
+#DataEngineering
+#LinkedInJobs
+#HiringNow
+#ArtificialIntelligence
+#LakehouseArchitecture
+
+----------------------------------------------------------------------
+
+## Job 48: DATA ENGINEER
+Job reference: 5ebeb17906baa267dfe5026e857c21ec (input record 438)
+Country/Location: Location: | Work Mode:
+Email: ravinder.m@mlopssol.com
+Poster URL: https://www.linkedin.com/in/ravinder-mortha-648972226
+
+WE ARE HIRING | DATA ENGINEER | HYDERABAD
+Location:
+Hyderabad
+Work Mode:
+Hybrid
+Experience:
+4–7 Years
+Employment Type:
+Full-Time
+Key Skills Required:
+Strong proficiency in
+Scala and Apache Spark
+Hands-on experience with
+Big Data Engineering
+Experience with
+Apache Kafka and MapReduce
+Knowledge of
+Hadoop Ecosystem
+Experience with
+NoSQL Databases – Cassandra
+Strong programming, data structures and algorithms knowledge
+Excellent problem-solving, debugging and software design skills
+Data analytics and data mining experience is an added advantage
+Interested candidates can share their updated resumes:
+ravinder.m@mlopssol.com
+#Hiring
+#DataEngineer
+#Scala
+#ApacheSpark
+#BigData
+#Kafka
+#Hadoop
+#Cassandra
+#HyderabadJobs
+#ITJobs
+#TechHiring
+#MLOPSSolutions
+
+----------------------------------------------------------------------
+
+## Job 49: Data Engineer | P&G
+Job reference: 782e372d9bf24a63c9e5fe0ddb41e02d (input record 444)
+Apply URL: https://lnkd.in/g4EaaYBb
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fg4EaaYBb&urlhash=Phdi&mt=-yjBDp0YBZnYUwUV0Tub-b6HRWYe28tZTTURPulOi2tBInG2AT1JQH1jE8T1Oknf0AfYXdUS6hkm_99f0uJhnlwDVcKRIfbXbSFqPInq7I1dAT1iLXGVFn4fcm4O9KkLlsA33S67K3CYUWHkQcVqHtQTWzMNvzM0F-cNlZlkhARqHCNUVVAF63KWJ04p8Qs&isSdui=true
+Poster URL: https://www.linkedin.com/in/mo-akib-67173c378
+
+🚨 𝗣&𝗚 is hiring: 𝗗𝗮𝘁𝗮 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 for a new career opportunity!
+📌 𝗣𝗼𝘀𝗶𝘁𝗶𝗼𝗻: Data Engineer
+🎓 𝗤𝘂𝗮𝗹𝗶𝗳𝗶𝗰𝗮𝘁𝗶𝗼𝗻: Bachelor's / Master's Degree
+💼 𝗘𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲: Freshers / Experienced
+📍 𝗟𝗼𝗰𝗮𝘁𝗶𝗼𝗻: India
+If you have strong 𝗽𝗿𝗼𝗯𝗹𝗲𝗺-𝘀𝗼𝗹𝘃𝗶𝗻𝗴 𝘀𝗸𝗶𝗹𝗹𝘀 and knowledge of 𝗣𝘆𝘁𝗵𝗼𝗻, 𝗦𝗤𝗟, 𝗮𝗻𝗱 𝗘𝗧𝗟 𝗽𝗶𝗽𝗲𝗹𝗶𝗻𝗲𝘀, this could be an opportunity worth exploring.
+Professionals who can build scalable data pipelines, manage large datasets, and collaborate effectively with teams are encouraged to apply.
+💼 𝗧𝘆𝗽𝗲: Full-time
+👥 𝗘𝘅𝗽𝗲𝗿𝗶𝗲𝗻𝗰𝗲 𝗟𝗲𝘃𝗲𝗹: Freshers & Experienced
+🔗 𝗔𝗽𝗽𝗹𝘆 𝗛𝗲𝗿𝗲:
+https://lnkd.in/g4EaaYBb
+💬 𝗜𝗻𝘁𝗲𝗿𝗲𝘀𝘁𝗲𝗱 𝗶𝗻 𝘁𝗵𝗶𝘀 𝗼𝗽𝗽𝗼𝗿𝘁𝘂𝗻𝗶𝘁𝘆? 𝗙𝗼𝗹𝗹𝗼𝘄 & 𝗖𝗼𝗺𝗺𝗲𝗻𝘁 “𝗜𝗡𝗧𝗘𝗥𝗘𝗦𝗧𝗘𝗗” below! 👇
+🔁 𝗦𝗮𝘃𝗲 & 𝗦𝗵𝗮𝗿𝗲 — this opportunity might help someone find their next role.
+#PG
+#ProcterAndGamble
+#DataEngineer
+#DataEngineering
+#Hiring
+#JobAlert
+#FreshersJobs
+#JobsIndia
+#Python
+#SQL
+#ETL
+#CareerOpportunity
+
+----------------------------------------------------------------------
+
+## Job 50: Senior Data Engineer
+Job reference: 7d8d3af19edbdf54b5454d00829f501f (input record 455)
+Country/Location: Location: | Mountain View, CA (Hybrid)
+Email: khaleel.moghal@zapcg.com
+Poster URL: https://www.linkedin.com/in/moghalkhaleel
+
+🚀
+We're Hiring | Senior Data Engineer – Databricks & Agentic AI
+I'm looking for experienced
+Senior Data Engineers
+who are passionate about building scalable data platforms and enabling next-generation AI-powered applications.
+📍
+Location:
+Mountain View, CA (Hybrid)
+Key Skills & Technologies:
+Python, SQL, PySpark
+Databricks, Delta Lake, Databricks Lakeflow
+Semantic Data Modeling
+Knowledge Graphs & Contextual Graphs
+LangChain & LangGraph
+RAG, Embeddings & Vector Search
+Unity Catalog
+Langfuse & MLflow
+What we're looking for:
+✅ Strong hands-on experience in enterprise data engineering.
+✅ Experience building scalable ETL/ELT pipelines using Databricks.
+✅ Understanding of semantic modeling and knowledge graphs.
+✅ Practical experience integrating enterprise data with AI/LLM applications.
+✅ Exposure to agentic AI workflows, RAG and observability.
+We're particularly interested in professionals who combine strong
+Data Engineering fundamentals with practical AI-agent integration experience.
+📩
+Interested candidates:
+Share your updated resume at
+khaleel.moghal@zapcg.com
+or connect with me via DM.
+If you know someone who would be a great fit, please share this opportunity or tag them in the comments.
+#Hiring
+#SeniorDataEngineer
+#Databricks
+#Python
+#PySpark
+#AgenticAI
+#LangChain
+#LangGraph
+#RAG
+#DataEngineering
+#GenerativeAI
+#OpenToWork
+
+----------------------------------------------------------------------
+
+## Job 51: Data Engineer
+Job reference: ea07634ae67e041ae086b2335be32865 (input record 456)
+Country/Location: 📍 100% Remote | ⏳ 12+ Months
+Email: bhoomika@vizoninc.com
+Poster URL: https://www.linkedin.com/in/bhoomikadimri106a5219
+
+🚀
+Hiring: Clinical Data Engineer
+📍 100% Remote | ⏳ 12+ Months
+Looking for an experienced Clinical Data Engineer with strong expertise in:
+AWS, PySpark, Databricks, Python, Snowflake & dbt
+End-to-end data engineering pipelines
+API integrations and data ingestion frameworks
+Clinical trials, eCRF & EDC systems
+GxP, CSV, CDISC, CDASH & SDTM standards
+CRO, laboratory & vendor data integrations
+#Hiring
+#ClinicalDataEngineer
+#AWS
+#PySpark
+#Databricks
+#ClinicalTrials
+#RemoteJobs
+Please share your updated resume at
+bhoomika@vizoninc.com
+
+----------------------------------------------------------------------
+
+## Job 52: Data Engineer
+Job reference: e9d187dda2166d740938e7835aeb2f7e (input record 458)
+Country/Location: 📍 Work Setup: Remote / Hybrid, USA
+Email: mujahid0601m@gmail.com
+Poster URL: https://www.linkedin.com/in/shaik-mujahid-hussain
+
+🛠️ NOW HIRING | Data Engineer | USA-Based Talent
+Build reliable data pipelines that power analytics and AI.
+📍 Work Setup: Remote / Hybrid, USA
+🇺🇸 Who Can Apply: Candidates currently residing in the United States
+💼 Job Type: Full-Time / Contract
+🗓️ Joining: Immediate
+🔧 Must-Have Skills
+- Advanced SQL and data modeling
+- Python or Scala
+- ETL / ELT pipeline development
+- Apache Spark and Airflow
+- Git and GitHub
+✨ Bonus Points
+- Snowflake, Databricks, or BigQuery
+- Kafka and streaming data
+- Cloud platforms (AWS, Azure, GCP)
+📌 Please Note
+- Open only to candidates currently residing in the USA.
+- Direct candidate applications only. No third-party or bench submissions.
+📩 Apply Now: Send your updated resume to
+mujahid0601m@gmail.com
+⚡ Fast interviews. Quick onboarding.
+#DataEngineer
+#DataEngineering
+#SQL
+#Spark
+#Airflow
+#NowHiring
+#USAJobs
+#ITJobs
+#OPTJobs
+#STEMOPT
+#RemoteJobs
+
+----------------------------------------------------------------------
+
+## Job 53: Data Engineer
+Job reference: 44044cc2d9341f8892a8f676b6a42958 (input record 460)
+Country/Location: Location: | Malvern, PA (Hybrid)
+Email: nitu@trianotechnologies.com
+Poster URL: https://www.linkedin.com/in/nitu-nag-b17a9b428
+
+🚀
+Hiring: Data Engineer – 2 Openings
+📍
+Location:
+Malvern, PA (Hybrid)
+📝
+Assessment Required
+All Visa except H1b
+C2C role
+Required Skills:
+Strong experience in Data Engineering & ETL development
+AWS: Glue, S3, Redshift, ECS, Lambda, Step Functions
+Python, PySpark & Apache Spark
+Strong SQL development skills
+AWS Cloud services: IAM, CloudWatch, CloudFormation, Secrets Manager
+Data integration, data quality & integrity
+CI/CD (GitHub), testing & automation
+Looking for experienced Data Engineers with strong hands-on AWS, Spark, PySpark, Python, and SQL skills.
+📩 Interested candidates, please share your updated resume via DM.
+Email.
+nitu@trianotechnologies.com
+
+----------------------------------------------------------------------
+
+## Job 54: Data Engineer
+Job reference: 6249fa2ef0de49398b03a69bf4bec345 (input record 461)
+Posted By: Cutshort
+Poster URL: https://www.linkedin.com/company/cutshort
+
+Build the data foundations that power critical business decisions.
+We're hiring a Data Engineer to design and develop scalable ETL/ELT pipelines, build data ingestion frameworks, and optimize large-scale data processing jobs using PySpark and Spark SQL. You'll work with dbt for transformation models, dimensional data modeling, and orchestration tools like Airflow.
+We're looking for hands-on expertise in Dataiku DSS, advanced SQL, Python, and cloud platforms like AWS. Experience with Databricks, Snowflake, or Redshift is key. Join us to deliver reliable data solutions.
+Apply now via
+Cutshort
+.
+#DataEngineer
+#ETL
+#PySpark
+#dbt
+#AWS
+Cutshort
+
+----------------------------------------------------------------------
+
+## Job 55: Databricks Engineer
+Job reference: efab4a0d012645c61057b493af371455 (input record 462)
+Country/Location: Location: Pune / Chennai | Work Mode: Hybrid
+Posted By: Cyrino
+Email: careers@cyrino.com
+Poster URL: https://www.linkedin.com/company/cyrino
+
+🚀 We're Hiring: Databricks Engineer!
+Are you passionate about building scalable data platforms and working with modern data engineering technologies? We're looking for an experienced Databricks Engineer to join our growing team!
+Position: Databricks Engineer
+Experience: 4–8 Years
+Location: Pune / Chennai
+Work Mode: Hybrid
+Key Skills Required:
+Databricks, Apache Spark & PySpark
+SQL / SQL Server
+Delta Lake & Lakehouse Architecture
+ETL/ELT Pipeline Development
+Medallion Architecture (Bronze, Silver & Gold)
+Databricks Workflows, DLT & Unity Catalog
+Spark Optimization & Structured Streaming
+Exposure to AWS services such as AWS Glue, S3 & Redshift
+What We're Looking For:
+Strong data engineering and problem-solving skills.
+Experience handling large-scale enterprise data workloads.
+Understanding of AI/ML data preparation requirements.
+Ability to collaborate with cross-functional teams.
+📩 Interested candidates can share their updated resumes at
+careers@cyrino.com
+Cyrino
+Libin David S.
+Dhanya Anup
+Charles Selvaraj L
+Sandhya M
+Caroline J
+Asmita Landge
+Ahmed Sayyed
+Join us and be part of building next-generation data solutions!
+#Hiring
+#DatabricksEngineer
+#DataEngineering
+#Databricks
+#ApacheSpark
+#PySpark
+#AWS
+#ETL
+#DataJobs
+#PuneJobs
+#ChennaiJobs
+#Cyrino
+
+----------------------------------------------------------------------
+
+## Job 56: Data Engineer
+Job reference: f0fffa33b735c3e0569d60b330adee4c (input record 463)
+Country/Location: Location : Gurgaon (Onsite ) | Current Location
+Poster URL: https://www.linkedin.com/in/bhavisha-talentacquisition
+
+🚀 WE'RE HIRING | DATA & ANALYTICS PROFESSIONALS
+Multiple exciting opportunities with a leading organisation!
+Experience : 2–5 Years
+Location : Gurgaon (Onsite )
+Open Positions:
+🔹 Data Engineer – PySpark & Databricks
+🔹 ML Ops Engineer
+🔹 Data Analyst – SQL, Python & Power BI
+Preferred:
+Candidates from Tier 1/2/3 institutes
+Immediate to 30-day notice period preferred (up to 60 days considered)
+⚡ Fast-track interview process with direct interviews and potential same-day offers.
+📩 Interested candidates can share their updated resumes via DM along with:
+Total Experience
+Current Location
+Current & Expected CTC
+Notice Period
+#Hiring
+#DataEngineering
+#PySpark
+#Databricks
+#Python
+#SQL
+#MLOps
+#PowerBI
+#DataAnalytics
+#BFSIJobs
+
+----------------------------------------------------------------------
+
+## Job 57: Data Engineer
+Job reference: af8add7802d0803fe90ae212b35a8ee2 (input record 467)
+Country/Location: 📍 Location: Austin, TX
+Email: nc.jpitstaffing@gmail.com
+Poster URL: https://www.linkedin.com/in/naman-chandra-41226a414
+
+🚀 WE ARE HIRING!
+💼 Position: Data Engineer
+📍 Location: Austin, TX
+🔹 Job Description:
+Build and maintain scalable data pipelines and ETL processes. Work with large datasets, cloud platforms, and data processing tools to support reliable data integration and analytics.
+🔹 Key Responsibilities:
+- Design and develop data pipelines and ETL workflows.
+- Build and maintain data warehouses.
+- Integrate data from multiple sources.
+- Optimize data processing and storage performance.
+- Ensure data quality, accuracy, and reliability.
+- Collaborate with data analysts and engineering teams.
+🛠️ Key Skills:
+Python | SQL | Apache Spark | ETL | AWS | Azure | Snowflake | Databricks | Airflow | Data Warehousing | Git
+📩 Interested candidates can share their resumes at:
+📧
+nc.jpitstaffing@gmail.com
+#DataEngineerJobs
+#DataEngineering
+#PythonJobs
+#SQLJobs
+#STEMJobs
+#STEMOPT
+#USJobs
+
+----------------------------------------------------------------------
+
+## Job 58: Lead Data Engineer
+Job reference: 1526eea87698019c86a37f56c2b3a2cb (input record 473)
+Email: tapathi@learnbeyondconsulting.com
+Poster URL: https://www.linkedin.com/in/thapathi-gadi-b47064170
+
+We’re hiring a
+Lead Data Engineer
+in
+Los Angeles, CA
+to design and own scalable Lakehouse architectures and production-grade ETL/ELT pipelines using Redshift/Databricks, PySpark, Airflow, and dbt.
+If you have strong Python, SQL, Iceberg/Delta Lake, and data observability expertise.
+Please share your resume:
+tapathi@learnbeyondconsulting.com
+#Hiring
+#LeadDataEngineer
+#LosAngelesJobs
+#DataEngineering
+#Databricks
+#Redshift
+#dbt
+#ApacheAirflow
+#PySpark
+#Lakehouse
+
+----------------------------------------------------------------------
+
+## Job 59: Senior Data Engineer
+Job reference: d577a18cb2190f54db7258c5881dc16d (input record 475)
+Country/Location: Remote
+Email: sagar@momentousa.com
+Poster URL: https://www.linkedin.com/in/naveensagarns
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+Hiring: Senior Data Engineer – Snowflake Cortex & AWS Bedrock #W2
+Senior Data Engineer
+Remote
+Contract: On W2 No C2C
+Looking for an experienced professional with expertise in Snowflake, Snowflake Cortex, AWS Bedrock, and AWS Cloud to support Data & GenAI platforms.
+Key Skills:
+Snowflake & Snowflake Cortex
+AWS Bedrock & GenAI
+AWS (S3, Lambda, IAM, ECS/EKS)
+Python, Shell Scripting & Terraform
+CI/CD, Monitoring & Observability
+Production Support, Incident Management & RCA
+📩
+Interested candidates:
+Please share your updated resume at
+sagar@momentousa.com
+or DM me directly.
+#Hiring
+#SeniorDataEngineer
+#Snowflake
+#AWS
+#Bedrock
+#GenAI
+#RemoteJobs
+#DataEngineering
+
+----------------------------------------------------------------------
+
+## Job 60: Big Data Engineer
+Job reference: 011a24733db524d7dc3fa2a639ab5b3c (input record 476)
+Apply URL: https://lnkd.in/gyWXuV5f
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgyWXuV5f&urlhash=hnlb&mt=kfglVjm1f0__6wUGo593JcvZ8A_FXc-YNkexLmAEg41xaip2PzDknmk7PkmaHxZZdGYgbmoihIJkNB4uGFOU1-LM0z_OFZZcU7pVmHfV920iM7tr18dgHnA-bm8U8tT-TDuf2MwrRhsbfAK7wp4KGjS7r7nR406ivxj56hAjNoDJVbqJlVFetUNOcBKK-S4&isSdui=true
+Poster URL: https://www.linkedin.com/in/n4nandubs
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+UST is Hiring | Big Data Engineer
+Are you experienced in
+AWS, Spark, Python/Scala, Airflow, and Big Data Engineering
+? Here's an opportunity to take your expertise to the next level.
+📍
+Bangalore / Hyderabad
+💼
+3–5 Years Experience
+Key Skills:
+🔹 AWS / AWS EMR
+🔹 Spark
+🔹 Python / Scala
+🔹 Apache Airflow
+🔹 SQL
+🔹 API Development
+🔹 Git & Jenkins
+🔹 CI/CD & Data Pipelines
+🔹 Generative AI / Agentic AI
+🔗
+Apply here:
+https://lnkd.in/gyWXuV5f
+#USTHiring
+#BigData
+#DataEngineer
+#DataEngineering
+#AWS
+#Spark
+#Python
+#ApacheAirflow
+#GenerativeAI
+#AgenticAI
+#BangaloreJobs
+#HyderabadJobs
+#TechJobs
+
+----------------------------------------------------------------------
+
+## Job 61: Data Engineer | At Tiger Analytics, we
+Job reference: 15ddd396299cda87729ea2610c0a36d1 (input record 484)
+Posted By: Dinesh Patnaik
+Email: varun.sunil@tigeranalytics.com
+Poster URL: https://www.linkedin.com/in/dinesh-patnaik-130035b2
+
+We’re Hiring: Senior Semantic Data Engineer | Tiger Analytics (4–9 Years of Experience)
+At Tiger Analytics, we are looking for a skilled Senior Semantic Data Engineer to design, build, and govern ontology-driven, AI-ready semantic layers that make enterprise data accessible, discoverable, and machine-readable. Sitting at the intersection of knowledge engineering, data architecture, and AI, this role bridges raw enterprise data with intelligent, context-aware AI systems.
+What You’ll Do:
+Architect and develop ontology-driven semantic layers, schemas, taxonomies, and knowledge graphs aligned to core business domains.
+Build end-to-end semantic pipelines—from data ingestion and ontology generation to predicate definition, semantic view creation, and automated validation.
+Integrate semantic layers with downstream AI/ML workflows, Large Language Models (LLMs), vector databases, and analytics platforms.
+Continuously benchmark, monitor, and optimize SPARQL and graph query performance at scale while championing semantic standards across teams.
+What We’re Looking For:
+Experience: 4–9 years of hands-on experience in ontology engineering, knowledge graph construction, and semantic web technologies (RDF, OWL, SPARQL, SHACL).
+Programming & Tooling: Strong proficiency in Python and/or Java, with practical experience using tools like Protégé, Apache Jena, RDFLib, Stardog, or Neo4j.
+AI & Data Ecosystems: Proven ability to connect semantic models with LLMs, vector/graph databases, and modern data platforms (Databricks, Snowflake) across AWS, Azure, or GCP.
+Mindset: Strong data modeling foundations paired with the ability to translate complex ontological concepts for both technical and business stakeholders.
+Interested in exploring this opportunity?
+We’d love to connect with professionals who have relevant experience and are passionate about building next-generation AI-driven data solutions.?
+Interested candidates can DM me or send your resume to Mail Id
+varun.sunil@tigeranalytics.com
+Dinesh Patnaik
+
+----------------------------------------------------------------------
+
+## Job 62: Senior Data Engineer
+Job reference: f943afab9271071bc4e8e9a9b15af23d (input record 486)
+Country/Location: is remote-first and offers benefits including medical insurance for you and your family, wellness and broadband allowances, paid certifications, and professional development support.
+Email: abhishekm@phdata.io
+Poster URL: https://www.linkedin.com/in/abhishek-m-b0154a13a
+
+We’re hiring a Senior Data Engineer to join the team at
+phData
+! If you enjoy solving complex data challenges and building production-ready cloud solutions, we’d love to hear from you.
+💼 Experience: 4–8 years
+What you’ll do:
+● Design, build, and deploy end-to-end data solutions and pipelines for enterprise clients.
+● Turn business needs into secure, scalable, high-performing data architectures and integration patterns.
+● Build reliable production solutions, with a focus on data quality, performance, security, and scalability.
+● Work closely with clients and cross-functional teams, including data engineers, software engineers, architects, and analytics teams.
+● Contribute to technical design discussions, code reviews, proof-of-concepts, and implementation workshops.
+● Create clear technical documentation, architecture diagrams, roadmaps, and operational runbooks.
+● Share knowledge with teammates and contribute to reusable tools, templates, and best practices.
+What we’re looking for:
+● 4–8 years of experience as a Software Engineer and/or Data Engineer, building and deploying production-grade data solutions.
+● Hands-on experience with AWS, Snowflake, and dbt (must-have skills).
+● Strong SQL skills, including writing, debugging, and optimizing complex queries.
+● Programming experience in Python and/or Scala for data processing, automation, or orchestration.
+● Experience delivering projects for clients, ideally in a consulting or professional services environment.
+● Clear communication skills and the ability to explain technical solutions to both technical and non-technical stakeholders.
+● A strong sense of ownership, a collaborative approach, and the ability to work effectively with distributed teams.
+● Good to have Experience with tools and technologies such as Spark, Kafka, Airflow, Fivetran, NiFi, Matillion, or cloud data services across AWS, Azure, GCP, or Databricks.
+● Experience with streaming, multiple data sources, and the full software development lifecycle is also a plus.
+Why join
+phData
+? Work with a collaborative global team on impactful data and AI projects, with opportunities to learn and grow.
+phData
+is remote-first and offers benefits including medical insurance for you and your family, wellness and broadband allowances, paid certifications, and professional development support.
+Interested? Send your resume to
+abhishekm@phdata.io
+, or tag someone who could be a great fit.
+#Hiring
+#SeniorDataEngineer
+#DataEngineering
+#AWS
+#Snowflake
+#dbt
+#RemoteJobs
+#IndiaJobs
+
+----------------------------------------------------------------------
+
+## Job 63: Senior Data Engineer | SHL
+Job reference: f30b6611b02aa78e7bac77d262858abe (input record 490)
+Posted By: SHL
+Poster URL: https://www.linkedin.com/company/shlglobal
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+What if your next role turned data into something that helps people find work they are great at?
+SHL
+is hiring a Senior Data Engineer. If you enjoy building reliable pipelines and want your work to have real-world impact, take a look. Equivalent experience from other industries is welcome.
+#SHL
+#CareersAtSHL
+#SeniorDataEngineer
+Atul Bansal
+Neha M.
+Varsha Sharma
+Gargi Geetanjali Singh
+Sahil Bhatia
+Prayag Khandelwal
+Nitish Lal Chandani
+Aniket Chaubey
+
+----------------------------------------------------------------------
+
+## Job 64: Data Engineer | Citi
+Job reference: df150bc298c92f0ca564c2a4ce6e53a7 (input record 492)
+Country/Location: 🎯 Location: Chennai, Tamil Nadu, India
+Apply URL: https://lnkd.in/gWY6QdRY
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgWY6QdRY&urlhash=LJtX&mt=OpWdw9KucAvJYRcQj7w850816dZvt1OnJJgeccfgsm7xMhQsLna--Ib5x0wzMa8wzH9BrXMX7NN9UGktShCrwiBcSsDT2RAMyGVrw33bJhU9jT3pJURHPav8kGI2uwQuPDEq2ID93L3K4pvgygsELX9S3_CjI6Wqq6JNFsupcF3OFiv3z-f73D5X05NZtuU&isSdui=true
+Posted By: Citi
+Phone: 261001065
+Poster URL: https://www.linkedin.com/company/citi
+
+Citi
+is hiring 🚀
+🎯 Role: Data Engineer - Big Data Technologies
+🎯 Location: Chennai, Tamil Nadu, India
+🎯 Job ID: 261001065
+🎯 Experience: 2-4 yrs
+🎯 Apply here:
+https://lnkd.in/gWY6QdRY
+➕
+Lovee Kumar
+for more verified job updates
+#citi #Hiring
+#dataengineer #opportunity #JobsIndia
+
+----------------------------------------------------------------------
+
+## Job 65: Sr. Snowflake Data Engineer
+Job reference: dc4ba9828937ccbe7b58857de7f43f18 (input record 505)
+Country/Location: #Hiring: Sr. Snowflake Data Engineer : Canada – Remote
+Email: Shreyash@sibitalent.com
+Phone: 9727840071
+Poster URL: https://www.linkedin.com/in/shreyashupadhyaya
+
+#Hiring: Sr. Snowflake Data Engineer : Canada – Remote
+We are looking for an experienced
+Sr. Snowflake Data Engineer
+Must have
+#
+Snowflake,
+#Advanced
+SQL,
+#Python
+,
+#ETL
+/ELT, Data Pipelines, Apache Airflow, Azure Data Factory, dbt, AWS/Azure/GCP, Data Modeling & Data Governance.
+Please share your resume at
+Shreyash@sibitalent.com
+/
+972-784-0071
+#Hiring
+#Snowflake
+#SnowflakeDeveloper
+#DataEngineer
+#SeniorDataEngineer
+#SQL
+#Python
+#ETL
+#ELT
+#DataEngineering
+#CanadaJobs
+#RemoteJobs
+#ContractJobs
+#FullTimeJobs
+#FTE
+
+----------------------------------------------------------------------
+
+## Job 66: Data Engineer
+Job reference: 9bce8f37b148baa8a4d1db933cd402dc (input record 513)
+Country/Location: USA Urgent Hiring: Only USC | GC : Data Engineer (5 Openings) | Data Scientist (5 Openings) : Remote with Travel
+Apply URL: https://www.mastechdigital.com
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fwww%2Emastechdigital%2Ecom&urlhash=BrKu&mt=74LVn1OGz6G2LRaQ7EnTlQepv_df8Hsj5j3DzB6odVzFIpGX4ScqQ2cRqOXFt-hpUuyryAQctX0Gc6cIxvQCgP9mqNe7Mjz5MqRnOQCPmUtuQs_rg_KiJvIuNBNGESw1i9JG3iVBo97aDuceepAEyEdxf0mwjj5sroIDqJ-41JGrQb8&isSdui=true
+Email: kaushal.kishore1@pyramidci.om
+Poster URL: https://www.linkedin.com/in/kaushal-kishore-b0b71a31
+
+USA Urgent Hiring: Only USC | GC : Data Engineer (5 Openings) | Data Scientist (5 Openings) : Remote with Travel
+Required Skills:
+Data Engineer: Python, Java, Scala, Hadoop (Bigdata) and Spark
+Data Scientist: Python and Scala
+Connect @
+kaushal.kishore1@pyramidci.om
+#Urgenthiring
+#USAjobs
+#Datascientist
+#Dataengineer
+#remotejobs
+#pyramidconsulting
+#Celsior
+#Bigdataengineer
+#AIMLEngineer
+#Hadoopengineer
+
+----------------------------------------------------------------------
+
+## Job 67: Snowflake Data Engineer
+Job reference: d85f83931e15ebfcc214d02a31ed638c (input record 517)
+Country/Location: 📍 Location: Mumbai / Bengaluru
+Apply URL: https://lnkd.in/gir-6ySv
+Source URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fgir-6ySv&urlhash=6b-p&mt=iQvdOCICDzX_5FUwDIXrqtwV7dV21CEXFgIK78xrEUoIWQQ-GeO2U7UvAmYmzGAezFVzj8p14m5wPyNdxusg8jKtrwY-_FJ9z1TfdQGdILY4i7N0q3rOS8_I6LCrhr-8GdxKgmzShAtQ7Y9RLBaX8aYhB94uowkm26QgoToBBHF4FobdtdlvHJBcDpVqXTs&isSdui=true
+Email: careers@talentarchrsolutions.com
+Poster URL: https://www.linkedin.com/in/talentarc-hr-solutions-6b7159405
+Source note: Supplied LinkedIn text ends with a “more” truncation marker; only the available source text is reproduced.
+
+❄️ DATA ENGINEERING HIRING | Snowflake Data Engineer | Up to ₹18 LPA
+TalentArc HR Solutions™ is looking for experienced data engineering professionals.
+📍 Location: Mumbai / Bengaluru
+💼 Experience: 4–8 Years
+💰 CTC: ₹15–18 LPA
+🔖 Job ID: SYN-244
+🏢 Employment: Full-Time
+✅ Key Skills:
+• Snowflake
+• SQL & Python
+• dbt
+• ETL / ELT Pipelines
+• Data Warehousing
+• Data Transformation
+• Cloud Data Engineering
+📩 Apply Now:
+careers@talentarchrsolutions.com
+✉️ Subject: SYN-244 | Your Name
+🌐
+https://lnkd.in/gir-6ySv
+Build your next career milestone in the modern data ecosystem!
+#Snowflake
+#DataEngineer
+#SQL
+#Python
+#dbt
+#DataEngineering
+#MumbaiJobs
+#BangaloreJobs
+#TalentArcHRSolutions
+
+----------------------------------------------------------------------
