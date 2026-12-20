@@ -1,0 +1,329 @@
+{
+  "name": "yt_automation",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {}
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -704,
+        -320
+      ],
+      "id": "14bbca11-7f65-40b2-8abc-108c7cf5b563",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "chatId": "5790985143",
+        "text": "=kind: {{ $json.kind }}\nthumbnails url: {{ $json.snippet.thumbnails.default.url }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1008,
+        32
+      ],
+      "id": "21d04dda-6226-4f11-b7c3-3ec3e2708439",
+      "name": "Send a text message",
+      "webhookId": "005b74d8-c718-4603-bf96-8d2b11fe375b",
+      "credentials": {
+        "telegramApi": {
+          "id": "jMlvkvetO3L0InPo",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=You are an assistant that writes simple YouTube titles and descriptions.\n\nBased on this full video script, create SHORT, easy-to-understand metadata.\n\nReturn ONLY a valid JSON object with this exact shape:\n\n{\n  \"title\": \"short title <= 100 characters, simple language\",\n  \"description\": \"2-3 sentence description, simple language\",\n  \"tags\": [\"tag1\", \"tag2\", \"tag3\"]\n}\n\nScript:\n{{ $json.script_text }}\n",
+        "hasOutputParser": true,
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        96,
+        -208
+      ],
+      "id": "105aaa53-c713-4fdd-a984-2117f540eb2c",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:8000/read_script/read-from-path",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "script_file_path",
+              "value": "C:\\\\Users\\\\erirs\\\\projects\\\\ird-projects\\\\de_ds_ai_automation\\\\ai-youtube-automation\\\\assets\\\\script\\\\demo_1.txt"
+            },
+            {
+              "name": "video_file_path",
+              "value": "C:\\\\Users\\\\erirs\\\\projects\\\\ird-projects\\\\de_ds_ai_automation\\\\ai-youtube-automation\\\\assets\\\\video\\\\my_demo_video.mp4"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -336,
+        -320
+      ],
+      "id": "082cb70a-bcaa-4e6c-8440-cd7297798dd6",
+      "name": "HTTP Request"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatCohere",
+      "typeVersion": 1,
+      "position": [
+        -32,
+        48
+      ],
+      "id": "065956a6-20ed-42b2-a984-7a007c6d9242",
+      "name": "Cohere Chat Model",
+      "credentials": {
+        "cohereApi": {
+          "id": "Woxxznh7Lg53RhIx",
+          "name": "CohereApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "={{ $json.output.title }}",
+        "regionCode": "IN",
+        "categoryId": "27",
+        "binaryProperty": "=data",
+        "options": {
+          "defaultLanguage": "en-IN",
+          "description": "={{ $json.output.description }}",
+          "embeddable": true,
+          "license": "youtube",
+          "notifySubscribers": true,
+          "privacyStatus": "public",
+          "publicStatsViewable": true,
+          "tags": "={{ $json.output.tags[0] }}, {{ $json.output.tags[1] }}, {{ $json.output.tags[2] }}"
+        }
+      },
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        800,
+        -400
+      ],
+      "id": "ea66b8ba-5310-401c-a0a9-8271fc4bf432",
+      "name": "Upload a video",
+      "credentials": {
+        "youTubeOAuth2Api": {
+          "id": "UTn4jkyk9xrECWJj",
+          "name": "YouTube account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n\t\"title\": \"California\",\n  \"description\": \"\",\n\t\"tags\": [\"Los Angeles\", \"San Francisco\", \"San Diego\"]\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        336,
+        32
+      ],
+      "id": "253c384e-6754-4314-9ddf-cd206173ff5d",
+      "name": "Structured Output Parser"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "video_base64",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        144,
+        -464
+      ],
+      "id": "56e65dee-d20f-46a7-ae36-bafafe69c1e0",
+      "name": "Convert to File"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        496,
+        -352
+      ],
+      "id": "78c865cb-9d0c-46c5-a48f-8f406bee1e60",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "get",
+        "videoId": "={{ $json.uploadId }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        1120,
+        -272
+      ],
+      "id": "23a36984-7b27-4398-abaf-a834966776f1",
+      "name": "Get a video",
+      "credentials": {
+        "youTubeOAuth2Api": {
+          "id": "UTn4jkyk9xrECWJj",
+          "name": "YouTube account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "HTTP Request": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Convert to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cohere Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a text message": {
+      "main": [
+        []
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert to File": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "Upload a video",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload a video": {
+      "main": [
+        [
+          {
+            "node": "Get a video",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get a video": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "4b1d61bf-1f86-41be-910f-1bb9133e112f",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "b0c34de1604402aa6c126f2ee69db1fd64573ec8840742801e7375bd18ad7903"
+  },
+  "id": "vs6S7Xin89nYPDzd",
+  "tags": []
+}

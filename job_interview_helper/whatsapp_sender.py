@@ -29,8 +29,10 @@ from pathlib import Path
 # -----------------------------
 # Sender settings
 # -----------------------------
-EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "mdirsadtech7305@gmail.com")
-EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "ippq cczp hwkn jyrl")  # Use Gmail App Password from environment variable
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "")
+EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "")  # Use Gmail App Password from environment variable
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 587
 

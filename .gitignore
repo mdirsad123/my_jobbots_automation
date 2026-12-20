@@ -159,3 +159,15 @@ data/local
 **/noukrigulf_job_bot/output/**
 # Private recruiter send history used for the 30-day cross-role duplicate guard
 job_profile/specific/company/email_send_history.json
+
+# Secrets and reference-only folders
+docker-services/rootkey.csv
+docker-services/apies.tx
+docker-services/backups/
+docker-services/**/.env
+knowledge-base-jobbot/
+
+# Local pipeline data
+job_profile/ai_runs/
+job_profile/cv_match_results/
+job_profile/group_zip_download/

@@ -1,4 +1,61 @@
-# Current JobBots Workflow (four ChatGPT-led roles)
+# JobBots
+
+## New flow (PostgreSQL and five AI providers)
+
+```text
+scraper -> import-jobs -> ai-job-grouping -> ai-cv-match -> ai-cv-generator -> email-sender
+```
+
+| Step | What it does |
+|---|---|
+| `scraper` | The existing LinkedIn scraper, unchanged. Needs Chrome on port 9222, logged in. |
+| `import-jobs` | Stores the scraped JSON in PostgreSQL. A job seen before is skipped. |
+| `ai-job-grouping` | Puts each job into one of the four roles and writes `<role>_jd.txt`. |
+| `ai-cv-match` | Scores all roles in one AI question and writes `cv_match_result.json`. JD and ATS scores of 80 or more reuse that CV. |
+| `ai-cv-generator` | Writes a new CV, e-mail text and interview guide for the other roles. |
+| `email-sender` | The existing sender. `EMAIL_SEND_ENABLED=false` in `.env` makes it a preview. |
+
+**Providers, in this order:** Claude Web, ChatGPT Web, Claude API, ChatGPT API, Cohere API. Switch one off with
+`USE_..._=false` in `.env`.
+
+**Files per role** in `job_profile/specific/company/<date>/<role>/`: CV as `.md`, `.pdf` and `.docx`,
+`jd_email_reply_<date>.txt`, `interview_prep_<role>_<date>.md`.
+
+**CV layout:** `CV_TEMPLATE=single-column` or `two-column` in `.env`, for all roles. The AI writes text only; Python
+builds the files. After changing the layout or editing a CV `.md`, run `POST /api/v1/build-cvs`.
+
+**Facts:** new CVs use only what `job_profile/specific/md_irsad.md` contains. Add real new skills and projects there
+first; Python removes or rejects the rest.
+
+**No repeated work:** finished scraping, grouping, scores and CVs are kept, and an AI question that was answered before is
+not asked again. `?force=true` on a step asks again.
+
+### Start
+
+1. `docker-services\start_services.bat` starts PostgreSQL and n8n.
+2. `linkedin\bat_file\start_linkedin_fastapi.bat` starts Chrome and the API on port 8081.
+   In that Chrome, log in to LinkedIn, Claude and ChatGPT.
+3. http://127.0.0.1:8081/api/v1/ai-health shows what is ready.
+4. In n8n, open **JobBots AI Flow (PostgreSQL)** and check **Workflow Options**. `send_emails` is off by default.
+
+### One JD on demand
+
+In n8n, open **JobBots AI Flow (PostgreSQL)** and run it from the **On-Demand CV Form** node: choose the role and paste
+the JD. Nothing is scraped and no e-mail is sent. The same without n8n:
+
+http://127.0.0.1:8081/docs, `POST /api/v1/on-demand` with `role`, `jd_text` and an optional `tag`. The files go to
+`company/<today>/ondemand_<role>_<tag>/`. No e-mail is sent.
+
+### Tests
+
+`.venv\Scripts\python.exe -m pytest tests`
+
+---
+
+# Old flow (ChatGPT ZIP files)
+
+Its endpoints still work until the new flow has proven itself. The old n8n workflow calls port 8000, while the API now
+runs on 8081: change the port in its nodes if you want to use it.
 
 The active workflow is the existing LinkedIn scraper + ChatGPT full-JD grouping + ChatGPT role-CV generation + recruiter email sender. The previous local three-profile/international CV generator has been removed.
 
@@ -42,13 +99,9 @@ The existing Python, Data Engineer and AI Engineer Projects are retained. The pr
 
 ## 30-day recruiter cross-role email protection
 
-`linkedin/services/manual_email_sender.py` stores successful sends in:
+`linkedin/services/manual_email_sender.py` stores successful sends in the PostgreSQL table `recruiter_email_send_log`.
 
-```text
-job_profile/specific/company/email_send_history.json
-```
-
-When a recruiter email address has received an application for a DIFFERENT role in the preceding 30 days and has no recorded send for the current role in that window, the sender skips that recipient. A repeat application for the SAME role is allowed (even if an older legacy record also shows another role). Only SMTP-confirmed sends are recorded; failed sends and drafts are not. Matching is case-insensitive. The history file is private/local and is excluded from source control. The supplied ZIP is pre-seeded from the archived FastAPI email-sender logs with **292 confirmed send records (273 unique recipient addresses)** covering 30 October–12 November 2026; old `awsdataengineer` sends are mapped to `dataengineer`. The uploaded archive contains no later email-sender logs after 12 November, so any emails you sent from 13–28 November outside those archived logs are not represented. Add those confirmed sends to the JSON before the first new sending run if they exist. If the JSON is damaged, sending stops safely until it is repaired.
+When a recruiter email address has received an application for a DIFFERENT role in the preceding 30 days the sender skips that recipient. A recruiter who already received the SAME role in the preceding 30 days is skipped too, so a rerun sends only what is missing. Only SMTP-confirmed sends are recorded; failed sends and drafts are not. Matching is case-insensitive. If PostgreSQL is not reachable, nothing is sent.
 
 ## Usual run order
 

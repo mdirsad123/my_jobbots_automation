@@ -1,0 +1,45 @@
+{
+  "run_date": "2026-12-17",
+  "matched_roles": [
+    "pythondeveloper"
+  ],
+  "unmatched_roles": [
+    "aiengineer",
+    "dataengineer"
+  ],
+  "roles": {
+    "aiengineer": {
+      "status": "NOT_MATCHED",
+      "cv_id": "2026-12-02/aiengineer",
+      "jd_match_score": 56,
+      "ats_score": 66,
+      "critical_missing": [],
+      "reasons": [
+        "jd_match_score 56 < 80",
+        "ats_compatibility_score 66 < 80"
+      ],
+      "explanation": "Most postings ask for strong Python, hands-on LLM integration, RAG, prompt engineering, AI agents and React, often with backend APIs and data pipelines. This CV covers Python, FastAPI/Flask, REST APIs, React, SQL, AWS, data pipelines and document automation well, and it is the only one of the three that names both prompt engineering and GenAI application development without disclaiming experience. The score is held down because LLM and RAG work appears only as practical exposure or concepts with no supporting project, and agentic AI, AWS Bedrock, Snowflake, DBT, Airflow, Java/Spring Boot, Kafka, Kubernetes and ML model development are absent from both the CV and the candidate profile."
+    },
+    "dataengineer": {
+      "status": "NOT_MATCHED",
+      "cv_id": "2026-11-12/dataengineer",
+      "jd_match_score": 42,
+      "ats_score": 40,
+      "critical_missing": [],
+      "reasons": [
+        "jd_match_score 42 < 80",
+        "ats_compatibility_score 40 < 80"
+      ],
+      "explanation": "This CV is slightly stronger than the other for the single posting: it covers Python, PySpark, SQL tuning, ETL/ELT, incremental ingestion, data-quality checks, orchestration, monitoring and production support, and it lists CI/CD. The score is low because the posting centres on Azure Databricks, Delta Lake, medallion layers, Unity Catalog, RBAC and Asset Bundles, and neither this AWS-focused CV nor the candidate profile shows any of them, so a new CV could not truthfully add them. The CV also includes an AlgoAgentX project that does not appear in the supplied profile, so it should be verified before reuse; it was not counted towards the score."
+    },
+    "pythondeveloper": {
+      "status": "MATCHED",
+      "cv_id": "2026-11-12/pythondeveloper",
+      "jd_match_score": 85,
+      "ats_score": 83,
+      "critical_missing": [],
+      "reasons": [],
+      "explanation": "Most postings ask for Python, backend development, REST APIs and API integration, and the more detailed ones add Flask/FastAPI/Django, SQL, Git, Docker and AWS; this CV covers nearly all of that and is slightly stronger than the 2026-12-01 CV because it also names OOP, RESTful APIs, API design and full-stack work. Scores are reduced because Django and PostgreSQL recur in the detailed postings but appear in neither the CV nor the profile, and the literal phrase \"problem solving\" is absent. The CV's OOP keyword and AlgoAgentX project are not in the supplied profile, so they should be verified before reuse."
+    }
+  }
+}

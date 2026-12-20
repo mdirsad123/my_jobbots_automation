@@ -1,0 +1,610 @@
+{
+  "name": "yt_automation",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {}
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -1328,
+        240
+      ],
+      "id": "b18132f5-b157-4b88-ab59-8bec3c7dd5d1",
+      "name": "Schedule Trigger"
+    },
+    {
+      "parameters": {
+        "chatId": "5790985143",
+        "text": "=video_link: https://www.youtube.com/watch?v={{ $json.id }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        976,
+        240
+      ],
+      "id": "b9722aeb-bf05-404a-94bc-5f999d6e52d7",
+      "name": "Send a text message",
+      "webhookId": "2eaa80e5-20a8-4b3a-ad58-bef5dd9b26d4",
+      "credentials": {
+        "telegramApi": {
+          "id": "88RD9eyuzxcK8FiD",
+          "name": "ird_sc2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "={{ $json.title }}",
+        "regionCode": "IN",
+        "categoryId": "=27",
+        "binaryProperty": "=data",
+        "options": {
+          "defaultLanguage": "en-IN",
+          "description": "={{ $json.description }}",
+          "embeddable": true,
+          "license": "youtube",
+          "notifySubscribers": true,
+          "privacyStatus": "public",
+          "publicStatsViewable": true,
+          "selfDeclaredMadeForKids": false,
+          "tags": "={{ $json.tags[0] }}"
+        }
+      },
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        400,
+        -16
+      ],
+      "id": "851575aa-0d42-4bb1-8561-073e55cc3a0b",
+      "name": "Upload a video",
+      "credentials": {
+        "youTubeOAuth2Api": {
+          "id": "vFV42Q4dBGTyFwW3",
+          "name": "nihau_YouTube account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 4,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -32,
+        144
+      ],
+      "id": "57663acc-0fc1-4644-8f8a-85ecf1abe85a",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:9000/generate_voice/generate-voice",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"text\":\"{{ $json.script_text }}\",\n  \"service_model\": \"TTS\",\n  \"speaker_id\": \"deepakVoice01\",\n  \"language\": \"en\"\n}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "audio_path"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -464,
+        32
+      ],
+      "id": "2067fc6b-6aec-44f3-8d86-7bbfa780f56c",
+      "name": "HTTP voice"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:9000/merge_video/merge_all_step",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"full_video_path\": \"{{ $('input').item.json.full_video }}\",\n  \"full_audio_path\": \"{{ $json.audio_path }}\",\n  \"cut_mode\": \"none\",\n  \"hook_audio\": \"{{ $json.hooks_audio }}\",\n  \"hook_video\": \"{{ $('input').item.json.hook_video }}\",\n  \"thumbnail_path\": \"{{ $json.thumbnail_path }}\",\n  \"music_path\": \"{{ $('input').item.json.bg_music }}\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        112,
+        160
+      ],
+      "id": "a1cf2ae7-1813-4689-baa1-c5c41a9c74d3",
+      "name": "HTTP merge"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"script_text\": \"Welcome to this hands-on PySpark and MySQL ETL automation POC! In this video, we’ll walk through a fully dynamic Extract-Transform-Load (ETL) pipeline that connects PySpark to a MySQL database running in Docker. Let’s begin by understanding the problem. Imagine you have multiple ETL jobs to run dynamically — some reading from CSV files, others from SQL queries — and all this metadata is stored in a control table inside your MySQL database. The idea is simple: automate the execution of these jobs based on metadata rows marked as 'scheduled'. We start by setting up a Docker-based MySQL server using docker-compose. In our `.env` file, we configure credentials like DB_USER, DB_PASSWORD, and DB_DATABASE. In `db.py`, we use SQLAlchemy to create an `engine` and a `get_db()` session generator. This lets us reuse the connection cleanly in both FastAPI and PySpark scripts. Next, in `create_etl_metadata.py`, we create the `etl_metadata_schedule` table and insert sample jobs — one reading a CSV file, another executing a SQL query. Then comes the star of the show: `dynamic_etl_runner.py`. In this script, we use SparkSession with the MySQL JDBC connector. We load the ETL metadata using `pandas.read_sql` with the SQLAlchemy engine. For each row, we: 1. Update the status to 'In Progress'. 2. Dynamically load source data from CSV or MySQL. 3. Transform it (optional step — we can add future logic here). 4. Write the output to a target table in MySQL using `.write.format('jdbc')`. 5. Finally, update the status to 'Completed' or 'Failed'. We wrap up by stopping the SparkSession. If you're wondering about common errors like the infamous 'Java gateway process exited before sending its port number' or the 'Unsupported FileSystem for scheme C', we fixed those by: - Installing Java 11 (not Java 17) - Prefixing the JDBC JAR path with `file:///` - Avoiding use of `db.get_bind()` with pandas, and using `engine` directly This dynamic ETL runner can now scale to anynumber of sources and targets, simply by adding rows to your metadata table. Thanks for watching! Check the description for code and setup steps.\",\n  \"hooks_script\": \"Want to automate ETL pipelines using PySpark and MySQL in Docker? In  this demo, we’ll build a metadata-driven ETL runner that reads from CSV or SQL and writes to MySQL dynamically.   Fix Java errors, configure Spark, and scale your ETL jobs — all from one script. Let’s dive in\",\n  \"title\": \"Dynamic PySpark  ETL with MySQL and Docker | Metadata-Driven ETL Job Runner\",\n  \"description\": \"Learn how to build a dynamic ETL pipeline using PySpark and a Docker-based MySQL database. This POC shows how to create a metadata-driven job runner that executes ETL tasks (CSV or SQL source) based on control table entries. We cover Spark setup, environment variables, JDBC integration, and error fixes.\\n\\n🔧 Tech stack: PySpark, MySQL, Docker, SQLAlchemy, Pandas\\n💡 Use case: Automate ETL jobs dynamically using metadata\\n\\n#pyspark #mysql #etl #dataengineering #docker #sqlalchemy\",\n  \"tags\": [\n    \"pyspark, mysql, docker, etl, data engineering, jdbc, sqlalchemy, dynamic etl, metadata-driven pipeline, python\"\n  ],\n  \"full_video\": \"assets/video/demo_video.mp4\",\n  \"hook_video\": \"assets/video/demo_video.mp4\",\n  \"bg_music\": \"assets/audio/background-music-159125.mp3\"\n}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -960,
+        208
+      ],
+      "id": "bd06d03a-14d4-4c5c-9ced-5082045eddae",
+      "name": "input"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:9000/generate_voice/generate-voice",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"text\":\"{{ $json.hooks_script }}\",\n  \"service_model\": \"TTS\",\n  \"speaker_id\": \"deepakVoice01\",\n  \"language\": \"en\"\n}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "hooks_audio"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -464,
+        288
+      ],
+      "id": "b1cd3062-676c-437e-87d7-e3c49bf0896a",
+      "name": "HTTP hook_voice"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:9000/thumbnail/generate-thumbnail",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"script\": \"{{ $json.hooks_script }}\",\n  \"seed\": 42\n}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text",
+              "outputPropertyName": "thumbnail_path"
+            }
+          },
+          "timeout": 1200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -480,
+        496
+      ],
+      "id": "d5fe8ae5-b419-4b6d-a708-6f768354f69d",
+      "name": "HTTP thumbnail"
+    },
+    {
+      "parameters": {
+        "resource": "reels",
+        "node": "17841480075462868",
+        "graphApiVersion": "v24.0",
+        "videoUrl": "={{ $json.presigned_url }}",
+        "caption": "test"
+      },
+      "type": "@mookielianhd/n8n-nodes-instagram.instagram",
+      "typeVersion": 1,
+      "position": [
+        656,
+        192
+      ],
+      "id": "53c278f2-7310-42ef-9cea-32896e03c9be",
+      "name": "Publish",
+      "credentials": {
+        "instagramApi": {
+          "id": "QAF7QEIsZQ4sHjJo",
+          "name": "nihau_Instagram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "## Publish video\nPublish video on social media",
+        "height": 1184,
+        "width": 480
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        272,
+        -112
+      ],
+      "typeVersion": 1,
+      "id": "0c07893b-3970-4d61-ade4-ff633ac53d19",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "## Video Input script\nAll input, scrpt, video",
+        "height": 288,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1024,
+        112
+      ],
+      "typeVersion": 1,
+      "id": "01ff94ec-a1e0-433d-8816-8abbd6d156fd",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "## Calling API \n** Generate audo, hoos audio, and thumbnail",
+        "height": 800,
+        "width": 352,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -576,
+        -96
+      ],
+      "typeVersion": 1,
+      "id": "1978451f-67d3-46a2-bc76-83e1ba38f031",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "content": "## Final Video\nMerge All node to video",
+        "height": 560,
+        "width": 368,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -128,
+        -64
+      ],
+      "typeVersion": 1,
+      "id": "55f3f399-944e-440a-a0d5-2ce12b9e3d51",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "## Notify Completion\nNotify video upload successfully",
+        "height": 544,
+        "width": 384,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        848,
+        64
+      ],
+      "typeVersion": 1,
+      "id": "faa04d27-3c32-4b0f-954e-1ac9f859e732",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "hostUrl": "graph-video.facebook.com",
+        "httpRequestMethod": "POST",
+        "graphApiVersion": "v23.0",
+        "node": "979940845192872",
+        "edge": "videos",
+        "sendBinaryData": true,
+        "binaryPropertyName": "data",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.facebookGraphApi",
+      "typeVersion": 1,
+      "position": [
+        400,
+        368
+      ],
+      "id": "ad6cd972-3013-43f5-bb39-15b5305018f8",
+      "name": "Facebook Graph API",
+      "credentials": {
+        "facebookGraphApi": {
+          "id": "UqSW0xBOVX4uh64s",
+          "name": "nihau_Facebook Graph account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "text": "=New video is live! 🚀 Watch here:\nhttps://www.youtube.com/watch?v={{ $json.uploadId }}\n",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.twitter",
+      "typeVersion": 2,
+      "position": [
+        400,
+        560
+      ],
+      "id": "d58ab9cd-7e42-4b36-aefe-dab573ce5df8",
+      "name": "Create Tweet",
+      "credentials": {
+        "twitterOAuth2Api": {
+          "id": "KBovuGDoIDegInjC",
+          "name": "qubot_X account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "person": "=test",
+        "text": "test",
+        "shareMediaCategory": "ARTICLE",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.linkedIn",
+      "typeVersion": 1,
+      "position": [
+        384,
+        816
+      ],
+      "id": "52687a2f-4139-4d61-8b24-66dafa7d251f",
+      "name": "Create a post",
+      "credentials": {
+        "linkedInOAuth2Api": {
+          "id": "wzcsi31LvNvxBwmU",
+          "name": "qubot_LinkedIn account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://host.docker.internal:9000/s3_public/upload",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "file",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "bucket",
+              "value": "tge-nihau-bucket"
+            },
+            {
+              "name": "prefix",
+              "value": "irshad/temp"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        400,
+        176
+      ],
+      "id": "f5d7899c-f9be-4c6a-9dae-6ed9979aa170",
+      "name": "upload video s3"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "input",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "HTTP merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload a video": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Create Tweet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP voice": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "HTTP merge": {
+      "main": [
+        [
+          {
+            "node": "Upload a video",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Facebook Graph API",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Create Tweet",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Create a post",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "upload video s3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "input": {
+      "main": [
+        [
+          {
+            "node": "HTTP voice",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "HTTP hook_voice",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "HTTP thumbnail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP hook_voice": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "HTTP thumbnail": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Publish": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Facebook Graph API": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Tweet": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create a post": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "upload video s3": {
+      "main": [
+        [
+          {
+            "node": "Publish",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "7f1e8c94-a8c8-4f7a-8c3c-b99324617710",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "bca38edfe17cda7110ebca4da07ba0159f578c982030633e456ab5fb9bd4100d"
+  },
+  "id": "AWrvJViv06iaeNAy",
+  "tags": []
+}

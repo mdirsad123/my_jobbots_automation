@@ -1,7 +1,7 @@
 <!-- Based on the canonical candidate profile specific/md_irsad.md; tailored to the aggregated 2026-11-12 Data Engineer job descriptions. No claims of unsupported platform experience. -->
 # **MD IRSAD**
 **Data Engineer | Python & AWS ETL Developer**
-Phone: +91-8409718735 | Email: mdirsadtech7305@gmail.com | [LinkedIn](https://www.linkedin.com/in/md-irsad-alam-shaikh-658a2932) | [GitHub](https://github.com/irshad-japy)
+Phone: +91-8409718735 | Email: mdirsadtech7305@gmail.com | [LinkedIn](https://www.linkedin.com/in/md-irsad-17ab4b218) | [GitHub](https://github.com/mdirsad123)
 
 ---
 

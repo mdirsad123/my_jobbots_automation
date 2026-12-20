@@ -1,0 +1,435 @@
+# Role Group: AI Engineer
+# Market Mode: ALL_MARKETS
+# Emails: Hari@Eitprofessionals.com, aleks.howard@slebyjennings.com
+# postedbyurl: https://www.linkedin.com/in/vr46, https://www.linkedin.com/in/shivamrayitrecruiter, https://www.linkedin.com/in/advshubham3, https://www.linkedin.com/in/vinodkumar-rana-986a88435, https://www.linkedin.com/in/aaloksingh-tomar-78140a397, https://www.linkedin.com/in/connor-o-sullivan-40194b168
+# Jobs included: 6
+======================================================================
+
+## Job 1: AI Engineer | unknown
+Job reference: 0e250875daec6075e5b24a48ce0b8756
+Country/Location: Charlotte, NC & Phoenix, AZ
+
+🚨
+Hiring: Senior / Lead Full Stack – GenAI / Agentic AI Developer
+📍
+Locations:
+Charlotte, NC & Phoenix, AZ (Locals Preferred)
+🏢
+Work Mode:
+Hybrid – 3 days onsite
+💼
+Hire Type:
+Contract
+🎯
+Interview:
+In-person client interview
+We are looking for a hands-on
+Senior / Lead Full Stack AI Engineer
+with strong Java full-stack engineering experience and practical expertise in integrating
+Generative AI, LLMs, RAG, and Agentic AI
+into production-grade enterprise applications.
+Must-Have Skills:
+✔️ Strong hands-on
+Java, Spring Boot, and Microservices
+✔️ REST APIs and modern frontend development using
+React
+✔️ Good hands-on
+Python
+development
+✔️
+Kafka
+, distributed systems, and event-driven architecture
+✔️
+Kubernetes / OpenShift
+and cloud-native development
+✔️ GenAI / LLM integration and
+RAG implementation
+✔️ Agentic AI, prompt engineering, and context engineering
+✔️ AI evaluation, guardrails, security, and observability
+✔️ Strong architecture and system-design capabilities
+Good-to-Have Skills:
+⭐ Google ADK
+⭐ Model Context Protocol (
+MCP
+) and Agent2Agent (
+A2A
+)
+⭐ Multi-agent architecture and orchestration
+⭐ Enterprise AI production deployment experience
+⭐ Banking / Financial Services or other regulated-industry experience
+Ideal Candidate:
+A strong Java/full-stack engineer who has successfully integrated GenAI and Agentic AI capabilities into scalable, production-grade enterprise applications.
+📩
+Interested candidates:
+Share your updated resume at
+Hari@Eitprofessionals.com
+(Mention Visa status of the candidate)
+#Hiring
+#FullStackDeveloper
+#JavaDeveloper
+#SpringBoot
+#ReactJS
+#Python
+#GenAI
+#AgenticAI
+#LLM
+#RAG
+#Kafka
+#Kubernetes
+#MCP
+#GoogleADK
+#A2A
+#ContractJobs
+
+----------------------------------------------------------------------
+
+## Job 2: Junior Machine Learning Engineer | unknown
+Job reference: 675f310cc59fd26af0e34be1eb75fc8d
+Country/Location: Global Remote
+
+🚀
+Hiring: Junior Machine Learning Engineer | Global Remote
+Are you passionate about building AI systems, optimizing ML models, and solving complex engineering challenges through code?
+We're looking for skilled
+Machine Learning Engineers and AI Experts
+to contribute to an advanced AI training project.
+💻
+What You'll Work On:
+Develop and validate machine learning models.
+Build training pipelines and inference systems.
+Implement data pipelines and numerical methods.
+Optimize model performance, memory, and throughput.
+Debug and validate complex ML engineering tasks.
+Use Python and AI coding agents in your development workflow.
+🎯
+What We're Looking For:
+BS degree in CS, AI, ML, Mathematics, Statistics, Engineering, or related fields.
+Strong professional or research experience in Machine Learning.
+Excellent Python programming skills.
+Practical experience using AI coding agents.
+Strong coding, debugging, and problem-solving abilities.
+🌍
+Work Details:
+Location: Global | 100% Remote
+Compensation: hour equivalent
+Engagement: Independent Contractor
+Commitment: Approximately 15+ hours/week
+Schedule: Flexible
+Start: Immediate | First task expected within 24–48 hours after onboarding.
+💡
+Important:
+This is a highly technical, coding-intensive opportunity. Hands-on Python development and experience with coding agents are essential.
+🔥 Interested? Apply using the application link in the first comment.
+Tag a Machine Learning Engineer or Python expert who would be a great fit!
+#MachineLearning
+#MLEngineer
+#ArtificialIntelligence
+#PythonDeveloper
+#AIJobs
+#RemoteJobs
+#CodingJobs
+#AITraining
+#DeepLearning
+#TechHiring
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 3: AI Engineer | unknown
+Job reference: d7c43e3e2659f6616074e831dc2fb885
+Country/Location: Bengaluru
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdpcUK53N&urlhash=UbuT&mt=wXL6daipUS4tQgitRhuOsBd-fSy8FKEWVxwfCubTof4VAe6ENsCecVsM1GSFmJ-g48Z0003K6lQ-916sWhdTcAlF0TUTTWHY_ioD3-A64b8Z9kD13O7Z4uYMEAtrSiEkF5wH4yowRr4UYPkASjMyN5vZZ1l3E6EzlD8T93o0bQSOFNRDJjpKJRek-Gpbakg&isSdui=true
+
+We're Hiring | Full Stack AI Engineer (Forward Deployed Engineer) | Bengaluru
+A B2B technology services company is looking for a Full Stack AI Engineer to build AI-powered solutions and work closely with clients on technical implementation and delivery.
+Location:
+Bengaluru
+Experience:
+2–5 years
+Work Mode:
+Work from Office
+CTC:
+Up to ₹11 LPA
+Key Requirements:
+2+ years of software development experience, including 1+ year in client-facing delivery.
+Strong Python development skills with FastAPI, Flask or Django.
+Frontend development experience with React.js.
+Hands-on experience with LLMs such as OpenAI, Gemini, Claude or Llama.
+Practical knowledge of prompt engineering and Retrieval-Augmented Generation (RAG).
+Bachelor's degree in Computer Science, Engineering, IT or a related discipline.
+Apply here:
+https://lnkd.in/dpcUK53N
+Shortlisting is underway. Apply now.
+#ForwardDeployedEngineer
+#FullStackAIEngineer
+#PythonDeveloper
+#ReactJS
+#GenerativeAI
+#LLM
+#RAG
+#PromptEngineering
+#AIEngineeringJobs
+#BengaluruTechJobs
+#BengaluruJobs
+#HireNama
+
+----------------------------------------------------------------------
+
+## Job 4: AI ENGINEER | unknown
+Job reference: 60b692af9cdcd1018017c4d7c7f1cc60
+Country/Location: New York City, NY, USA
+Posted By: Vinodkumar Rana
+
+🚨
+HIRING: AI ENGINEER – NEW YORK CITY, NY!
+📍
+Location:
+New York City, NY, USA
+🏢
+Work Mode:
+Fully Onsite (In-Person)
+💼
+Employment:
+Full-time
+💰
+Salary:
+$95,000 – $140,000/year + Bonus
+🔥
+TOP SKILLS
+Python | Artificial Intelligence | Machine Learning | LLMs | AWS Bedrock | RAG Architecture | Prompt Engineering | AI Agents | SQL | Snowflake | DBT | Airflow | AWS | React | Data Engineering
+📌
+REQUIRED SKILLS & EXPERIENCE
+• Experience building and deploying end-to-end AI/ML solutions
+• Strong Python programming skills across AI/ML, backend development, and data engineering
+• Hands-on experience working with Large Language Models (LLMs)
+• Knowledge of RAG architecture, prompt engineering, and agent-based workflows
+• Experience developing document extraction and automation pipelines
+• Familiarity with cloud-based AI services, preferably AWS Bedrock
+• Understanding of data pipelines, workflow automation, and backend services
+• Ability to build scalable AI solutions that solve real-world business problems
+• Strong problem-solving and analytical skills
+🛠️
+TECH STACK
+AI & Machine Learning:
+• Large Language Models (LLMs)
+• AWS Bedrock
+• RAG Architecture
+• AI Agents & Prompt Engineering
+Data Platform:
+• Python & SQL
+• Snowflake
+• DBT
+• Apache Airflow
+Infrastructure & Development:
+• AWS Cloud
+• React
+• Git & CI/CD
+✅
+KEY RESPONSIBILITIES
+• Design and develop AI pipelines to extract structured information from loan files, appraisals, financial statements, and invoices
+• Build full-stack internal AI tools using React and Python APIs
+• Develop RAG systems, AI agents, and autonomous workflows
+• Automate manual processes across asset management and business operations
+• Contribute to data warehouse architecture and data pipeline development
+• Build data quality frameworks and automated quality control processes
+• Develop dashboards and reporting solutions to support portfolio decisions
+💰
+COMPENSATION & BENEFITS
+• Base Salary:
+$95,000 – $140,000 per year
+• Additional discretionary performance-based bonus
+• Competitive compensation based on qualifications and experience
+⚠️
+IMPORTANT REQUIREMENTS
+• Candidates must be able to work
+FULLY ONSITE
+in New York City, NY
+• This is not a remote or hybrid opportunity
+• Strong hands-on AI engineering and implementation experience is preferred
+• Candidates from diverse educational and professional backgrounds are welcome
+• Ability to take ownership of projects from development to deployment
+🌟
+WHY JOIN MONTICELLO?
+Join a collaborative team building modern AI and data systems for real estate finance operations, with opportunities to work on impactful AI solutions and innovative technologies.
+📩
+INTERESTED CANDIDATES:
+DM
+Vinodkumar Rana
+with your updated resume and details.
+#Hiring #AI
+Enginee
+r
+#Artificia
+l
+Intelligence #MachineLe
+a
+rning #PythonJob
+s
+#LLM
+#AWSB
+e
+droc
+k
+#RAG
+#AIAg
+e
+nts
+#
+Generativ
+e
+AI #DataEngin
+e
+ering
+#Snowflake
+#ReactJS
+#
+S
+QLJobs #
+N
+ewYorkJo
+b
+s #OnsiteJob
+s
+#Monticell
+o
+AM
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 5: AI ENGINEER | unknown
+Job reference: d78b84fd935f1dd2ac60c7bf26547555
+Country/Location: New York City, NY, USA
+Posted By: Aaloksingh Tomar
+
+🚨 HIRING: AI ENGINEER – NEW YORK CITY, NY!
+📍 Location: New York City, NY, USA
+🏢 Work Mode: Fully Onsite (In-Person)
+💼 Employment: Full-time
+💰 Salary: $95,000 – $140,000/year + Bonus
+🔥 TOP SKILLS
+Python | Artificial Intelligence | Machine Learning | LLMs | AWS Bedrock | RAG Architecture | Prompt Engineering | AI Agents | SQL | Snowflake | DBT | Airflow | AWS | React | Data Engineering
+📌 REQUIRED SKILLS & EXPERIENCE
+• Experience building and deploying end-to-end AI/ML solutions
+• Strong Python programming skills across AI/ML, backend development, and data engineering
+• Hands-on experience working with Large Language Models (LLMs)
+• Knowledge of RAG architecture, prompt engineering, and agent-based workflows
+• Experience developing document extraction and automation pipelines
+• Familiarity with cloud-based AI services, preferably AWS Bedrock
+• Understanding of data pipelines, workflow automation, and backend services
+• Ability to build scalable AI solutions that solve real-world business problems
+• Strong problem-solving and analytical skills
+🛠️ TECH STACK
+AI & Machine Learning:
+• Large Language Models (LLMs)
+• AWS Bedrock
+• RAG Architecture
+• AI Agents & Prompt Engineering
+Data Platform:
+• Python & SQL
+• Snowflake
+• DBT
+• Apache Airflow
+Infrastructure & Development:
+• AWS Cloud
+• React
+• Git & CI/CD
+✅ KEY RESPONSIBILITIES
+• Design and develop AI pipelines to extract structured information from loan files, appraisals, financial statements, and invoices
+• Build full-stack internal AI tools using React and Python APIs
+• Develop RAG systems, AI agents, and autonomous workflows
+• Automate manual processes across asset management and business operations
+• Contribute to data warehouse architecture and data pipeline development
+• Build data quality frameworks and automated quality control processes
+• Develop dashboards and reporting solutions to support portfolio decisions
+💰 COMPENSATION & BENEFITS
+• Base Salary: $95,000 – $140,000 per year
+• Additional discretionary performance-based bonus
+• Competitive compensation based on qualifications and experience
+⚠️ IMPORTANT REQUIREMENTS
+• Candidates must be able to work FULLY ONSITE in New York City, NY
+• This is not a remote or hybrid opportunity
+• Strong hands-on AI engineering and implementation experience is preferred
+• Candidates from diverse educational and professional backgrounds are welcome
+• Ability to take ownership of projects from development to deployment
+🌟 WHY JOIN MONTICELLO?
+Join a collaborative team building modern AI and data systems for real estate finance operations, with opportunities to work on impactful AI solutions and innovative technologies.
+📩 INTERESTED CANDIDATES:
+DM
+Aaloksingh Tomar
+with your updated resume and details.
+#Hiring
+#AIEngineer
+#ArtificialIntelligence
+#MachineLearning
+#PythonJobs
+#LLM
+#AWSBedrock
+#RAG
+#AIAgents
+#GenerativeAI
+#DataEngineering
+#Snowflake
+#ReactJS
+#SQLJobs
+#NewYorkJobs
+#OnsiteJobs
+#MonticelloAM
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 6: LLM Engineer | unknown
+Job reference: f412859b1c9300950d6f12d99c313467
+Posted By: Connor O'Sullivan
+
+🚀
+New Year, New Opportunities! | Hiring Across AI, Software Engineering & Quantitative Development!
+With the new year fast approaching, it's a great time to start exploring new career opportunities! I'm currently recruiting for several exciting positions across some of the world's leading hedge funds, investment managers, and trading firms.
+If you're considering a move in the new year, I'd love to connect and have a conversation!
+📍
+Current Opportunities:
+🧠
+AI Innovation Desk | Leading Quantitative Hedge Fund
+AI Solutions Technician | Agentic AI, LLM Applications
+GPU Developer | CUDA, C++, HPC
+LLM Engineer | Post-Training, RLHF, DPO
+💻
+Software Engineering & Quant Development | Top-Dollar Hedge Funds
+Quantitative Developers | Python, C++, Research Infrastructure
+Research Platform Engineers | Distributed Systems, HPC, Simulation
+Platform Engineers | Backend Systems, Cloud Infrastructure
+⚡
+Greenfield Algorithmic Trading | London
+Software Engineer | Java, Kotlin, Python
+Opportunity to build core trading systems from the ground up within a growing trading business.
+📈
+Quantitative Development | Boston
+Principal Quant Developer | Python, Systematic Investing, Portfolio Construction
+Building research and investment technology alongside quantitative researchers and portfolio managers.
+💰
+Permanent Opportunities Only | No C2C
+Whether you're actively looking or simply curious about what's available in the new year, I'd love to have a conversation!
+📩
+Interested? Drop me a message or email your resume directly to
+aleks.howard@slebyjennings.com
+to discuss these opportunities in more detail.
+#Hiring
+#SoftwareEngineering
+#QuantDeveloper
+#AI
+#MachineLearning
+#CUDA
+#HedgeFunds
+#QuantFinance
+#BostonJobs
+Connor O'Sullivan
+Dylan A. Gomez
+Kerri McClay, MSA
+John Madsen
+Andrew McIntyre
+
+----------------------------------------------------------------------

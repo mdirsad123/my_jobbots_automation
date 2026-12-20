@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-19",
+  "job_market_mode": "ALL_MARKETS",
+  "max_required_years": 4,
+  "source": "postgresql",
+  "total_raw_records": 54,
+  "eligible_classified": 27,
+  "excluded_counts": {
+    "excluded_non_hiring": 13,
+    "excluded_experience": 13,
+    "excluded_unrelated": 1
+  },
+  "group_counts": {
+    "pythondeveloper": 22,
+    "dataengineer": 2,
+    "aiengineer": 3,
+    "fintech_algotrading": 0
+  },
+  "emitted_groups": [
+    "pythondeveloper",
+    "dataengineer",
+    "aiengineer"
+  ],
+  "omitted_zero_groups": [
+    "fintech_algotrading"
+  ],
+  "records": [
+    {
+      "job_hashkey": "229a35116877c68d70bbec83b6b514f8",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Fresher Python FastAPI REST API developer vacancy with application route"
+    },
+    {
+      "job_hashkey": "b4cc7c8f132815e31003760c9c0d19f6",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Fresher Python FastAPI developer vacancy; duplicate of J001 text"
+    },
+    {
+      "job_hashkey": "36918d4e7cea173aab18aba9ec8a6bd5",
+      "decision": "grouped",
+      "group": "dataengineer",
+      "reason": "Python Developer/Data Engineer contract opening; no experience minimum stated"
+    },
+    {
+      "job_hashkey": "d79f96ebc0915d3d529766eda292a1ea",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic hiring teaser without role details, location or application route"
+    },
+    {
+      "job_hashkey": "97cecd5c17904849d6458bdc6af7ff15",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 12+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "5d3bb21923f29a3dcae63b7acb422eb1",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python Django/Flask API developer; 4-5 years lower bound eligible"
+    },
+    {
+      "job_hashkey": "4e83dcdf3661c45f85092e2fb15a80a2",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "Building and integrating AI/ML models central; 0-5 years"
+    },
+    {
+      "job_hashkey": "b45afde0f04d09a973c84b0f9d0218b8",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend developer, Django/Flask/FastAPI; minimum 1+ year"
+    },
+    {
+      "job_hashkey": "709391c974ccf15ce236c3c8746eda10",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend Django/FastAPI microservices; 4+ years eligible"
+    },
+    {
+      "job_hashkey": "35907facae341bba2aa02af03847e15b",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 5+ years Python experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "7f1c2608714267e7b7d60e41b444bb96",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python Django developer; freshers up to 2 years"
+    },
+    {
+      "job_hashkey": "d71a6c9ab9a0a99e4404b0810a228fb3",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Job-alert promo post, employer not specified, no verifiable vacancy"
+    },
+    {
+      "job_hashkey": "fb03b42f6be17641960789df5c0984e3",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "GenAI, RAG, agentic AI systems central; no years stated"
+    },
+    {
+      "job_hashkey": "21ef508c22a9daaf86f937d1fe8bb14e",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Fresher Python developer walk-in drive; real employer and route"
+    },
+    {
+      "job_hashkey": "d6cf505f6ee80f96b57b4844a0cb3788",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python Django/Flask REST developer; 0-5 years eligible"
+    },
+    {
+      "job_hashkey": "b2bf87ccd3a33390bdc2fc8fdbb5c8cb",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Junior Python Django/Flask API developer with clear responsibilities"
+    },
+    {
+      "job_hashkey": "2db7033ada871d9f909cd6fab33e2424",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 8-10 years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "93135397830b8f49989561afe8f83fdf",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend application engineering central; no years stated"
+    },
+    {
+      "job_hashkey": "dfaa56fa98ed085770d834f924830fcb",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python FastAPI API developer with payment gateway; 3+ years"
+    },
+    {
+      "job_hashkey": "0482060426fd9b853811152733552f98",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Flask backend APIs primary, AI-enabled features secondary; 3-5 years"
+    },
+    {
+      "job_hashkey": "1e11d9e8bb7bdfad857b72124dad0d74",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Comment-bait post, no employer or verifiable application route"
+    },
+    {
+      "job_hashkey": "cb9706528612344e345824d66aa4908e",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Remote Python backend Django/Flask/FastAPI developer; 3 years"
+    },
+    {
+      "job_hashkey": "1413aaf2e398cffb83996f5b89ab1366",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Job-alert promo post, employer not specified, no verifiable vacancy"
+    },
+    {
+      "job_hashkey": "c2ec05f9c9ef9f50f29275c10cea0697",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Promotional job-alert post without employer or vacancy details"
+    },
+    {
+      "job_hashkey": "7546b947aacb380a6eec7d6bbeb63422",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Multi-role contract post incl. Python developer; 4-8 years eligible"
+    },
+    {
+      "job_hashkey": "4759b34176ce46be0f3009481b9508dd",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Senior Python backend API engineer; explicitly not data engineering"
+    },
+    {
+      "job_hashkey": "85b62a3135f859581388a7c500e72f42",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Remote Python Django/Flask REST developer; 0-5 years"
+    },
+    {
+      "job_hashkey": "90992479daa92235101b35d12a8d7712",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Fresher Python walk-in drive; duplicate of J014 vacancy"
+    },
+    {
+      "job_hashkey": "23fc89e616fdc946df705569bee9f273",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python developer with Pandas, SQL, support; 3-10 years eligible"
+    },
+    {
+      "job_hashkey": "ea6d4423d955ff9cdb51ccf8f99107d7",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 13+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "95844dc688aee5fbffdecfdcb90dbc83",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 12+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "b2e84b608729041f881ba27abd6c2f04",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "Python backend building LLM, RAG, agentic workflows; 3-5 years"
+    },
+    {
+      "job_hashkey": "33eef86a925db32e189511f6bdfee852",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 5+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "c0c26192764df2bcfd1a762f83d0166e",
+      "decision": "grouped",
+      "group": "dataengineer",
+      "reason": "Python Developer/Data Engineer opening; duplicate of J003"
+    },
+    {
+      "job_hashkey": "c1bde357cac137084184e875f81de6ae",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Job-alert promo post, employer not specified, no verifiable vacancy"
+    },
+    {
+      "job_hashkey": "5a333c609898eefea245ec3b0b1e5a95",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic link post without employer, location or real requirements"
+    },
+    {
+      "job_hashkey": "40b8d95b934d50184b9125b74df74b8f",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Career-services outreach for OPT students, no specific vacancy"
+    },
+    {
+      "job_hashkey": "e0d8da7273f55f8a900f3297d78cea20",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 5+ years Snowflake and 6+ years IT"
+    },
+    {
+      "job_hashkey": "ba8e7c67bc447bcbec5ecf137af473be",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python Django/Flask REST developer; 2.5+ years eligible"
+    },
+    {
+      "job_hashkey": "a773fe3aa262b08c0d957b5c6b255e82",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 6-12 years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "6def055811ffc69abbcee3ba1ffbcbf8",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python PDF-to-Excel data extraction tool development"
+    },
+    {
+      "job_hashkey": "ba9a00b610392c4a3f4818f64a4aed06",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Promotional job-alert post without employer or vacancy details"
+    },
+    {
+      "job_hashkey": "33a74b9791c8e9d704922af9526cac9f",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Job aggregator promotion, no single identifiable vacancy"
+    },
+    {
+      "job_hashkey": "39e22a4cb842e0bb7aa77ec712cb2eab",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Promotional job-alert post without employer or vacancy details"
+    },
+    {
+      "job_hashkey": "02691b46251fc1787fc322d08284a3dd",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 5+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "8346e0cdaf059b9eed3b287169afffbb",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 8-10 years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "ca01478ce65b160075e1143628c61ad5",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Campus drive Python developer opening for recent graduates"
+    },
+    {
+      "job_hashkey": "89c9574388f382216faf65e67d31f444",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 5-15 years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "3d8dc7e03279ccd1df28523916807807",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_unrelated: Embedded C/Yocto engineering; Python only scripting support"
+    },
+    {
+      "job_hashkey": "ce7f74108c9a0bee96d665c67a5e1f75",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Placement consultancy charging candidates; no verifiable role details"
+    },
+    {
+      "job_hashkey": "fe14451872d3d78aa97c3a73eb092f4b",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 8+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "fe247a089588e5259d46ca761b444ff6",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Requires 8-15+ years experience, above maximum of 4"
+    },
+    {
+      "job_hashkey": "a53537af6a28742ba965b61beaa74d4c",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic link post without employer, location or real requirements"
+    },
+    {
+      "job_hashkey": "8158d239bd43765462a3253a2c423dcc",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Senior Python API developer opening; no years stated"
+    }
+  ]
+}

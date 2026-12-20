@@ -1,0 +1,19 @@
+Subject: Application for Data Engineer
+
+Dear Hiring Team,
+
+I am writing to apply for the Python Developer / Data Engineer position. My work centres on Python, SQL and AWS-based data pipelines, and I would welcome the chance to contribute to your data engineering team.
+
+Relevant highlights from my experience:
+- Developed AWS Glue/PySpark ETL processing for approximately 30GB+ of daily data.
+- Orchestrated multi-step workflows using Step Functions, Lambda, S3, DynamoDB, and Redshift.
+- Built and maintained Python REST APIs using Flask and MySQL for business applications.
+
+I would be glad to discuss how my Python and data engineering background fits your requirements, and I can share further details on availability and engagement terms at your convenience.
+
+Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

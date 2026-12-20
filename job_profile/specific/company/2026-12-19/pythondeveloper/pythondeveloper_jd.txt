@@ -1,0 +1,867 @@
+# Role Group: Python Developer
+# Market Mode: ALL_MARKETS
+# Emails: tech.services101991@gmail.com, shaik@vertexaiinc.com, vedaantjaiswal2005@gmail.com, career@gotechnosys.com, hr@essitco.com, Raj@neweltechnologies.com, singhdeosuchi@gmail.com, sharanyasoma22@gmail.com, sami@smallarc.com, katreddivital@gmail.com, gujjaanjireddy93@gmail.com, christofer.t@twsol.com, team@clozr.xyz
+# postedbyurl: https://www.linkedin.com/in/mohan-lal-3a4444371, https://www.linkedin.com/in/asiya-shaik, https://www.linkedin.com/in/vedaant-jaiswal-16a097290, https://www.linkedin.com/in/pulkit-maheshwari-283817331, https://www.linkedin.com/in/dr-bhargav-srinivas-kalagara-562790368, https://www.linkedin.com/in/raj-kahar-ab86a7314, https://www.linkedin.com/in/sobhangini-singhdeo-622110302, https://www.linkedin.com/in/sharanyasoma, https://www.linkedin.com/in/shiva-v-8551a841a, https://www.linkedin.com/in/manish-gupta-394333399, https://www.linkedin.com/in/sachin-sangwan-766233216, https://www.linkedin.com/in/vijay-kataria-7635413a5, https://www.linkedin.com/in/katreddi-vital-53663239a, https://www.linkedin.com/in/anjireddy-gujja-951743361, https://www.linkedin.com/in/dhananjay0, https://www.linkedin.com/in/christopher-tyagraj-23b30536, https://www.linkedin.com/in/digitalnishantverma, https://www.linkedin.com/in/raeefa-alware-6aa410119, https://www.linkedin.com/company/clozr.
+# Jobs included: 22
+======================================================================
+
+## Job 1: PYTHON DEVELOPER | unknown
+Job reference: 229a35116877c68d70bbec83b6b514f8
+
+🚀 WE ARE HIRING – FRESHER PYTHON DEVELOPER!
+Are you a passionate Python developer looking to kick-start your career in software development and AI?
+We are looking for enthusiastic and motivated Freshers (Python Developers) who are eager to learn, grow, and work on exciting projects.
+🔹 Required Skills:
+Basic to good knowledge of Python.
+Understanding of FastAPI and REST APIs.
+Basic knowledge of Artificial Intelligence (AI) and Machine Learning (ML).
+Willingness to learn new technologies and work on real-world projects.
+🔹 Requirements:
+Freshers are welcome to apply.
+Must have your own laptop.
+Must have a stable and reliable internet connection.
+Good problem-solving skills and a learning attitude.
+📩 How to Apply?
+Interested candidates can share their updated resume at:
+📧
+tech.services101991@gmail.com
+#PythonCareer
+#PythonProgrammer
+#PythonCommunity
+#LearnPython
+#PythonDevelopment
+#FastAPIFramework
+#BackendDevelopment
+#APIdevelopment
+#AIEngineering
+#MLDeveloper
+#GenerativeAI
+#DeepLearning
+#DataScience
+#NLP
+#Automation
+#TechHiring
+#ITRecruitment
+#DeveloperJobs
+#FresherOpportunity
+#GraduateJobs
+#EntryLevelHiring
+#RemoteJobs
+#WorkFromHomeJobs
+#IndianTechCommunity
+#HiringNow
+
+----------------------------------------------------------------------
+
+## Job 2: PYTHON DEVELOPER | unknown
+Job reference: b4cc7c8f132815e31003760c9c0d19f6
+
+🚀 WE ARE HIRING – FRESHER PYTHON DEVELOPER!
+Are you a passionate Python developer looking to kick-start your career in software development and AI?
+We are looking for enthusiastic and motivated Freshers (Python Developers) who are eager to learn, grow, and work on exciting projects.
+🔹 Required Skills:
+Basic to good knowledge of Python.
+Understanding of FastAPI and REST APIs.
+Basic knowledge of Artificial Intelligence (AI) and Machine Learning (ML).
+Willingness to learn new technologies and work on real-world projects.
+🔹 Requirements:
+Freshers are welcome to apply.
+Must have your own laptop.
+Must have a stable and reliable internet connection.
+Good problem-solving skills and a learning attitude.
+📩 How to Apply?
+Interested candidates can share their updated resume at:
+📧
+tech.services101991@gmail.com
+#Hiring
+#WeAreHiring
+#FreshersHiring
+#PythonDeveloper
+#PythonJobs
+#PythonProgramming
+#FastAPI
+#AI
+#ArtificialIntelligence
+#MachineLearning
+#ML
+#AIDeveloper
+#JuniorDeveloper
+#EntryLevelJobs
+#FreshersJobs
+#ITJobs
+#TechJobs
+#SoftwareDeveloper
+#SoftwareEngineering
+#BackendDeveloper
+#RESTAPI
+#TechCareers
+#JobOpportunity
+#CareerOpportunity
+#IndiaHiring
+
+----------------------------------------------------------------------
+
+## Job 3: Junior Python Developer | unknown
+Job reference: 5d3bb21923f29a3dcae63b7acb422eb1
+Country/Location: Remote (USA)
+
+# USA ONLY
+WE ARE HIRING | Junior Python Developer
+Experience:
+4–5 Years
+Employment Type:
+Full-Time
+Location : Remote (USA)
+We are looking for a motivated Junior Python Developer with a strong foundation in Python programming and an interest in developing scalable applications.
+Key Responsibilities:
+Develop and maintain applications using Python.
+Write clean, efficient, and reusable code.
+Work with REST APIs and databases.
+Debug applications and resolve technical issues.
+Collaborate with development teams.
+Required Skills:
+Python programming fundamentals.
+Django or Flask.
+SQL / MySQL / PostgreSQL.
+REST API development.
+HTML, CSS, and JavaScript basics.
+Git and GitHub.
+📩 Interested candidates can share their updated resumes at
+shaik@vertexaiinc.com
+.
+#
+Hiring
+#
+PythonDeveloper
+#
+JuniorPythonDeveloper
+#
+ITJobs
+#
+FreshersHiring
+
+----------------------------------------------------------------------
+
+## Job 4: Python Developer | unknown
+Job reference: b45afde0f04d09a973c84b0f9d0218b8
+Country/Location: New York, NY (Hybrid)
+
+🚨 URGENT HIRING | Python Developer | New York, NY (Hybrid) 🇺🇸
+📍 Location: New York, NY (Hybrid)
+💼 Employment Type: Full-Time | W2 | C2C | Contract
+📅 Experience: Minimum 1+ Year
+⚡ Start Date: ASAP
+📢 Open to candidates currently based in the USA 🇺🇸
+We're urgently looking for talented Python Developers to join our team! If you're passionate about building scalable applications, backend development, automation, and modern software solutions, this opportunity is for you.
+✅ Required Skills
+✔ Minimum 1+ Year of Relevant Experience
+✔ Core Python & Advanced Python
+✔ Object-Oriented Programming (OOP)
+✔ Django / Flask / FastAPI
+✔ REST APIs & Microservices
+✔ SQL & Database Management
+✔ Data Structures & Algorithms
+✔ Git & GitHub
+✔ Unit Testing & Debugging
+⭐ Preferred Skills
+✔ Python Application Development
+✔ Backend Development & Microservices Architecture
+✔ Cloud Platforms — AWS / Azure / GCP
+✔ Docker & Kubernetes
+✔ Pandas, NumPy & Automation
+✔ CI/CD Pipelines
+✔ Agile / Scrum Methodologies
+✔ Academic, Internship, or Personal Python Projects
+✔ Strong Analytical & Communication Skills
+🎓 Candidates with relevant internship, academic, or hands-on Python development experience are encouraged to apply!
+📩 To Apply, Send Your Resume To:
+📧
+vedaantjaiswal2005@gmail.com
+⚡ Immediate Interviews | Apply Now!
+#Hiring
+#PythonDeveloper
+#PythonJobs
+#UrgentHiring
+#Django
+#Flask
+#FastAPI
+#BackendDeveloper
+#SoftwareDeveloper
+#FullTimeJobs
+#USAJobs
+#NewYorkJobs
+#TechJobs
+#ITJobs
+#HiringNow
+
+----------------------------------------------------------------------
+
+## Job 5: Senior Python Developer | unknown
+Job reference: 709391c974ccf15ce236c3c8746eda10
+Country/Location: Pune – Onsite
+
+🚀 Hiring: Senior Python Developer
+📍 Location: Pune – Onsite
+💼 Experience: 4+ Years
+⚡ Notice Period: Immediate Joiners Only
+Key Skills:
+Strong Python backend development
+Django / Flask / FastAPI
+REST APIs, Microservices & Asynchronous Programming
+PostgreSQL / MySQL / MongoDB / Redis
+Data Structures, Algorithms & OOP
+Git, CI/CD & Docker
+Unit Testing – PyTest / UnitTest
+Good to have: AWS / Azure / GCP, Kafka / RabbitMQ, GraphQL and WebSockets.
+Looking for hands-on Python developers with strong problem-solving skills, clean coding practices and excellent communication.
+📩 Share your CV at
+career@gotechnosys.com
+#Hiring
+#PythonDeveloper
+#SeniorPythonDeveloper
+#Django
+#FastAPI
+#BackendDeveloper
+#PuneJobs
+#ImmediateJoiners
+
+----------------------------------------------------------------------
+
+## Job 6: PYTHON DEVELOPER | unknown
+Job reference: 7f1c2608714267e7b7d60e41b444bb96
+Country/Location: Yamuna Nagar, Haryana
+
+🚀 WE’RE HIRING PYTHON DEVELOPER
+E Software Solutions is looking for enthusiastic, technically sound, and quick-learning Python Developers to join our growing team!
+Whether you’re a fresher with good technical fundamentals or an experienced developer with hands-on project experience, we’d love to hear from you.
+📍 Location: Yamuna Nagar, Haryana
+🏢 Work Mode: Work from Office
+💼 Experience: Freshers / Up to 2 Years
+What We’re Looking For:
+* Good understanding of Python programming.
+* Knowledge of Django and its fundamentals.
+* Strong logical thinking and problem-solving skills.
+* Good understanding of AI tools and their practical applications.
+* Excellent English communication skills.
+* Ability to understand requirements and work actively with the team.
+* Freshers with strong technical knowledge and a willingness to learn are welcome.
+* Experienced candidates should have hands-on experience with live projects.
+Who Can Apply?
+* Freshers with good Python and Django knowledge.
+* Candidates with up to 2 years of relevant experience.
+* Smart, active, dedicated, and quick-learning individuals.
+📩 Interested candidates can share their updated resumes to:
+hr@essitco.com
+
+----------------------------------------------------------------------
+
+## Job 7: Python Developer | Intellect Bizware Services Pvt. Ltd
+Job reference: 21ef508c22a9daaf86f937d1fe8bb14e
+Country/Location: Thane West
+
+🚀
+WALK-IN DRIVE TOMORROW | FRESHER HIRING | THANE
+🚀
+Are you a fresher looking to kick-start your career in the IT industry? Here is your opportunity!
+We are hiring enthusiastic and passionate freshers for the following positions:
+💻
+1. Python Developer
+Basic knowledge of Python programming
+Understanding of OOP concepts
+Knowledge of SQL and web development is an advantage
+⚙️
+2. DevOps Engineer
+Basic understanding of Linux
+Knowledge of Cloud (AWS/Azure) is an advantage
+Familiarity with Docker, CI/CD and DevOps concepts
+🌐
+3. Full Stack Engineer
+Knowledge of HTML, CSS and JavaScript
+Basic understanding of React/Angular
+Knowledge of backend development and databases
+📅
+Date:
+19th December 2026 (Tomorrow)
+📍
+Interview Location:
+Intellect Bizware Services Pvt. Ltd.
+504, Sunrise Business Park, Road Number 16,
+Wagle Estate, Thane West – 400604.
+🎯
+Eligibility:
+Freshers
+🤝
+Interview Mode:
+Face-to-Face
+📩
+Interested candidates can share their updated resumes at:
+Raj@neweltechnologies.com
+🔥 Don't miss this opportunity to begin your IT career!
+Tag your friends and share this opportunity with fresh graduates!
+#WalkInDrive
+#FresherHiring
+#PythonDeveloper
+#DevOpsEngineer
+#FullStackDeveloper
+#ITJobs
+#ThaneJobs
+#MumbaiJobs
+#FreshersJobs
+#HiringAlert
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 8: PYTHON DEVELOPER | unknown
+Job reference: d6cf505f6ee80f96b57b4844a0cb3788
+Country/Location: USA – Remote / Hybrid / On-site
+
+🚨 URGENT HIRING | PYTHON DEVELOPER | USA 🇺🇸
+⚠️ USA-BASED CANDIDATES ONLY. Employer work authorization requirements apply.
+📍 Location: USA – Remote / Hybrid / On-site
+💼 Experience: 0–5 Years
+📅 Employment: Full-Time / Contract / C2C
+Required Skills:
+✅ Python
+✅ Django / Flask
+✅ REST API
+✅ SQL / PostgreSQL
+✅ Git / GitHub
+✅ Data Structures
+✅ Problem-Solving
+📩 Share your resume:
+singhdeosuchi@gmail.com
+#PythonDeveloper
+#PythonJobs
+#USAJobs
+#Django
+#Flask
+#SoftwareDevelopment
+#ITHiring
+#USRecruitment
+#TechJobs
+#ImmediateHiring
+
+----------------------------------------------------------------------
+
+## Job 9: JUNIOR PYTHON DEVELOPER | unknown
+Job reference: b2bf87ccd3a33390bdc2fc8fdbb5c8cb
+Country/Location: USA | Remote / Hybrid / Onsite
+
+🐍 IMMEDIATE HIRING | JUNIOR PYTHON DEVELOPER
+🔥 Multiple Opportunities Available – USA
+📍 Location: USA | Remote / Hybrid / Onsite
+💼 Employment Type: Full-Time | W2 | C2C | Contract
+⏳ Immediate Start | ⚡ Quick Interview Process
+We're looking for motivated Junior Python Developers to develop, maintain, and support software applications using Python.
+🔹 Key Responsibilities:
+• Develop and maintain applications using Python
+• Write clean, reusable, and efficient code
+• Assist in building and integrating REST APIs
+• Work with databases and backend systems
+• Debug and troubleshoot basic software issues
+• Collaborate with senior developers and technical teams
+🔹 Required Skills:
+✅ Python
+✅ SQL
+✅ Django / Flask
+✅ REST APIs
+✅ HTML & CSS
+✅ Git & GitHub
+✅ Object-Oriented Programming (OOP)
+✅ Problem-Solving Skills
+📩 Interested in this opportunity?
+Send your updated resume to:
+📧
+sharanyasoma22@gmail.com
+Mandatory Details Along With Resume:
+Full Name | Current Location | Visa Status | Contact Number | Email ID
+🚀 Don't miss this opportunity! Apply today.
+#JuniorPythonDeveloper
+#PythonDeveloper
+#PythonJobs
+#USAITJobs
+#W2Jobs
+#C2CJobs
+#USJobs
+#RemoteJobs
+#HiringNow
+#ImmediateHiring
+#DjangoJobs
+#Flask
+#SoftwareDeveloper
+#USStaffing
+
+----------------------------------------------------------------------
+
+## Job 10: Python Developer | unknown
+Job reference: 93135397830b8f49989561afe8f83fdf
+Country/Location: Boston, MA (Onsite – 4 Days per Week)
+
+🚀 We're Hiring: Tech Lead / Senior Application Engineer (Python Developer)
+📍 Location: Boston, MA (Onsite – 4 Days per Week)
+💼 Engagement: Contract
+🛂 Visa: Any Visa
+📌 Requirement: Local Candidates Only
+🎥 Interview Process: Video Interview + Mandatory Onsite Face-to-Face Interview
+Technical Requirements:
+🔹 Strong, recent hands-on production experience with Python.
+🔹 Expertise in REST APIs, backend services, FastAPI, or similar frameworks.
+🔹 End-to-end application development: Design, development, testing, deployment, troubleshooting, and production support.
+🔹 Experience with Azure, Snowflake or modern data platforms, Git, and CI/CD.
+🔹 Strong technical leadership, architecture design, code reviews, and mentoring skills.
+🔹 Hands-on experience with Node.js and Angular, React, or similar frameworks.
+🔹 Experience with Azure Data Factory, dbt, Streamlit, and data pipelines.
+🔹 Knowledge of GraphQL and Azure DevOps.
+🔹 Ability to work directly with business stakeholders and translate business requirements into technical solutions.
+Preferred Domain Experience:
+Private Equity, Private Credit, Fund Structures, Investment Operations, IBOR, or Security Master concepts.
+AI Experience – Added Advantage:
+GitHub Copilot, LLM applications, RAG, AI Agents, MCP, grounding, and evaluation experience.
+Important Requirements:
+✔ Must be hands-on with Python development.
+✔ Must have strong application engineering experience.
+✔ Local candidates only.
+✔ Mandatory onsite face-to-face interview.
+✔ Must be available to work onsite 4 days per week in Boston, MA.
+📩 Interested candidates, please share your updated resume.
+📧
+sami@smallarc.com
+#Hiring
+#PythonDeveloper
+#TechLead
+#SeniorApplicationEngineer
+#PythonJobs
+#BostonJobs
+#Azure
+#Snowflake
+#ContractJobs
+
+----------------------------------------------------------------------
+
+## Job 11: Python Developer | unknown
+Job reference: dfaa56fa98ed085770d834f924830fcb
+Country/Location: Ahmedabad
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FeeW6RSr3&urlhash=0tYR&mt=X5IL90Lbp_trLjdZYH6dnPH2V5D7HAKmYlfAj3d_gPjNXgucXJ7RJ51YRQYHmZ6-LvF9VZCAe-d186ccAYKGkvUb0Q-CfZv8Vb112kvEr3hdfeOfcll3NLeSn5J-mGvJ2_u3gGdDcSgxVLLXcU1QRs68DSZklQj49YOxqf3DZsF0BbgXGutKSXym9Qrs8Kc&isSdui=true
+
+🚀 Hiring: Python Developer!
+🏢 Company: Sufalamtech
+💼 Role: Python Developer
+📍 Location: Ahmedabad
+⭐ Experience: 3+ Years
+🏢 Work Mode: On-site
+🎯 Preference: Candidates with strong experience in FastAPI and Payment Gateway integrations will be given preference.
+🛠️ Key Skills:
+- Python
+- FastAPI
+- API development
+- Payment Gateway
+- MySQL
+Apply Link:
+https://lnkd.in/eeW6RSr3
+🌐 Website:
+www.sufalamtech.com
+
+----------------------------------------------------------------------
+
+## Job 12: Python Developer | unknown
+Job reference: 0482060426fd9b853811152733552f98
+Country/Location: Bangalore
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdAPh-JG2&urlhash=c_FM&mt=t368N4oFEwS4A0TGPiLydnga4x0d2B-UK-qaPQUDMbQEtTBIRG-ptNHX0JLxI9wGYP_Svi6MdW6wshhGKlNStjUeRavV0m_c00buQkRraAoExx8ckoMIOBx27KhWggiXiF_uP2GDtwYkKGlz-t2ZxzfnI3dE_UOxrVFoYPeerT8B1DJKMX6PFQ6BMDBXVnw&isSdui=true
+
+Python Developer with AI Experience – Bangalore
+🚀
+We're Hiring: Python Developer with AI Experience
+📍 Location: Bangalore
+💼 Experience: 3–5 Years
+👥 Openings: 4
+Required Skills:
+Python
+Flask
+REST API Development
+AI Concepts and Applications
+Third-Party API Integrations
+Backend Application Development
+Responsibilities:
+Develop and maintain Python applications.
+Build backend services and APIs using Flask.
+Work on AI-enabled application development.
+Integrate third-party services.
+Write scalable and reusable code.
+📩 Apply through Developer Hub:
+🔗
+https://lnkd.in/dAPh-JG2
+#Hiring
+#PythonDeveloper
+#Flask
+#AIJobs
+#BangaloreJobs
+
+----------------------------------------------------------------------
+
+## Job 13: Python Developer | unknown
+Job reference: cb9706528612344e345824d66aa4908e
+Country/Location: Remote
+
+We are looking for an experienced Python Developer for a Work From Home opportunity.
+Job Details:
+- Position: Python Developer
+- Experience: 3 Years
+- Work Mode: Permanent Work From Home
+- Job Type: Full-Time
+- Location: Remote
+- Salary: As per experience and skills
+Required Skills:
+- Strong knowledge of Python
+- Django / Flask / FastAPI
+- REST API Development
+- SQL / Database Management
+- Backend Development
+📩 Interested candidates can share their updated CV.
+Drop cv : 6283936556
+For more details, please DM.
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 14: Python Developer | unknown
+Job reference: 7546b947aacb380a6eec7d6bbeb63422
+Country/Location: Bangalore (Hybrid)
+Apply URL: https://www.linkedin.com/groups/10529815/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7539712006950555648
+
+🚀 WE ARE HIRING | 42 OPEN POSITIONS | CONTRACT IT JOBS
+We are looking for experienced IT professionals for exciting opportunities with a leading technology team.
+📍 Location: Bangalore (Hybrid)
+💼 Employment Type: Contract
+👨‍💻 Experience: 4–8 Years
+🔥 Open Positions
+Sr. AI, Java & Python Developer – 15 Positions
+Java, Python, Spring Boot, Agentic AI, LLM, Microservices, Cloud.
+Senior Agentic AI Engineer – 9 Positions
+Python, Agentic AI, GenAI, LLM, RAG, LangChain, LangGraph, Vector DB, AWS/GCP.
+SDET – Test Engineer – 2 Positions
+Java, REST Assured, Playwright, Selenium, CI/CD, Microservices.
+Senior Big Data Engineer – 3 Positions
+Python, Java/Scala, Apache Beam, Dataflow, Airflow, Bigtable, PostgreSQL, GCP.
+Senior Automation Engineer – 4 Positions
+Python, Java, Cryptography, OpenSSL, TLS, Apache Beam, GCP, Kubernetes.
+Senior QA Engineer – 2 Positions
+Java, Selenium, Claude AI.
+Senior QA Engineer – Performance Testing – 4 Positions
+LoadRunner, DevWeb, JMeter, Python, Jenkins, Docker, Linux, Claude Code.
+Senior Backend Software Engineer (Go/Java) – 3 Positions
+Java, Go, REST APIs, Microservices, Distributed Systems, Docker, Kubernetes, AWS/Azure/GCP.
+📩 How to Apply?
+Interested candidates can share their updated CV.
+📞 Contact / WhatsApp: 7509657439
+Please mention the position name while sharing your resume.
+
+----------------------------------------------------------------------
+
+## Job 15: Data Engineer | unknown
+Job reference: 4759b34176ce46be0f3009481b9508dd
+Country/Location: Covington, KY (100% Onsite)
+
+*WE'RE HIRING | SENIOR SOFTWARE ENGINEER (PYTHON) | W2 CONTRACT*
+*Exciting Opportunity with a Leading Financial Client!*
+We are actively seeking an experienced Senior Software Engineer (Python) with strong backend development expertise, API engineering skills, and hands-on experience with AWS, Kubernetes, and Jenkins CI/CD.
+*Location: Covington, KY (100% Onsite)*
+*Duration: 12+ Months*
+*Employment Type: W2 contract
+*Interview Process: 2 Rounds*
+*Must-Have Technical Skills*
+Python: Strong hands-on experience developing production-grade Python applications.
+API Development: Expertise in designing, building, and integrating robust RESTful APIs.
+Jenkins CI/CD: Experience creating and maintaining automated build, testing, and deployment pipelines.
+Kubernetes: Hands-on experience with containerization, orchestration, and application deployments.
+AWS Cloud: Practical experience working with AWS services and cloud-native architectures.
+*Key Responsibilities*
+Design, develop, test, and maintain scalable Python applications and backend services.
+Build reliable APIs, reusable Python libraries, frameworks, and software components.
+Develop and maintain CI/CD pipelines using Jenkins.
+Deploy and manage containerized applications using Kubernetes.
+Utilize AWS services to build reliable cloud-based applications.
+Implement monitoring, logging, observability, and platform automation.
+Optimize application performance, reliability, and maintainability.
+Collaborate with cross-functional engineering teams and follow modern software development best practices.
+*Ideal Candidate Profile*
+Strong Python software engineering background.
+Proven experience building production-ready applications and APIs.
+Hands-on Kubernetes, Jenkins, and AWS experience.
+Understanding of cloud-native application architecture.
+Experience implementing automated testing and CI/CD best practices.
+*Important Note*
+*This is NOT a Data Engineer role.*
+We are specifically seeking *Python Backend Developers / Senior Software Engineers* with strong application development and API engineering experience.
+Interested? Let's Connect! If you are interested or know someone who would be a great fit, please share your updated resume by drop your updated resume to this mail.
+email:
+katreddivital@gmail.com
+mobile : 7337547956
+
+----------------------------------------------------------------------
+
+## Job 16: PYTHON DEVELOPER | unknown
+Job reference: 85b62a3135f859581388a7c500e72f42
+Country/Location: USA
+
+🚀
+NOW HIRING | PYTHON DEVELOPER
+📍 Location: USA
+🏠 Work Mode: Remote
+💼 Experience: 0-5 Years
+🇺🇸 Visa: OPT | CPT | STEM OPT | H1B
+Job Description:
+Seeking experienced Python Developers with strong programming skills and experience in developing scalable applications and REST APIs.
+Required Skills:
+Python
+Django / Flask
+REST APIs
+SQL
+AWS
+📩 Interested candidates, please share your updated resume.
+Email :
+gujjaanjireddy93@gmail.com
+Candidate Details:
+Full Name:
+Phone Number:
+Email:
+Current Location:
+Visa Status:
+Experience:
+LinkedIn URL:
+#Python
+Developer
+#OPT
+#
+C
+PT #
+S
+TEMO
+P
+T
+#H1B
+#
+R
+emot
+e
+ITJobs
+
+----------------------------------------------------------------------
+
+## Job 17: Python Developer | Intellect Bizware Services Pvt. Ltd
+Job reference: 90992479daa92235101b35d12a8d7712
+Country/Location: Thane West
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgczAaNqT&urlhash=8IDp&mt=UFK-Yc3ShdJF62UmDqY3GNWrRZnDmHz8z9wfFMpRRCUDbSqQvtrJe8ZABP-IAG3VN6xpB06xgvYBAoHQaBjdkrjw8jYuiPBcNktfSJm3xAAsYK8a11gRiQiLjX2EAwvm6pnzutQmElqsxfHrS2Gxqx2XZ3_P6eCdyBH-_O80C3ssfMPhdqJXyO2Osn4dv4c&isSdui=true
+
+🚀
+WALK-IN DRIVE TOMORROW | FRESHER HIRING | THANE
+🚀
+Are you a fresher looking to kick-start your career in the IT industry? Here is your opportunity!
+We are hiring enthusiastic and passionate freshers for the following positions:
+💻
+1. Python Developer
+Basic knowledge of Python programming
+Understanding of OOP concepts
+Knowledge of SQL and web development is an advantage
+⚙️
+2. DevOps Engineer
+Basic understanding of Linux
+Knowledge of Cloud (AWS/Azure) is an advantage
+Familiarity with Docker, CI/CD and DevOps concepts
+🌐
+3. Full Stack Engineer
+Knowledge of HTML, CSS and JavaScript
+Basic understanding of React/Angular
+Knowledge of backend development and databases
+📅
+Date:
+19th December 2026 (Tomorrow)
+📍
+Interview Location:
+Intellect Bizware Services Pvt. Ltd.
+504, Sunrise Business Park, Road Number 16,
+Wagle Estate, Thane West – 400604.
+🎯
+Eligibility:
+Freshers
+🤝
+Interview Mode:
+Face-to-Face
+📩
+Interested candidates can share their updated resumes at:
+Raj@neweltechnologies.com
+🔥 Don't miss this opportunity to begin your IT career!
+Tag your friends and share this opportunity with fresh graduates!
+🔔 Looking for the latest *𝐃𝐞𝐯𝐎𝐩𝐬 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 𝐣𝐨𝐛 𝐨𝐩𝐞𝐧𝐢𝐧𝐠𝐬* and practical interview preparation tips?
+Join our exclusive WhatsApp group and stay updated with the latest job opportunities, hiring updates and career guidance! 🚀
+🔗
+https://lnkd.in/gczAaNqT
+💬 𝐃𝐫𝐨𝐩 𝐚 𝐜𝐨𝐦𝐦𝐞𝐧𝐭 𝐢𝐟 𝐲𝐨𝐮'𝐫𝐞 𝐢𝐧𝐭𝐞𝐫𝐞𝐬𝐭𝐞𝐝!
+#DevOps
+#DevOpsJobs
+#HiringNow
+#JobAlerts
+#DevOpsEngineer
+#CloudEngineer
+#TechCareers
+#CKA
+#CKACertification
+#Kubernetes
+#CertifiedKubernetesAdministrator
+#KubernetesTraining
+#K8s
+#CloudNative
+#CareerGrowth
+
+----------------------------------------------------------------------
+
+## Job 18: Python Developer | unknown
+Job reference: 23fc89e616fdc946df705569bee9f273
+Country/Location: Mumbai or Bangalore
+
+We're Hiring | Python Developer | Mumbai or Bangalore
+We are looking for skilled Python Developers to join our technology team in Mumbai.
+Experience:
+3-10 Years
+Location:
+Mumbai or Bangalore
+Role:
+Python Developer
+Key Responsibilities:
+Develop, implement and unit test solutions using Python.
+Translate business requirements into technical solutions.
+Work on code reviews, debugging and performance improvements.
+Provide effort estimates and regular project status updates.
+Handle L3 production support and troubleshoot application issues.
+Collaborate with cross-functional teams in an Agile environment.
+Required Skills:
+Strong hands-on experience in Python development.
+Experience with Pandas for data manipulation and analysis.
+Good knowledge of SQL and database concepts.
+Hands-on experience with Git and version control.
+Working knowledge of Unix/Linux.
+Exposure to CI/CD tools such as Jenkins.
+Familiarity with Docker and Kubernetes.
+Strong analytical, problem-solving and communication skills.
+Education:
+Bachelor's degree or equivalent.
+Interested candidates can share their updated resumes at
+christofer.t@twsol.com
+
+----------------------------------------------------------------------
+
+## Job 19: Python Developer | unknown
+Job reference: ba8e7c67bc447bcbec5ecf137af473be
+Country/Location: Ahmedabad
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FdikrkbEe&urlhash=FcNl&mt=aby9ufHjy0BFHlwG-ILEvOqeKVZhc0psl9VHlubB0jfxA4XDYjMM9jXKi767U6FziYLD6CoM5sBcZE3cwOoXE8DRW6ED3IaWQbYln4fFTVSmMr71mLeq1Yix4VmEDGSFHA55KM-N4apDEcPcrAumSCkIu98D7GPwSqIsUgycjlQOpkJWYzti_ZPxRFXG3Kc&isSdui=true
+
+🚀 Hiring: Python Developer!
+🏢 Company: Trilokn Infotech Pvt. Ltd.
+💼 Role: Python Developer
+📍 Location: Ahmedabad
+⭐ Experience: 2.5+ Years
+🛠️ Key Skills:
+- Python programming
+- Django
+- Flask
+- REST APIs
+- SQL/NoSQL databases
+Apply Link:
+https://lnkd.in/dikrkbEe
+🌐 Website:
+www.trilokninfotech.com
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 20: Python Developer | Digi Succeed
+Job reference: 6def055811ffc69abbcee3ba1ffbcbf8
+Country/Location: Remote / Work From Home
+
+🚨 WE ARE HIRING – PYTHON DEVELOPER
+Company: Digi Succeed
+We are looking for a skilled Python Developer who can develop a tool/software to convert PDF files into Excel spreadsheets accurately.
+Required Skills:
+- Strong knowledge of Python.
+- PDF to Excel conversion.
+- Experience with PDF extraction and data processing.
+- Knowledge of Pandas, OpenPyXL and PyMuPDF.
+- Ability to handle large PDF files and structured data.
+Work Mode: Remote / Work From Home
+Position: Python Developer
+Experience: Fresher with skills / Experienced
+📩 Interested candidates can share their resumes on WhatsApp:
+7696395569
+Join our team and work on an exciting development project!
+#Hiring
+#PythonDeveloper
+#RemoteJobs
+#WorkFromHome
+#Python
+#DigiSucceed
+#SoftwareDeveloper
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 21: Python Developer | unknown
+Job reference: ca01478ce65b160075e1143628c61ad5
+Country/Location: Noida, Sector 132 | WFO
+Apply URL: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FeHJSJkCt&urlhash=GCmD&mt=rDweKyJeREHvYeUtf6YBAxz6g9FM9t_kgu2z38iDIGwQdzvIGYA1yt-TtUAkuHXpDklpP2ZCroz2x5RCTrQP8cV_grIXXjM3rzXCtID-Arn6OD9C66VwMq9cvq25KC8GE2l7BJa_I25p94bvPfWQrVLnRROw3hL_YMLZz1wtyPK7LcRlShTuNCshDl0U33s&isSdui=true
+
+🚨 TECH GRADUATES, DON'T MISS THIS! | UP TO 5 LPA | MULTIPLE OPENINGS
+Go Trust is hiring through AccioJob's Noida Campus Drive!
+🎯 CTC: ₹5 LPA
+🎓 Degrees: All Degrees
+💻 Branches: All Branches
+📅 Batch: 2023–2027
+📍 Location: Noida, Sector 132 | WFO
+👇 Register Now:
+1️⃣ Python Developer –
+https://lnkd.in/eHJSJkCt
+2️⃣ Software Developer –
+https://lnkd.in/e7Byvwvj
+Selection Process:
+Coding Round at AccioJob + Technical Interview at Go Trust's Noida Office + Virtual Technical Interview
+
+----------------------------------------------------------------------
+
+## Job 22: Senior Python API Developer | unknown
+Job reference: 8158d239bd43765462a3253a2c423dcc
+Country/Location: Phoenix, AZ (Hybrid)
+
+CLOZR IS HIRING | 4 OPEN ROLES TO CLOSE OUT 2026
+We're ending the year with four opportunities across AI, cloud, DevOps, and geospatial technology.
+Senior Python API Developer – Phoenix, AZ (Hybrid)
+AWS Connect Engineer – Sacramento, CA (Onsite)
+DevOps Engineer (Azure / AKS) – Plano, TX (Hybrid)
+Senior Geospatial Application Developer – NY/NJ (Hybrid)
+These are specialized roles with specific technical and location requirements.
+Please review the full qualifications before applying.
+Interested?
+Send your PDF resume to
+team@clozr.xyz
+with the subject line Role – Your Name.
+Include your contact details, current company, and years of experience.
+You can also DM us directly.
+Our team is taking a short holiday break. Apply now, and we'll reconnect with candidates in early January.
+Know someone who could be a great fit? Tag them in the comments.
+Happy holidays from the Clozr team!
+Hire Faster. Hire Smarter. Hire Clozr.
+#Hiring
+#Python
+#FastAPI
+#AmazonConnect
+#Salesforce
+#DevOps
+#AKS
+#Kubernetes
+#GIS
+#ArcGIS
+#Clozr
+
+----------------------------------------------------------------------

@@ -9,7 +9,7 @@ set "PROJECT_ROOT=D:\ird-projects\sahil_projects\my_jobbots_automation"
 set "CHROME_PORT=9222"
 set "CHROME_PROFILE=C:\chromedebug"
 set "API_HOST=127.0.0.1"
-set "API_PORT=8000"
+set "API_PORT=8081"
 
 ECHO ==============================================================
 ECHO    JobBots - LinkedIn FastAPI

@@ -1,0 +1,60 @@
+# One Docker project "jobbots" with both services: postgres + n8n.
+# Start it with docker-services/start_services.bat (it reads the project root .env).
+name: jobbots
+
+services:
+  postgres:
+    image: postgres:19.0-alpine
+    container_name: jobbots_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?set it in the project .env}
+      POSTGRES_USER: ${POSTGRES_USER:?set it in the project .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in the project .env}
+      TZ: Asia/Kolkata
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5433}:5432"
+    volumes:
+      # Postgres 18+ images keep the data in a versioned folder below this path.
+      - jobbots_pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  n8n:
+    image: n8nio/n8n:${N8N_VERSION:-3.6.5}
+    container_name: jobbots_n8n
+    restart: unless-stopped
+    ports:
+      - "5678:5678"
+    environment:
+      N8N_HOST: "localhost"
+      WEBHOOK_URL: "http://localhost:5678"
+      N8N_PROTOCOL: "http"
+      N8N_PORT: 5678
+      N8N_SECURE_COOKIE: "false"
+      GENERIC_TIMEZONE: Asia/Kolkata
+      TZ: Asia/Kolkata
+      # Keep what the existing workflows relied on under n8n 1.x.
+      N8N_BLOCK_ENV_ACCESS_IN_NODE: "false"
+      N8N_UNVERIFIED_PACKAGES_ENABLED: "true"
+      N8N_RUNNERS_TASK_TIMEOUT: "300"
+    volumes:
+      - n8n_data:/home/node/.n8n
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:5678/healthz/readiness || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 300s
+
+volumes:
+  jobbots_pgdata:
+    external: true
+    name: jobbots_pgdata
+  # Existing n8n data: workflows, credentials and the encryption key.
+  n8n_data:
+    external: true
+    name: n8n_n8n-data

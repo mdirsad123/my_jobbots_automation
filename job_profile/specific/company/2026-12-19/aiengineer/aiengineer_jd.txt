@@ -1,0 +1,175 @@
+# Role Group: AI Engineer
+# Market Mode: ALL_MARKETS
+# Emails: pranavi@cis-tec.com, daksh@key2source.com
+# postedbyurl: https://www.linkedin.com/in/sripad-deshmukh-93b01724a, https://www.linkedin.com/in/vinni-vaishnavi-6a5b982ba
+# Jobs included: 3
+======================================================================
+
+## Job 1: PYTHON DEVELOPER | unknown
+Job reference: 4e83dcdf3661c45f85092e2fb15a80a2
+Country/Location: Texas, USA (Remote)
+
+🚀 WE'RE HIRING: AI/ML + PYTHON DEVELOPER 🚀
+CIS Technology is looking for talented AI/ML and Python Developers for exciting technology opportunities!
+📍 Location: Texas, USA (Remote)
+💼 Experience: 0–5 Years
+💰 Pay Rate: $60+/Hour
+🤝 Visa: F1 OPT / STEM OPT
+📄 Engagement: C2C / W2
+🔹 Required Technical Skills:
+- Python Programming
+- Artificial Intelligence (AI)
+- Machine Learning (ML)
+- Generative AI & LLMs
+- Deep Learning
+- TensorFlow / PyTorch
+- Scikit-learn
+- Django / Flask / FastAPI
+- REST APIs & Microservices
+- SQL & Database Management
+- AWS / Azure / GCP
+- Git & Version Control
+🔹 Key Responsibilities:
+- Develop and maintain Python applications.
+- Build and integrate AI/ML models.
+- Work with machine learning algorithms.
+- Develop and optimize APIs.
+- Implement AI-powered solutions.
+- Collaborate with development and data science teams.
+📩 INTERESTED CANDIDATES
+Email:
+pranavi@cis-tec.com
+Please share your updated resume through LinkedIn DM or email.
+#Hiring
+#AIMLDeveloper
+#PythonDeveloper
+#ArtificialIntelligence
+#MachineLearning
+#GenerativeAI
+#PythonJobs
+#LLM
+#DeepLearning
+#TensorFlow
+#PyTorch
+#C2CJobs
+#W2Jobs
+#F1OPT
+#STEMOPT
+#RemoteJobs
+#TexasJobs
+#CISTechnology
+
+----------------------------------------------------------------------
+
+## Job 2: SENIOR AI ENGINEER | unknown
+Job reference: fb03b42f6be17641960789df5c0984e3
+Country/Location: Princeton, NJ | New York, NY | Chicago, IL | Dallas, TX | Irving, TX | San Jose, CA | South Charleston, WV
+Apply URL: https://www.linkedin.com/groups/6773411/?q=highlightedFeedForGroups&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7539715885759086592
+
+🚀 WE ARE HIRING | AI LEAD / SENIOR AI ENGINEER 🚀
+📌 Employment Type: Full-Time
+📍 Locations: Princeton, NJ | New York, NY | Chicago, IL | Dallas, TX | Irving, TX | San Jose, CA | South Charleston, WV
+🔹 Mandatory Skills:
+✅ Generative AI & Large Language Models (LLMs)
+✅ Retrieval-Augmented Generation (RAG)
+✅ Agentic AI / Multi-Agent Systems
+✅ AI Solution Architecture
+✅ Strong Python Development
+✅ LangChain, LlamaIndex, Semantic Kernel, CrewAI, AutoGen
+✅ Vector Databases & Knowledge Retrieval
+✅ Azure OpenAI / AWS Bedrock / Google Vertex AI
+✅ AI Observability & Monitoring
+✅ MLOps / LLMOps
+✅ Enterprise AI Deployments
+✅ AI Security, Governance & Scalability
+📩 Interested candidates can share their updated resumes at:
+📧
+daksh@key2source.com
+#Hiring
+#FullTimeJobs
+#AIJobs
+#AIEngineer
+#AILead
+#GenerativeAI
+#GenAI
+#LLM
+#RAG
+#AgenticAI
+#Python
+#LangChain
+#AWSBedrock
+#AzureOpenAI
+#VertexAI
+#MLOps
+#LLMOps
+#USJobs
+#Key2Source
+…
+more
+
+----------------------------------------------------------------------
+
+## Job 3: Python Backend Engineer | unknown
+Job reference: b2e84b608729041f881ba27abd6c2f04
+Country/Location: Remote
+
+🚨 URGENT HIRING | Python Backend Engineers – Remote
+experienced Python professionals for immediate client requirements.
+📍 Location: Remote
+💼 Employment Type: Full-Time
+⏳ Notice Period: Immediate (December 2026 joiners only)
+👥 Open Positions: 2
+1️⃣ Python Backend Engineer
+Experience: 3–5 Years
+Budget: ₹8–10 LPA
+Required Skills:
+- Strong hands-on Python backend development.
+- FastAPI, Django or Flask.
+- REST APIs and third-party integrations.
+- SQL/NoSQL, database design and query optimization.
+- LLMs, RAG, embeddings and prompt engineering.
+- AI agents, tool calling and agentic workflows.
+- Asynchronous programming and system design.
+- Docker, Linux, CI/CD and AWS/Azure/GCP.
+Good to Have: LangChain, LangGraph, LlamaIndex, MCP, A2A, Vector Databases, Kafka and RabbitMQ.
+2️⃣ Principal Backend Engineer – Python, AI & Agentic Systems
+Overall Experience: 15+ Years
+Relevant Python Experience: 3–5+ Years
+Budget: ₹15–20 LPA
+Required Skills:
+- Strong hands-on Python backend development.
+- FastAPI, Django or Flask.
+- Enterprise architecture and system design.
+- Microservices and distributed systems.
+- Event-driven architecture and scalability.
+- PostgreSQL, MySQL, MongoDB and Redis.
+- LLM integrations and AI-powered applications.
+- Autonomous AI agents and multi-agent workflows.
+- Tool calling, context engineering and prompt orchestration.
+- Technical leadership, mentoring and end-to-end engineering ownership.
+📩 How to Apply?
+Interested candidates and staffing partners can share updated CVs with the following details:
+- Candidate Name
+- Primary Skills
+- Total & Relevant Experience
+- Current Company
+- Current & Expected CTC
+- Notice Period
+- Current & Preferred Location
+- Highest Qualification
+- Email & Contact Number
+- Interview Availability
+Only immediate joiners available to join in December 2026 will be considered.
+#Hiring
+#PythonDeveloper
+#BackendEngineer
+#AgenticAI
+#GenerativeAI
+#LLM
+#FastAPI
+#RemoteJobs
+#ImmediateJoiners
+#PythonHiring
+#ITJobs
+
+----------------------------------------------------------------------

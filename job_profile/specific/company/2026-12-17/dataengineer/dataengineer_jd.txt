@@ -1,0 +1,48 @@
+# Role Group: Data Engineer
+# Market Mode: ALL_MARKETS
+# Emails: jeet@iconma.com
+# postedbyurl: https://www.linkedin.com/in/jeet-pandey-674434149
+# Jobs included: 1
+======================================================================
+
+## Job 1: Data Engineer | unknown
+Job reference: cce3954f7579367ea66a8e3e41efd4ca
+Country/Location: Remote
+
+Looking for
+#Azure_Databricks_Engineer
+for our client based in Remote . Strong Data Engineer with recent experience with Azure . Please share resume at
+jeet@iconma.com
+.
+Note : Do share visa status , current location and LinkedIn address along with resume .
+C2C is only for H1b
+Role : Azure Databricks Data Engineer – PySpark
+Location: Remote
+Duration: 9-10 months
+Description:
+Job Summary
+We are looking for a skilled Databricks & Python Developer with 3–5 years of IT experience and strong expertise in data engineering, ETL development, and cloud-based data processing.
+The ideal candidate should have hands-on experience developing scalable data pipelines using Azure Databricks, Python, PySpark, and SQL, along with a good understanding of data integration, transformation, and performance optimization.
+Key Responsibilities:
+Develop scalable PySpark solutions for data ingestion, transformation, and processing.
+Design and maintain ETL/ELT pipelines across Bronze, Silver, Gold, and curated data layers.
+Build and optimize Delta Lake tables and Databricks Lakehouse workloads.
+Implement data governance using Unity Catalog, including catalogs, schemas, tables, lineage, and access controls.
+Configure and maintain RBAC and secure access patterns for data, jobs, and Databricks resources.
+Develop and manage Databricks Asset Bundles (DAB) for standardized application and data-pipeline deployment.
+Implement CI/CD, deployment automation, environment promotion, and release management across Dev, QA/UAT, and Production.
+Build and orchestrate Databricks jobs and workflows for scheduled and dependency-based processing.
+Support Genie / AI Agent capabilities, semantic data products, and AI-driven analytics use cases.
+Perform PySpark/SQL performance tuning, troubleshooting, data-quality validation, monitoring, and production support.
+Preferred / Added Advantage:
+Experience developing Genie / AI Agents and conversational analytics solutions.
+Experience with Databricks semantic models and AI-enabled data products.
+Experience with Databricks Lakebase PostgreSQL is an added advantage.
+Exposure to Terraform / Infrastructure as Code and automated Databricks environment provisioning.
+Years of Experience:
+10.00 Years of Experience
+Skills:
+Category Name Required Importance
+Analytics PySpark Yes 1
+
+----------------------------------------------------------------------

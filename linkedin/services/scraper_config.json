@@ -1,41 +1,26 @@
 {
   "search_keywords": [
-    "#aiengineer AND #hiring",
-    "\"GenAI Engineer\" AND hiring",
-    "\"Generative AI Engineer\" AND hiring",
-    "\"Agentic AI Engineer\" AND hiring",
-    "\"LLM Engineer\" AND hiring",
-    "\"RAG Engineer\" AND hiring",
-    "#aiengineer",
-    "#awsdataengineer AND #hiring",
-    "\"AWS Glue Developer\" AND hiring",
-    "\"AWS ETL Developer\" AND hiring",
-    "\"Redshift Developer\" AND hiring",
-    "\"AWS Data Engineer\"",
-    "#dataengineer AND #hiring",
-    "\"Data Engineer\" AND hiring",
-    "\"ETL Engineer\" AND hiring",
-    "#dataengineer",
-    "#pythondeveloper",
-    "#python",
     "(\"Python Developer\" OR \"Python Backend Engineer\" OR \"Python Software Engineer\" OR \"Backend Developer Python\" OR \"Backend Engineer Python\")",
     "(\"FastAPI Developer\" OR \"Flask Developer\" OR \"Django Developer Python\" OR \"Python API Developer\")",
     "(\"Python Automation Engineer\" OR \"Software Engineer Python\" OR \"Software Developer Python\")",
+    "#pythondeveloper AND #hiring",
+    "(\"AI Engineer\" OR \"AI/ML Engineer\" OR \"ML Engineer\" OR \"Machine Learning Engineer\" OR \"AI Automation Engineer\" OR \"Artificial Intelligence Engineer\")",
+    "(\"GenAI Engineer\" OR \"Generative AI Engineer\" OR \"LLM Engineer\" OR \"Applied AI Engineer\" OR \"AI Application Developer\" OR \"GenAI Application Developer\")",
+    "(\"Agentic AI Engineer\" OR \"AI Agent Engineer\" OR \"RAG Engineer\" OR \"LLM Integration Engineer\" OR \"AI Backend Engineer\" OR \"Intelligent Automation Developer\")",
+    "#aiengineer AND #hiring",
     "(\"Data Engineer\" OR \"AWS Data Engineer\" OR \"Azure Data Engineer\" OR \"GCP Data Engineer\" OR \"Cloud Data Engineer\")",
-    "(\"Data Platform Engineer\" OR \"Data Pipeline Engineer\" OR \"Data Integration Engineer\")",
-    "(\"ETL Developer\" OR \"ETL Engineer\" OR \"PySpark Developer\" OR \"Big Data Engineer\")",
-    "(\"Snowflake Data Engineer\" OR \"Databricks Engineer\" OR \"Data Warehouse Engineer\" OR \"Analytics Engineer\")",
-    "(\"AWS Glue Developer\" OR \"Azure Data Factory Engineer\" OR \"Google Cloud Data Engineer\")",
-    "(\"AI Automation Engineer\" OR \"AI Engineer\" OR \"AI/ML Engineer\" OR \"ML Engineer\" OR \"Machine Learning Engineer\")",
-    "(\"Artificial Intelligence Engineer\" OR \"GenAI Engineer\" OR \"Generative AI Engineer\" OR \"GenAI Application Developer\")",
-    "(\"LLM Engineer\" OR \"LLM Integration Engineer\" OR \"AI Backend Engineer\" OR \"Applied AI Engineer\" OR \"AI Application Developer\")",
-    "(\"RAG Engineer\" OR \"AI Agent Engineer\" OR \"Intelligent Automation Developer\")",
+    "(\"ETL Developer\" OR \"ETL Engineer\" OR \"PySpark Developer\" OR \"Big Data Engineer\" OR \"Data Pipeline Engineer\")",
+    "(\"Snowflake Data Engineer\" OR \"Databricks Engineer\" OR \"Data Warehouse Engineer\" OR \"Analytics Engineer\" OR \"Data Platform Engineer\")",
+    "(\"AWS Glue Developer\" OR \"AWS ETL Developer\" OR \"Redshift Developer\" OR \"Azure Data Factory Engineer\" OR \"Data Integration Engineer\")",
+    "#dataengineer AND #hiring",
+    "(\"Quant Developer\" OR \"Quantitative Developer\" OR \"Quant Engineer\" OR \"Quantitative Engineer\")",
+    "(\"Quant Trader\" OR \"Quantitative Trader\" OR \"Algo Trader\" OR \"Algorithmic Trader\" OR \"Systematic Trader\")",
+    "(\"Quant Analyst\" OR \"Quantitative Analyst\" OR \"Quant Researcher\" OR \"Quantitative Researcher\")",
     "(\"Algorithmic Trading Developer\" OR \"Algo Trading Developer\" OR \"Algotrading Developer\" OR \"Python Trading Developer\")",
-    "(\"Trading Systems Engineer\" OR \"Trading Platform Developer\" OR \"Trading Software Engineer\" OR \"Trading Automation Engineer\")",
-    "(\"Broker API Developer\" OR \"Brokerage API Developer\" OR \"Broker Integration Developer\" OR \"Execution Systems Developer\")",
-    "(\"FinTech Python Developer\" OR \"Financial Software Engineer\" OR \"Trade Automation Developer\")",
-    "#python",
-    "#algotrading"
+    "(\"Trading Systems Engineer\" OR \"Trading Platform Developer\" OR \"Trading Software Engineer\" OR \"HFT Developer\" OR \"Low Latency Developer\")",
+    "(\"Broker API Developer\" OR \"Execution Systems Developer\" OR \"Trading Automation Engineer\" OR \"FinTech Python Developer\" OR \"Financial Software Engineer\")",
+    "#quant AND #hiring",
+    "#algotrading AND #hiring"
   ],
   "target_roles": {
     "pythondeveloper": [
@@ -71,7 +56,9 @@
       "analytics engineer",
       "aws glue developer",
       "azure data factory engineer",
-      "google cloud data engineer"
+      "google cloud data engineer",
+      "aws etl developer",
+      "redshift developer"
     ],
     "aiengineer": [
       "ai automation engineer",
@@ -90,7 +77,8 @@
       "ai application developer",
       "rag engineer",
       "ai agent engineer",
-      "intelligent automation developer"
+      "intelligent automation developer",
+      "agentic ai engineer"
     ],
     "fintech_algotrading": [
       "algorithmic trading developer",
@@ -107,7 +95,23 @@
       "financial software engineer",
       "trade automation developer",
       "trading software engineer",
-      "broker integration developer"
+      "broker integration developer",
+      "quant developer",
+      "quantitative developer",
+      "quant engineer",
+      "quantitative engineer",
+      "quant trader",
+      "quantitative trader",
+      "algo trader",
+      "algorithmic trader",
+      "systematic trader",
+      "quant analyst",
+      "quantitative analyst",
+      "quant researcher",
+      "quantitative researcher",
+      "hft developer",
+      "low latency developer",
+      "trading infrastructure engineer"
     ]
   },
   "blocked_title_keywords": [
@@ -214,6 +218,6 @@
   "max_required_years": 4,
   "enforce_max_required_years": false,
   "max_stagnant_scrolls": 3,
-  "search_content_type": "all_posts",
+  "search_content_type": "job_posts",
   "job_market_mode": "ALL_MARKETS"
 }

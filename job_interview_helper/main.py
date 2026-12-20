@@ -3,7 +3,11 @@ from fastapi import FastAPI, Request
 
 from get_answer_cohere import get_answer_cohere
 
-BOT_TOKEN = "8494944485:AAHrAvgwtepTyPeUCi6Fgw8zsDiPPm99scI"
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 TELEGRAM_API = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
 app = FastAPI()

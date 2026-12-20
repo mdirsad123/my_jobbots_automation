@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-17",
+  "job_market_mode": "ALL_MARKETS",
+  "max_required_years": 4,
+  "source": "postgresql",
+  "total_raw_records": 71,
+  "eligible_classified": 37,
+  "excluded_counts": {
+    "excluded_experience": 25,
+    "excluded_non_hiring": 8,
+    "duplicate": 1
+  },
+  "group_counts": {
+    "pythondeveloper": 30,
+    "dataengineer": 1,
+    "aiengineer": 6,
+    "fintech_algotrading": 0
+  },
+  "emitted_groups": [
+    "pythondeveloper",
+    "dataengineer",
+    "aiengineer"
+  ],
+  "omitted_zero_groups": [
+    "fintech_algotrading"
+  ],
+  "records": [
+    {
+      "job_hashkey": "2e1ad1700c1ef31cf661deccee62da7d",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ years exceeds max"
+    },
+    {
+      "job_hashkey": "8408ad682f941e8d82c267be2e8321b5",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 10+ years exceeds max"
+    },
+    {
+      "job_hashkey": "c98fc49eae2167bb68bf07206a50f7f4",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 5+ years exceeds max"
+    },
+    {
+      "job_hashkey": "544182009ac9b650264b5ce4d4b9918e",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend development role"
+    },
+    {
+      "job_hashkey": "0b6f7b11d388eebbc8ab332aadd7ea77",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ or 8+ exceeds max"
+    },
+    {
+      "job_hashkey": "203f4f8754cfff15eb88586e32d08ed4",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "USA Python developer role"
+    },
+    {
+      "job_hashkey": "94d584cd2ca34cdb921c11a467a18a53",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Hyderabad Python developer role"
+    },
+    {
+      "job_hashkey": "a017b0c12d0601bc57fa89b8a03e08df",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7-11 years exceeds max"
+    },
+    {
+      "job_hashkey": "8d58f9f4e8f7563199cd56e1c6c84af7",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7-10 years exceeds max"
+    },
+    {
+      "job_hashkey": "1a35b544f2af828f5addb18d02b30d4d",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ years exceeds max"
+    },
+    {
+      "job_hashkey": "7e196e336fae9af72e9c6f4330e2d099",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Entry-level Python developer role"
+    },
+    {
+      "job_hashkey": "087bba47d94e7a18e2c8e634e339c401",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Austin Python developer role"
+    },
+    {
+      "job_hashkey": "431932800b7b5736ab9943d647fa9231",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Remote Python developer role"
+    },
+    {
+      "job_hashkey": "3f8e34488e422a3e00288323abf33892",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 8+ years exceeds max"
+    },
+    {
+      "job_hashkey": "19fd36298e513c4fb378f0867aca782a",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "1c9405641dad4b646a569a34a52aba02",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7-10 years exceeds max"
+    },
+    {
+      "job_hashkey": "0e250875daec6075e5b24a48ce0b8756",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "GenAI/Agentic AI full-stack role"
+    },
+    {
+      "job_hashkey": "c2067ffb5b363e168d10b8c6d0db501d",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 9+ years exceeds max"
+    },
+    {
+      "job_hashkey": "3b21005ba479b2d2c72c089fdec7d147",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "32233a16426dd6be26d2c9db5e736872",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "USA Python developer role"
+    },
+    {
+      "job_hashkey": "4740896e2ac986ca724a0348d9dbf95e",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "USA Python developer 0-5 yrs"
+    },
+    {
+      "job_hashkey": "5858674b898d6654863e783fc76e8fd2",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ years exceeds max"
+    },
+    {
+      "job_hashkey": "d8d4c1e3d3bc0e141c5f13466abcb91d",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ years exceeds max"
+    },
+    {
+      "job_hashkey": "90193a40baefafaedab76df402edb5ca",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic internship posting, not specific"
+    },
+    {
+      "job_hashkey": "5db3993e0f4ddd435c015dae23d80fd3",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "203996c825251748fb41846fb4263fbf",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ years exceeds max"
+    },
+    {
+      "job_hashkey": "1ecbf1238d44cd3016ccbcc8cb0be5a7",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "d29bdda12dcc4dd7aa4e18241fee03d3",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Pune fresher Python role"
+    },
+    {
+      "job_hashkey": "675f310cc59fd26af0e34be1eb75fc8d",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "Junior ML engineer role"
+    },
+    {
+      "job_hashkey": "df7941f6603c9cbc3124abbb088935b6",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 6 years exceeds max"
+    },
+    {
+      "job_hashkey": "18d111c8c9e486ece0ab9a9fea2ebbda",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 8+ years exceeds max"
+    },
+    {
+      "job_hashkey": "cce3954f7579367ea66a8e3e41efd4ca",
+      "decision": "grouped",
+      "group": "dataengineer",
+      "reason": "Azure Databricks data engineer"
+    },
+    {
+      "job_hashkey": "594ca764a8040dd6724246a5d49db78f",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 9-12 years exceeds max"
+    },
+    {
+      "job_hashkey": "7c1227ceec358d2e7555d925ec934f8c",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 10+ years exceeds max"
+    },
+    {
+      "job_hashkey": "d7c43e3e2659f6616074e831dc2fb885",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "Full stack AI engineer"
+    },
+    {
+      "job_hashkey": "f88b885172fb6ac2dce844225ded7aa2",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 7+ years exceeds max"
+    },
+    {
+      "job_hashkey": "736681886e042a8e277ce2dc597a0567",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "aace412f3c02eb4ca648955f67726f9d",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 8+ years exceeds max"
+    },
+    {
+      "job_hashkey": "5918e2c680965769452d24033579c685",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "ab453f2c5062cb6c0749091735285a0d",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "2ac0b97dcad5b64895056fbbc96b2ed0",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 6+ years exceeds max"
+    },
+    {
+      "job_hashkey": "ca0c498ec515028baed38af7182b58d6",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "cc465620cb9ab65df25ae6cc95d5fd91",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Indore Python developer role"
+    },
+    {
+      "job_hashkey": "48711423ea6032a6711be09c404a4703",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 9+ years exceeds max"
+    },
+    {
+      "job_hashkey": "e23c75a0f97bb3664b98f9acbf61de05",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "e0bbfad51529280690e10b4a4e880871",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "7f80b75124fb48a6ad5da9f981cf4a2a",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "fc89530789dc8ded86e311d1ace4d873",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic IT hiring post, not specific"
+    },
+    {
+      "job_hashkey": "993f61c521c1d0d187b78d774ff61f4a",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Worldwide remote Python role"
+    },
+    {
+      "job_hashkey": "8930506bb6308bf1199cb054fa2c0a5f",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic multiple-role hiring post"
+    },
+    {
+      "job_hashkey": "83af16a2699a060465e90ca9d6b78840",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience 8+ years exceeds max"
+    },
+    {
+      "job_hashkey": "ccb12cbea16417603ec0c3fe0b4067b5",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Job list promotion, not specific"
+    },
+    {
+      "job_hashkey": "ad35dad9ec782f4fbcd337b5b4c7229f",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Bangalore Python developer role"
+    },
+    {
+      "job_hashkey": "0578bfe179f46ea340f8b75a62b55b83",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Generic contract job listing"
+    },
+    {
+      "job_hashkey": "7587737f409053733caf2b12ebaad8a0",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Ahmedabad Python developer role"
+    },
+    {
+      "job_hashkey": "40e6bebddcec2dbea1b12c97473065a9",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Consultant marketing post, not vacancy"
+    },
+    {
+      "job_hashkey": "27bfc8f5d5a5363a2f33824a5af44d0c",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Walk-in drive generic post"
+    },
+    {
+      "job_hashkey": "c63224d5a5a57e69c3baad4f147af2fe",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Chennai fresher Python role"
+    },
+    {
+      "job_hashkey": "8911eea8a10a69b2ef7a7c09a0715ddb",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Mumbai fresher Python role"
+    },
+    {
+      "job_hashkey": "b99e9fc8af52738d2769a03caf0b2db5",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Indore Python developer 0-3 yrs"
+    },
+    {
+      "job_hashkey": "f9984b7c1086c61404e4ddb177d5f718",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience requirement exceeds max allowed years"
+    },
+    {
+      "job_hashkey": "b053beec778551e8f546218afb258a7c",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience requirement exceeds max allowed years"
+    },
+    {
+      "job_hashkey": "ecf224dcb69adcd128b1af4fd2e3e8e8",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_experience: Experience requirement exceeds max allowed years"
+    },
+    {
+      "job_hashkey": "6e94a0e68040debca1f9e10f9c69f905",
+      "decision": "excluded",
+      "group": null,
+      "reason": "duplicate of ecf224dcb69adcd128b1af4fd2e3e8e8"
+    },
+    {
+      "job_hashkey": "089bdcc375908a47700a3bfd5918230e",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend/API development role"
+    },
+    {
+      "job_hashkey": "e38f57e2ed4baa6d92dbaed7a7ab59b7",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend/API development role"
+    },
+    {
+      "job_hashkey": "7b2ee56ec11c9ef4caef1e667b247ee6",
+      "decision": "excluded",
+      "group": null,
+      "reason": "excluded_non_hiring: Job seeker portfolio, not a hiring ad"
+    },
+    {
+      "job_hashkey": "25da8b9d0405ffb2a81fa3aa02c4cb16",
+      "decision": "grouped",
+      "group": "pythondeveloper",
+      "reason": "Python backend/API development role"
+    },
+    {
+      "job_hashkey": "60b692af9cdcd1018017c4d7c7f1cc60",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "AI/ML engineering and RAG development"
+    },
+    {
+      "job_hashkey": "d78b84fd935f1dd2ac60c7bf26547555",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "AI/ML engineering and RAG development"
+    },
+    {
+      "job_hashkey": "f412859b1c9300950d6f12d99c313467",
+      "decision": "grouped",
+      "group": "aiengineer",
+      "reason": "AI/ML engineering and RAG development"
+    }
+  ]
+}

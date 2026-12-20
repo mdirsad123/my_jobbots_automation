@@ -1,0 +1,19 @@
+Subject: Application for AI Engineer
+
+Dear Hiring Team,
+
+I am writing to apply for the AI Engineer role. I am a Python developer and data engineer who wants to grow in AI engineering work built around Python backends, API integration, AI automation and data pipelines.
+
+Relevant work from my experience:
+- Built and maintained Python REST APIs using Flask and MySQL for business applications.
+- Developed AWS Glue/PySpark ETL pipelines for invoice, remittance and credit-memo data.
+- Integrated Oracle ORDS/REST APIs and automated finance-document generation with monitoring and error handling.
+
+My skills also include FastAPI, LLM APIs, prompt automation, RAG concepts, Docker and CI/CD. I would welcome the chance to discuss how my Python, API and data engineering background could support your team.
+
+Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

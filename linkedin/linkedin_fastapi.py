@@ -1,9 +1,14 @@
 """JobBots synchronous FastAPI endpoints for n8n (no JSON body required).
 
 Install as: <project_root>/linkedin/linkedin_fastapi.py
-Run: python -m uvicorn linkedin.linkedin_fastapi:app --host 127.0.0.1 --port 8000
+Run: python -m uvicorn linkedin.linkedin_fastapi:app --host 127.0.0.1 --port 8081
 
-POST /api/v1/scraper (and the nine other service endpoints) takes NO BODY.
+NEW FLOW (PostgreSQL + five AI providers, every step waits until it is really finished):
+scraper -> import-jobs -> ai-job-grouping -> ai-cv-match -> ai-cv-generator -> email-sender
+On demand: POST /api/v1/on-demand with {"role", "jd_text", "tag"}.  Status: GET /api/v1/ai-health
+
+OLD FLOW (ChatGPT ZIP files), kept until the new one is proven:
+POST /api/v1/scraper (and the nine other old service endpoints) takes NO BODY.
 The current Windows host date is selected when the request begins. Each POST
 starts its original service in an isolated subprocess, blocks the HTTP response
 until it exits, then reports success/failure and relevant output locations.
@@ -37,10 +42,10 @@ import traceback
 import uuid
 from datetime import date as Date, datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 # This file belongs in <root>/linkedin/linkedin_fastapi.py.
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -57,6 +62,12 @@ ROLE_NAMES = ("pythondeveloper", "dataengineer", "aiengineer", "fintech_algotrad
 # Registry: service aliases and descriptions, for interactive OpenAPI docs.
 SERVICES: dict[str, dict[str, Any]] = {
     "scraper": {"module": "scraper_service", "about": "Scrape LinkedIn feed to dated JSON", "current_date_only": True},
+    "import-jobs": {"module": "import_scraped_jobs", "about": "Store the scraped JSON in PostgreSQL", "ai": True},
+    "ai-job-grouping": {"module": "ai_group_jobs", "about": "Classify new jobs into the four roles; writes the JD files", "ai": True},
+    "ai-cv-match": {"module": "ai_cv_match", "about": "Score JDs against earlier CVs and reuse a good one", "ai": True},
+    "ai-cv-generator": {"module": "ai_cv_generator", "about": "New CV, e-mail and interview preparation for roles without a package", "ai": True},
+    "build-cvs": {"module": "build_cvs", "about": "Rebuild PDF and DOCX from the CV Markdown in the CV_TEMPLATE layout", "ai": True},
+    "on-demand": {"module": "on_demand", "about": "Reuse or generate a CV for one pasted JD", "ai": True},
     "job-grouping": {"module": "chatgpt_job_grouping", "about": "Submit JSON and master prompt to ChatGPT; no ZIP download"},
     "grouping-download": {"module": "chatgpt_job_grouping_zip_downloader", "about": "Download/import dated grouped-JD ZIP"},
     "cv-generator": {"module": "chatgpt_cvs_generator", "about": "Submit four role-specific JD prompts; no CV download"},
@@ -70,7 +81,7 @@ SERVICES: dict[str, dict[str, Any]] = {
 
 app = FastAPI(
     title="JobBots LinkedIn Service API",
-    version="2.0.0",
+    version="3.0.0",
     description=(
         "Each POST takes no JSON body, automatically selects today's Windows local date, "
         "and waits for its service to finish before returning HTTP 200. "
@@ -79,11 +90,22 @@ app = FastAPI(
     ),
 )
 _START_LOCK = threading.Lock()
+# Workers get the environment from before any .env file was loaded, so an edited .env needs no API restart.
+_WORKER_ENV = os.environ.copy()
 
 
 class DateRequest(BaseModel):
     """Internal queue options only. Clients no longer supply a request body."""
     date: str
+    force: bool = False
+    params: dict[str, str] = {}
+
+
+class OnDemandRequest(BaseModel):
+    role: Literal["pythondeveloper", "dataengineer", "aiengineer", "fintech_algotrading"]
+    jd_text: str = Field(min_length=200, max_length=200_000)
+    tag: str = Field("", max_length=41, pattern=r"^([a-z0-9][a-z0-9-]*)?$",
+                     description="Optional short name, e.g. the company: a-z, 0-9 and '-'")
     force: bool = False
 
 
@@ -230,12 +252,12 @@ def _preflight(service: str, day: str) -> None:
             detail=("The connection-request service uses a static POSTED_BY_URLS list, not this date. "
                     "Set JOBBOTS_ALLOW_STATIC_CONNECTIONS=1 only if that list is correct."),
         )
-    if service in {"job-grouping", "regex-grouping"}:
+    if service in {"job-grouping", "regex-grouping", "import-jobs"}:
         if not (SCRAP_ROOT / f"{day}.json").is_file() and not (PROJECT_ROOT / "output" / "scarp" / f"{day}.json").is_file():
             raise HTTPException(status_code=409, detail=f"Scraped JSON missing for {day}")
     if service == "copy-grouped-jobs" and not (GROUPED_ROOT / day).is_dir():
         raise HTTPException(status_code=409, detail=f"Legacy regex grouped folder missing for {day}")
-    if service in {"cv-generator", "email-sender", "linkedin-messages"}:
+    if service in {"cv-generator", "email-sender", "linkedin-messages", "ai-cv-match", "ai-cv-generator", "build-cvs"}:
         folder = COMPANY_ROOT / day
         if not folder.is_dir():
             raise HTTPException(status_code=409, detail=f"Dated role folder missing: {folder}")
@@ -275,8 +297,9 @@ def _enqueue(service: str, payload: DateRequest) -> dict:
                 # n8n may retry the SAME CV-download request while its previous
                 # worker is still active. Reuse that job instead of returning
                 # 409 or starting a duplicate Chrome/Selenium run.
-                if (service == "cv-download" and not payload.force
-                        and old["service"] == service and old["date"] == day):
+                if ((service == "cv-download" or SERVICES[service].get("ai")) and not payload.force
+                        and old["service"] == service and old["date"] == day
+                        and old.get("params", {}) == payload.params):
                     return {**_public_job(old), "already_running": True}
                 raise HTTPException(
                     status_code=409,
@@ -284,6 +307,8 @@ def _enqueue(service: str, payload: DateRequest) -> dict:
                             "job_id": old["job_id"], "service": old["service"]},
                 )
         for old in history:
+            if SERVICES[service].get("ai"):
+                break  # these services skip finished work themselves, so a rerun is always safe
             if old["service"] == service and old["date"] == day:
                 # Avoid unintended repeated messages, email and scraping.
                 if service != "email-sender" and not payload.force and old["status"] == "completed":
@@ -308,6 +333,7 @@ def _enqueue(service: str, payload: DateRequest) -> dict:
             "exit_code": None,
             "error": None,
             "force": bool(payload.force),
+            "params": payload.params,
         }
         _atomic_save(record)
         # Independent worker: long-running Selenium tasks do not block n8n/API.
@@ -322,7 +348,7 @@ def _enqueue(service: str, payload: DateRequest) -> dict:
                     stdout=stream,
                     stderr=subprocess.STDOUT,
                     creationflags=flags,
-                    env=os.environ.copy(),
+                    env=_WORKER_ENV,
                 )
             record["pid"] = child.pid
             # Worker may have marked itself running before this update; never
@@ -340,8 +366,38 @@ def _enqueue(service: str, payload: DateRequest) -> dict:
         return _public_job(_load_job(job_id))
 
 
-def _run_existing_service(service: str, day: str, force: bool) -> Any:
+def _run_ai_service(service: str, day: str, force: bool, params: dict[str, str]) -> dict:
+    """New flow: each step returns its result; an exception means the step failed."""
+    if service == "import-jobs":
+        from linkedin.services.import_scraped_jobs import main
+        return {"new_jobs": main(day)}
+    if service == "ai-job-grouping":
+        from linkedin.helper.ai_group_jobs import main
+        return main(day, force)
+    if service == "ai-cv-match":
+        from linkedin.helper.ai_cv_match import main
+        return main(day, force)
+    if service == "ai-cv-generator":
+        from linkedin.helper.ai_cv_generator import main
+        roles = [role for role in params.get("roles", "").split(",") if role]
+        result = main(day, roles or None, force)
+        if result["results"] and len(result["failed_roles"]) == len(result["results"]):
+            raise RuntimeError(f"No CV could be generated: {', '.join(result['failed_roles'])}. See the log.")
+        return result
+    if service == "build-cvs":
+        sys.path.insert(0, str(PROJECT_ROOT / "job_profile" / "specific" / "src"))
+        from build_cvs import build_day, cv_template
+        return {"cvs_built": build_day(day), "template": cv_template()}
+    if service == "on-demand":
+        from linkedin.helper.on_demand import main
+        return main(params["role"], params["jd_text"], params.get("tag", ""), day, force)
+    raise ValueError(f"Unknown service: {service}")
+
+
+def _run_existing_service(service: str, day: str, force: bool, params: dict[str, str] | None = None) -> Any:
     """Import the original existing service and call its real entry point."""
+    if SERVICES[service].get("ai"):
+        return _run_ai_service(service, day, force, params or {})
     daily = COMPANY_ROOT / day
 
     if service == "scraper":
@@ -421,7 +477,8 @@ def _worker(job_id: str) -> int:
     service = record["service"]
     print(f"START {service} date={record['date']} pid={os.getpid()} cwd={PROJECT_ROOT}", flush=True)
     try:
-        result = _run_existing_service(service, record["date"], record.get("force", False))
+        result = _run_existing_service(service, record["date"], record.get("force", False),
+                                       record.get("params"))
         # Most existing services return None/dict; CLI-oriented services return
         # an integer exit code. Treat nonzero exit as a real failure.
         if (service in {"job-grouping", "grouping-download", "cv-generator", "cv-download"}
@@ -430,6 +487,8 @@ def _worker(job_id: str) -> int:
         record = _load_job(job_id)
         record["status"] = "completed"
         record["exit_code"] = 0
+        if SERVICES[service].get("ai"):
+            record["result"] = result
         record["finished_at"] = utc_now()
         _atomic_save(record)
         print(f"COMPLETE {service} date={record['date']}", flush=True)
@@ -553,7 +612,10 @@ def _artifacts(service: str, day: str) -> tuple[str, list[str], list[str]]:
     scraper_paths = [SCRAP_ROOT / f"{day}.json", PROJECT_ROOT / "output" / "scarp" / f"{day}.json"]
     scraper_file = next((p for p in scraper_paths if p.is_file()), scraper_paths[0])
 
-    if service == "scraper":
+    if SERVICES[service].get("ai"):
+        expected = [company_day / "grouping_audit.json"] if service == "ai-job-grouping" else []
+        folder = scraper_file.parent if service == "import-jobs" else company_day
+    elif service == "scraper":
         expected = [scraper_file]
         folder = scraper_file.parent
     elif service == "job-grouping":
@@ -610,11 +672,12 @@ def _artifacts(service: str, day: str) -> tuple[str, list[str], list[str]]:
     return str(folder), [str(p) for p in expected], missing
 
 
-def _run_and_wait(service: str, force: bool = False) -> dict:
+def _run_and_wait(service: str, force: bool = False, day: str | None = None,
+                  params: dict[str, str] | None = None) -> dict:
     """Block only the request's thread; other API routes remain responsive."""
-    day = today_date()
+    day = day or today_date()
     started = time.monotonic()
-    info = _enqueue(service, DateRequest(date=day, force=force))
+    info = _enqueue(service, DateRequest(date=day, force=force, params=params or {}))
     job_id = info["job_id"]
     already = bool(info.get("already_completed"))
 
@@ -644,6 +707,13 @@ def _run_and_wait(service: str, force: bool = False) -> dict:
             "message": state.get("error") or f"{service} failed. Check logs.",
             "log_tail": _tail_log(job_id),
         })
+
+    if SERVICES[service].get("ai") and not missing:
+        result = state.get("result") or {}
+        failed = result.get("failed_roles") or []
+        return {**base, "success": not failed, "status": "partial" if failed else "completed",
+                "message": f"No provider could answer for: {', '.join(failed)}" if failed else f"{service} completed.",
+                "result": result}
 
     if service == "cv-download" and missing:
         # A role with a source JD may have a ChatGPT ZIP that is not ready yet.
@@ -723,6 +793,76 @@ def _run_and_wait(service: str, force: bool = False) -> dict:
     return response
 
 
+# ----- New flow: PostgreSQL + AI providers. Pass run_date so a run that crosses midnight keeps its date. -----
+
+RunDate = Query(None, description="YYYY-MM-DD, default today", pattern=r"^\d{4}-\d{2}-\d{2}$")
+
+
+@app.get("/api/v1/ai-health", tags=["System"], dependencies=[Depends(_authorize)])
+def ai_health() -> dict:
+    """What the new flow can use right now. Makes no AI call and shows no key."""
+    import socket
+
+    from ai.providers.cohere_api import cohere_keys
+    from ai.settings import env_value, load_ai_config, parse_flag
+    from linkedin.db import check_db
+
+    try:
+        with socket.create_connection(("127.0.0.1", 9222), timeout=1):
+            chrome = True
+    except OSError:
+        chrome = False
+    try:
+        check_db()
+        database = "ok"
+    except Exception as exc:  # shown to the user, never a reason for HTTP 500
+        database = f"{type(exc).__name__}: {exc}"[:300]
+    ready = {"claude_web": chrome, "chatgpt_web": chrome, "claude_api": bool(env_value("ANTHROPIC_API_KEY")),
+             "chatgpt_api": bool(env_value("OPENAI_API_KEY")), "cohere_api": bool(cohere_keys())}
+    providers = [{"name": name, "enabled": enabled, "ready": ready[name]}
+                 for name, enabled in load_ai_config()["flags"].items()]
+    usable = any(item["enabled"] and item["ready"] for item in providers)
+    return {"status": "ok" if usable and database == "ok" else "not_ready", "database": database,
+            "chrome_debugger": chrome, "providers": providers,
+            "cv_template": env_value("CV_TEMPLATE") or "single-column",
+            "email_send_enabled": parse_flag(env_value("EMAIL_SEND_ENABLED"))}
+
+
+@app.post("/api/v1/import-jobs", tags=["New flow"], dependencies=[Depends(_authorize)])
+def run_import_jobs(run_date: str | None = RunDate) -> dict:
+    return _run_and_wait("import-jobs", day=run_date)
+
+
+@app.post("/api/v1/ai-job-grouping", tags=["New flow"], dependencies=[Depends(_authorize)])
+def run_ai_job_grouping(run_date: str | None = RunDate,
+                        force: bool = Query(False, description="Classify all jobs of the day again")) -> dict:
+    return _run_and_wait("ai-job-grouping", force, run_date)
+
+
+@app.post("/api/v1/ai-cv-match", tags=["New flow"], dependencies=[Depends(_authorize)])
+def run_ai_cv_match(run_date: str | None = RunDate, force: bool = Query(False)) -> dict:
+    return _run_and_wait("ai-cv-match", force, run_date)
+
+
+@app.post("/api/v1/ai-cv-generator", tags=["New flow"], dependencies=[Depends(_authorize)])
+def run_ai_cv_generator(run_date: str | None = RunDate,
+                        role: list[Literal["pythondeveloper", "dataengineer", "aiengineer", "fintech_algotrading"]] = Query(
+                            [], description="Only these roles; default every role without a package"),
+                        force: bool = Query(False, description="Write a new CV even if a package exists")) -> dict:
+    return _run_and_wait("ai-cv-generator", force, run_date, {"roles": ",".join(role)} if role else None)
+
+
+@app.post("/api/v1/build-cvs", tags=["New flow"], dependencies=[Depends(_authorize)])
+def run_build_cvs(run_date: str | None = RunDate) -> dict:
+    return _run_and_wait("build-cvs", day=run_date)
+
+
+@app.post("/api/v1/on-demand", tags=["New flow"], dependencies=[Depends(_authorize)])
+def run_on_demand(body: OnDemandRequest) -> dict:
+    """Files go to company/<today>/ondemand_<role>[_<tag>]. No e-mail is sent."""
+    return _run_and_wait("on-demand", body.force, params={"role": body.role, "jd_text": body.jd_text, "tag": body.tag})
+
+
 # HTTP 200 on completion; FastAPI/OpenAPI shows NO request body for these routes.
 @app.post("/api/v1/scraper", tags=["Steps"], dependencies=[Depends(_authorize)])
 def run_scraper(force: bool = Query(False, description="Intentional rerun of today's scraper")) -> dict:
@@ -760,8 +900,8 @@ def run_copy_grouped_jobs(force: bool = Query(False)) -> dict:
 
 
 @app.post("/api/v1/email-sender", tags=["Outreach"], dependencies=[Depends(_authorize)])
-def run_email_sender(force: bool = Query(False)) -> dict:
-    return _run_and_wait("email-sender", force)
+def run_email_sender(force: bool = Query(False), run_date: str | None = RunDate) -> dict:
+    return _run_and_wait("email-sender", force, run_date)
 
 
 @app.post("/api/v1/linkedin-connections", tags=["Outreach"], dependencies=[Depends(_authorize)])
@@ -777,4 +917,4 @@ def run_linkedin_messages(force: bool = Query(False)) -> dict:
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "--worker":
         sys.exit(_worker(sys.argv[2]))
-    print("Run: python -m uvicorn linkedin.linkedin_fastapi:app --host 127.0.0.1 --port 8000")
+    print("Run: python -m uvicorn linkedin.linkedin_fastapi:app --host 127.0.0.1 --port 8081")

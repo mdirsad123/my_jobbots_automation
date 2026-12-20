@@ -1,3 +1,5 @@
+> The new flow and its endpoints are described in the [project README](../README.md). This page covers the old flow.
+
 # JobBots FastAPI — n8n setup
 
 ## Install
@@ -15,13 +17,13 @@ cd D:\ird-projects\sahil_projects\my_jobbots_automation
 .\.venv\Scripts\Activate.ps1
 python -m pip install fastapi uvicorn
 $env:JOBBOTS_API_KEY = "REPLACE_WITH_A_LONG_RANDOM_SECRET"
-python -m uvicorn linkedin.linkedin_fastapi:app --host 127.0.0.1 --port 8000 --workers 1
+python -m uvicorn linkedin.linkedin_fastapi:app --host 127.0.0.1 --port 8081 --workers 1
 ```
 
 If you normally use CMD, activate with `.venv\Scripts\activate.bat` and set the key with `set JOBBOTS_API_KEY=...`.
 
-- Interactive Swagger docs: `http://127.0.0.1:8000/docs`
-- Health: `http://127.0.0.1:8000/health`
+- Interactive Swagger docs: `http://127.0.0.1:8081/docs`
+- Health: `http://127.0.0.1:8081/health`
 - The API uses your activated virtualenv Python to start each worker subprocess.
 - Your existing Chrome remote debugger must be running on `127.0.0.1:9222` and signed in to ChatGPT/LinkedIn for browser steps.
 - Bind only to `127.0.0.1` for local n8n. If n8n runs in Docker, `127.0.0.1` inside the container is **not** your Windows host; use the appropriate host networking configuration (often `host.docker.internal`) and **protect the API with a secret and a firewall**. Do not expose this Selenium control API publicly.
@@ -30,7 +32,7 @@ If you normally use CMD, activate with `.venv\Scripts\activate.bat` and set the 
 ## n8n HTTP Request node
 
 **Method**: `POST`  
-**URL**: `http://127.0.0.1:8000/api/v1/scraper` (replace the final route for each step)  
+**URL**: `http://127.0.0.1:8081/api/v1/scraper` (replace the final route for each step)  
 **Headers**: `Content-Type: application/json`, `X-API-Key: REPLACE_WITH_A_LONG_RANDOM_SECRET`  
 **Body (JSON)**:
 
@@ -59,7 +61,7 @@ This means **accepted**, not finished.
 
 1. Save the `job_id` from the POST response.
 2. Wait 15–30 seconds (n8n Wait node).
-3. Send `GET http://127.0.0.1:8000/api/v1/jobs/<job_id>` with the same `X-API-Key` header.
+3. Send `GET http://127.0.0.1:8081/api/v1/jobs/<job_id>` with the same `X-API-Key` header.
 4. If `status=running` or `queued`, repeat the Wait and GET.
 5. If `status=completed`, trigger the **next** POST endpoint.
 6. If `status=failed`, inspect `GET /api/v1/jobs/<job_id>/logs` and stop/retry after fixing the cause.

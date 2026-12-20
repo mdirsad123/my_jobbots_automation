@@ -7,12 +7,15 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 import time
 import os
+from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
 
 
 def main():
     # Load credentials from environment variables for security
-    linkedin_email = os.getenv('LINKEDIN_EMAIL', 'raj.kumar@gmail.com')  # Replace with your environment variable
-    linkedin_password = os.getenv('LINKEDIN_PASSWORD', 'some_password')  # Replace with your environment variable
+    linkedin_email = os.environ['LINKEDIN_EMAIL']  # Replace with your environment variable
+    linkedin_password = os.environ['LINKEDIN_PASSWORD']  # Replace with your environment variable
 
     # Configure WebDriver with proper options
     service = Service(executable_path='C:/Users/username/my_proj/my_pyautomation/scripts/driver/chromedriver.exe')

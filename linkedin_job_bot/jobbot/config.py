@@ -1,9 +1,15 @@
-settings = {
-    "COHERE_API_KEY": "9vB24Gm6bwijXwSf9RPWMCkgB0Bb46q88f0chuFc", # for mdirsadtech7305@gmail.com
-    "COHERE_API_KEY2": "aRyUD9I9nNy0YtoNF20VTkW1b7R5ajn4mC2qvVxW", # for mdirsa688@gmail.com
-    "COHERE_API_KEY3": "qlSxgO8IHyGfVuZ95aPQ9vFCR37XfjH9C1f7rK73", # for mamu
-    "EMAIL_ADDRESS": "mdirsadtech7305@gmail.com",
-    "EMAIL_PASSWORD": "ippq cczp hwkn jyrl",
-    "LINKEDIN_EMAIL": "mdirsadtech7305@gmail.com",
-    "LINKEDIN_PASSWORD": "Sahil.md_(@#)_123"
-}
+"""Settings come from the project root .env; never put secrets here."""
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+
+settings = {name: os.getenv(name, "") for name in (
+    "COHERE_API_KEY",
+    "COHERE_API_KEY2",
+    "COHERE_API_KEY3",
+    "EMAIL_ADDRESS",
+    "EMAIL_PASSWORD",
+    "LINKEDIN_EMAIL",
+    "LINKEDIN_PASSWORD",
+)}

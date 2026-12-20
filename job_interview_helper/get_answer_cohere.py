@@ -8,7 +8,10 @@ import mss.tools
 import pytesseract
 from PIL import Image
 
-co = cohere.Client("aRyUD9I9nNy0YtoNF20VTkW1b7R5ajn4mC2qvVxW")
+from pathlib import Path
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
+co = cohere.Client(os.environ["COHERE_API_KEY2"])
 
 def take_screenshot() -> str:
     filename = "screen1.png"

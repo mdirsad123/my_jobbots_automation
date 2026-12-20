@@ -1,0 +1,115 @@
+🚨
+HIRING: AI ENGINEER – NEW YORK CITY, NY!
+📍
+Location:
+New York City, NY, USA
+🏢
+Work Mode:
+Fully Onsite (In-Person)
+💼
+Employment:
+Full-time
+💰
+Salary:
+$95,000 – $140,000/year + Bonus
+🔥
+TOP SKILLS
+Python | Artificial Intelligence | Machine Learning | LLMs | AWS Bedrock | RAG Architecture | Prompt Engineering | AI Agents | SQL | Snowflake | DBT | Airflow | AWS | React | Data Engineering
+📌
+REQUIRED SKILLS & EXPERIENCE
+• Experience building and deploying end-to-end AI/ML solutions
+• Strong Python programming skills across AI/ML, backend development, and data engineering
+• Hands-on experience working with Large Language Models (LLMs)
+• Knowledge of RAG architecture, prompt engineering, and agent-based workflows
+• Experience developing document extraction and automation pipelines
+• Familiarity with cloud-based AI services, preferably AWS Bedrock
+• Understanding of data pipelines, workflow automation, and backend services
+• Ability to build scalable AI solutions that solve real-world business problems
+• Strong problem-solving and analytical skills
+🛠️
+TECH STACK
+AI & Machine Learning:
+• Large Language Models (LLMs)
+• AWS Bedrock
+• RAG Architecture
+• AI Agents & Prompt Engineering
+Data Platform:
+• Python & SQL
+• Snowflake
+• DBT
+• Apache Airflow
+Infrastructure & Development:
+• AWS Cloud
+• React
+• Git & CI/CD
+✅
+KEY RESPONSIBILITIES
+• Design and develop AI pipelines to extract structured information from loan files, appraisals, financial statements, and invoices
+• Build full-stack internal AI tools using React and Python APIs
+• Develop RAG systems, AI agents, and autonomous workflows
+• Automate manual processes across asset management and business operations
+• Contribute to data warehouse architecture and data pipeline development
+• Build data quality frameworks and automated quality control processes
+• Develop dashboards and reporting solutions to support portfolio decisions
+💰
+COMPENSATION & BENEFITS
+• Base Salary:
+$95,000 – $140,000 per year
+• Additional discretionary performance-based bonus
+• Competitive compensation based on qualifications and experience
+⚠️
+IMPORTANT REQUIREMENTS
+• Candidates must be able to work
+FULLY ONSITE
+in New York City, NY
+• This is not a remote or hybrid opportunity
+• Strong hands-on AI engineering and implementation experience is preferred
+• Candidates from diverse educational and professional backgrounds are welcome
+• Ability to take ownership of projects from development to deployment
+🌟
+WHY JOIN MONTICELLO?
+Join a collaborative team building modern AI and data systems for real estate finance operations, with opportunities to work on impactful AI solutions and innovative technologies.
+📩
+INTERESTED CANDIDATES:
+DM
+Vinodkumar Rana
+with your updated resume and details.
+#Hiring #AI
+Enginee
+r
+#Artificia
+l
+Intelligence #MachineLe
+a
+rning #PythonJob
+s
+#LLM
+#AWSB
+e
+droc
+k
+#RAG
+#AIAg
+e
+nts
+#
+Generativ
+e
+AI #DataEngin
+e
+ering
+#Snowflake
+#ReactJS
+#
+S
+QLJobs #
+N
+ewYorkJo
+b
+s #OnsiteJob
+s
+#Monticell
+o
+AM
+…
+more

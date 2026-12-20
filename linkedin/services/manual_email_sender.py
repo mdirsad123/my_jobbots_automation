@@ -84,8 +84,10 @@ for _stream in (sys.stdout, sys.stderr):
 
 # Existing email-send configuration remains environment-driven. Never retain a
 # credential fallback in source code; drafts can still be generated/read locally.
-EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "mdirsadtech7305@gmail.com").strip()
-EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "ippq cczp hwkn jyrl").strip()
+from dotenv import load_dotenv
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+EMAIL_ADDRESS = os.getenv("EMAIL_ADDRESS", "").strip()
+EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD", "").strip()
 SMTP_HOST = "smtp.gmail.com"
 SMTP_PORT = 587
 SEND_DELAY_SECONDS = 2
@@ -107,10 +109,18 @@ ROLE_FOLDERS = (
 )
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-EMAIL_HISTORY_PATH = (
-    PROJECT_ROOT / "job_profile" / "specific" / "company" / "email_send_history.json"
-)
+# Sent e-mails are recorded in PostgreSQL (linkedin/helper/email_history.py).
+# Passing an explicit history_path to the functions below uses a JSON file instead.
+EMAIL_HISTORY_PATH: Path | None = None
 EMAIL_HISTORY_WINDOW_DAYS = 30
+
+
+def email_send_enabled() -> bool:
+    """EMAIL_SEND_ENABLED=false in .env turns every run into a preview (nothing is sent)."""
+    from ai.settings import env_value, parse_flag
+
+    return parse_flag(env_value("EMAIL_SEND_ENABLED"))
+
 
 # ============================================================================
 # EMAIL REGEX
@@ -435,7 +445,9 @@ def load_email_reply(file_path: str | Path) -> tuple[str, str]:
         body_lines = lines[:]
     while body_lines and (not body_lines[0].strip() or re.match(r"^\s*(?:To|From|Cc|Bcc)\s*:", body_lines[0], re.I)):
         body_lines.pop(0)
-    body = "\n".join(body_lines).strip()
+    from linkedin.helper.cv_facts import without_sender_notes
+
+    body = without_sender_notes("\n".join(body_lines))
     if not body:
         raise ValueError(f"Email body is empty: {path}")
 
@@ -587,8 +599,12 @@ def _parse_history_timestamp(value: str) -> datetime | None:
     return parsed.astimezone(timezone.utc)
 
 
-def load_email_send_history(path: str | Path = EMAIL_HISTORY_PATH) -> dict:
+def load_email_send_history(path: str | Path | None = EMAIL_HISTORY_PATH) -> dict:
     """Load the persistent sent-email history; fail closed if it is malformed."""
+    if path is None:
+        from linkedin.helper.email_history import load_history
+
+        return load_history(EMAIL_HISTORY_WINDOW_DAYS)
     history_path = Path(path)
     if not history_path.exists():
         return {"version": 1, "records": []}
@@ -640,15 +656,42 @@ def find_recent_different_role_send(
                  if str(record.get("role", "")).strip().casefold() != role_key), None)
 
 
+def find_recent_same_role_send(
+    recipient_email: str,
+    current_role: str,
+    history: dict,
+    *,
+    now: datetime | None = None,
+    window_days: int = EMAIL_HISTORY_WINDOW_DAYS,
+) -> dict | None:
+    """Return a recent sent record to this recruiter for the SAME role, so a rerun never repeats an e-mail."""
+    current_time = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    key = (recipient_email.strip().casefold(), current_role.strip().casefold())
+    for record in history.get("records", []):
+        if not isinstance(record, dict) or str(record.get("status", "sent")).casefold() != "sent":
+            continue
+        if (str(record.get("email", "")).strip().casefold(), str(record.get("role", "")).strip().casefold()) != key:
+            continue
+        sent_at = _parse_history_timestamp(record.get("sent_at"))
+        if sent_at is not None and sent_at >= current_time - timedelta(days=window_days):
+            return record
+    return None
+
+
 def record_successful_email(
     recipient_email: str,
     role_name: str,
     subject: str,
     *,
-    path: str | Path = EMAIL_HISTORY_PATH,
+    path: str | Path | None = EMAIL_HISTORY_PATH,
     now: datetime | None = None,
 ) -> None:
     """Atomically record only a confirmed SMTP send, never a draft or failure."""
+    if path is None:
+        from linkedin.helper.email_history import record_send
+
+        record_send(recipient_email, role_name, subject, now)
+        return
     history_path = Path(path)
     history = load_email_send_history(history_path)
     current_time = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
@@ -691,7 +734,7 @@ def send_all_emails(
     attachment_paths: Sequence[str | Path],
     *,
     role_name: str,
-    history_path: str | Path = EMAIL_HISTORY_PATH,
+    history_path: str | Path | None = EMAIL_HISTORY_PATH,
 ) -> tuple[int, int]:
     # De-duplicate case-insensitively: recruiter addresses are not case-sensitive,
     # and the JD may repeat an address with different casing.
@@ -717,6 +760,9 @@ def send_all_emails(
     eligible_recipients: list[str] = []
     skipped_cross_role = 0
     for email in recipient_list:
+        if repeated := find_recent_same_role_send(email, role_name, history):
+            print(f"SKIP already sent: {email} received this role on {str(repeated.get('sent_at'))[:10]}.")
+            continue
         previous = find_recent_different_role_send(email, role_name, history)
         if previous:
             skipped_cross_role += 1
@@ -731,9 +777,19 @@ def send_all_emails(
     if not eligible_recipients:
         print(
             f"No emails sent for {role_name}: all {len(recipient_list)} recipient(s) "
-            "were blocked by the 30-day cross-role guard."
+            "already received an e-mail in the last 30 days."
         )
         return 0, 0
+
+    if not email_send_enabled():
+        print(f"EMAIL_SEND_ENABLED=false: preview only. {len(eligible_recipients)} e-mail(s) for "
+              f"{role_name} were NOT sent.")
+        return 0, 0
+
+    if history_path is None:
+        from linkedin.helper.email_history import check_can_record
+
+        check_can_record()  # a send that cannot be recorded must not happen
 
     sent_count = 0
     failed_count = 0
@@ -761,7 +817,7 @@ def send_all_emails(
                 except Exception as history_error:
                     raise RuntimeError(
                         f"Email was sent to {email}, but send history could not be saved. "
-                        f"Stop automation and repair {history_path}: {history_error}"
+                        f"Stop automation and repair {history_path or 'PostgreSQL'}: {history_error}"
                     ) from history_error
                 sent_count += 1
                 print(f"Email sent and history recorded: {email}")
@@ -856,7 +912,15 @@ def main(folder_path: str | Path) -> None:
             r"job_profile\specific\company\2026-09-17"
         )
     """
-    validate_sender_settings()
+    from linkedin.helper.email_history import single_sender
+
+    with single_sender():
+        _send_daily_folder(folder_path)
+
+
+def _send_daily_folder(folder_path: str | Path) -> None:
+    if email_send_enabled():
+        validate_sender_settings()
 
     daily_folder = Path(folder_path).expanduser()
 
@@ -939,6 +1003,9 @@ def main(folder_path: str | Path) -> None:
     print(f"Emails sent            : {total_sent}")
     print(f"Email send failures    : {total_failed}")
     print("=" * 90)
+    if configuration_failed_roles or total_failed:
+        raise RuntimeError(f"{configuration_failed_roles} role folder(s) and {total_failed} e-mail(s) failed; "
+                           f"{total_sent} sent. See the log. A rerun sends only what is missing.")
 
 
 # ============================================================================

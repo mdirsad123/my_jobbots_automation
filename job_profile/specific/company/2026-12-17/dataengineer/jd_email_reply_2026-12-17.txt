@@ -1,0 +1,20 @@
+Subject: Application for Data Engineer
+
+Dear Hiring Team,
+
+I am applying for the Data Engineer position. I am a Data Engineer and Python Developer with 3+ years of experience across ETL pipelines, backend APIs and cloud automation, and PySpark, Python and SQL are among my core skills.
+
+The parts of my work closest to this role are:
+
+- Developed AWS Glue/PySpark ETL processing for approximately 30GB+ of daily data.
+- Implemented schema mapping, incremental loads, bookmarks, transformation and data-quality workflows.
+- Added CloudWatch monitoring, SES alerts, Teams notifications and error handling, reducing downtime by 40%.
+
+My cloud experience to date is on AWS. If your team works on Azure or Databricks, I would bring working PySpark and ETL skills and would need to learn the platform-specific tooling. I would welcome a conversation about how that fits your needs.
+
+Please find my updated CV attached.
+
+Best regards,
+Md Irsad
++91-8409718735
+mdirsadtech7305@gmail.com

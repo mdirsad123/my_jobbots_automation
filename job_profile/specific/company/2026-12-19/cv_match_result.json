@@ -1,0 +1,44 @@
+{
+  "run_date": "2026-12-19",
+  "matched_roles": [
+    "pythondeveloper"
+  ],
+  "unmatched_roles": [
+    "aiengineer",
+    "dataengineer"
+  ],
+  "roles": {
+    "aiengineer": {
+      "status": "NOT_MATCHED",
+      "cv_id": "2026-12-02/aiengineer",
+      "jd_match_score": 55,
+      "ats_score": 58,
+      "critical_missing": [],
+      "reasons": [
+        "jd_match_score 55 < 80",
+        "ats_compatibility_score 58 < 80"
+      ],
+      "explanation": "The three postings share Python, LLM/GenAI, RAG, FastAPI/Flask/Django, REST APIs, SQL and cloud. Two of them also make agentic AI, LangChain-style frameworks and vector databases mandatory, and one adds ML frameworks such as TensorFlow and PyTorch. This CV covers the Python, API, LLM API, prompt-engineering and RAG-concept keywords well. The scores are lowered because the profile itself has no production agentic AI, vector database, LangChain, MLOps or deep-learning experience, so a new CV could not truthfully add them."
+    },
+    "dataengineer": {
+      "status": "NOT_MATCHED",
+      "cv_id": "2026-12-17/dataengineer",
+      "jd_match_score": 82,
+      "ats_score": 78,
+      "critical_missing": [],
+      "reasons": [
+        "ats_compatibility_score 78 < 80"
+      ],
+      "explanation": "Both postings are the same short contract ad for a Python Developer/Data Engineer, and the only stated skill is Python. This CV leads with Python, PySpark, SQL, AWS ETL and backend APIs, so it covers that demand well. The ATS score is held back only because the postings contain almost no keywords to match against."
+    },
+    "pythondeveloper": {
+      "status": "MATCHED",
+      "cv_id": "2026-12-17/pythondeveloper",
+      "jd_match_score": 80,
+      "ats_score": 82,
+      "critical_missing": [],
+      "reasons": [],
+      "explanation": "Most of the 22 postings want Python backend development with Flask, FastAPI or Django, REST APIs, SQL/MySQL, Git/GitHub, OOP, debugging and unit testing. This CV shows all of these, plus Docker, CI/CD, AWS and Pandas from the preferred lists. The score is lowered for things the profile itself does not have: Django, PostgreSQL, explicit data structures and algorithms, microservices, and HTML/CSS basics."
+    }
+  }
+}

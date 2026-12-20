@@ -1,0 +1,70 @@
+{
+  "_comment": "Models, retry tuning and Claude Web selectors. Which providers run is decided only by the USE_* flags in .env. ChatGPT Web selectors live in linkedin/services/chatgpt_cvs_generator.py.",
+  "timeout_seconds": 900,
+  "retry": {
+    "api_max_retries": 2,
+    "web_max_retries": 0,
+    "initial_delay_seconds": 2.0,
+    "max_delay_seconds": 10.0
+  },
+  "providers": {
+    "claude_web": {
+      "response_timeout_seconds": 1200,
+      "selectors": {
+        "composer": [
+          "div.ProseMirror[contenteditable='true']",
+          "div[contenteditable='true'][role='textbox']",
+          "div[contenteditable='true']"
+        ],
+        "file_input": ["input[type='file']"],
+        "send_button": [
+          "button[aria-label='Send message']",
+          "button[data-testid='send-button']",
+          "button[aria-label='Send Message']"
+        ],
+        "stop_button": [
+          "button[aria-label='Stop response']",
+          "button[aria-label='Stop']",
+          "div[data-is-streaming='true']"
+        ],
+        "user_message": ["[data-testid='user-message']"],
+        "assistant_message": [
+          "div.font-claude-response",
+          "[data-testid='assistant-message']",
+          "div[data-is-streaming]"
+        ]
+      }
+    },
+    "chatgpt_web": { "response_timeout_seconds": 1500 },
+    "claude_api": {
+      "model_env": "ANTHROPIC_MODEL",
+      "default_model": "claude-opus-5-5",
+      "server_side_fallback": true
+    },
+    "chatgpt_api": {
+      "model_env": "OPENAI_MODEL",
+      "default_model": "gpt-5"
+    },
+    "cohere_api": {
+      "model_env": "COHERE_MODEL",
+      "default_model": "command-a-plus-05-2026",
+      "_thinking_token_budget": "Remove this setting when COHERE_MODEL is a model without reasoning.",
+      "thinking_token_budget": 8000
+    }
+  },
+  "web_unavailable_markers": [
+    "usage limit",
+    "you've reached",
+    "you’ve reached",
+    "you have reached",
+    "you're out of",
+    "you’re out of",
+    "limit reached",
+    "too many requests",
+    "at capacity",
+    "temporarily unavailable",
+    "try again later",
+    "upgrade to continue"
+  ]
+}
+ 

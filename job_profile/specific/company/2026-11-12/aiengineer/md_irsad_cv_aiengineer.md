@@ -1,6 +1,6 @@
 # **MD IRSAD**
 **AI Engineer | Python & FastAPI Developer | AWS & AI Automation**
-📞 +91-8409718735 | ✉️ mdirsadtech7305@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/md-irsad-alam-shaikh-658a2932) | [GitHub](https://github.com/irshad-japy)
+📞 +91-8409718735 | ✉️ mdirsadtech7305@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/md-irsad-17ab4b218) | [GitHub](https://github.com/mdirsad123)
 
 ---
 

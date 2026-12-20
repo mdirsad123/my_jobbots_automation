@@ -2,7 +2,7 @@
 
 **FinTech & AlgoTrading Engineer | Python Developer | Backend & Data Engineer**
 
-📞 +91-8409718735 | ✉️ mdirsadtech7305@gmail.com | 🔗 LinkedIn: linkedin.com/in/md-irsad-alam-shaikh-658a2932 | 💻 GitHub: github.com/irshad-japy
+📞 +91-8409718735 | ✉️ mdirsadtech7305@gmail.com | 🔗 LinkedIn: linkedin.com/in/md-irsad-17ab4b218 | 💻 GitHub: github.com/mdirsad123
 
 ---
 
